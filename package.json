@@ -1,0 +1,22 @@
+{
+  "name": "celaya-reporta-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Celaya Reporta — Reporte Ciudadano Inteligente (Celaya Innova v3, Native Node 26)",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "link:workspaces": "node scripts/link-workspaces.ts",
+    "postinstall": "node scripts/link-workspaces.ts",
+    "cel": "node scripts/cel.ts",
+    "dev": "node scripts/dev.ts",
+    "dev:api": "node apps/api/src/server.ts",
+    "dev:mobile": "node apps/mobile/server.ts",
+    "test": "node --test packages/*/src/**/*.test.ts apps/*/src/**/*.test.ts",
+    "typecheck": "node scripts/typecheck.ts",
+    "smoke:siac": "node scripts/siac-smoke.ts"
+  }
+}

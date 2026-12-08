@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><ConsultaEstatusReporteSIACResponse xmlns="http://siacApp.gob/"><ConsultaEstatusReporteSIACResult>{
+  "Table": [
+    {
+      "claveReporte": 49294,
+      "estatus": 3,
+      "fecha Captura": "2023-05-31T12:17:36.563",
+      "estatus1": "TERMINADO",
+      "Observaciones": "LISTO YA QUEDO !!!",
+      "fechaModificacion": "2023-05-31T12:56:27.667"
+    },
+    {
+      "claveReporte": 49294,
+      "estatus": 3,
+      "fecha Captura": "2023-05-31T12:17:36.563",
+      "estatus1": "TERMINADO",
+      "Observaciones": "",
+      "fechaModificacion": "2023-05-31T12:56:27.667"
+    }
+  ]
+}</ConsultaEstatusReporteSIACResult></ConsultaEstatusReporteSIACResponse></soap:Body></soap:Envelope>

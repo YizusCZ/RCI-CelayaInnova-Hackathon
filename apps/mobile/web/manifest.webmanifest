@@ -1,0 +1,14 @@
+{
+  "name": "Celaya Reporta",
+  "short_name": "Celaya Reporta",
+  "description": "Reporta problemas de la ciudad con una foto: la IA lo envía a la dependencia correcta.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#f4f6f8",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

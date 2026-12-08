@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><ConsultaCatalogosSIACResponse xmlns="http://siacApp.gob/"><ConsultaCatalogosSIACResult>{
+  "Table": [
+    {
+      "claveServicio": 57,
+      "servicio": "INSPECCION",
+      "descripcion": "INSPECCION A LOTES BALDIOS, CASAS HABITADAS Y COMERCIOS",
+      "tiempoRespuesta": "5    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 58,
+      "servicio": "RECOLECCION DOMICILIARIA",
+      "descripcion": "",
+      "tiempoRespuesta": "2    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 59,
+      "servicio": "SERVICIO DE RECOLECCION ESPECIAL (COMERCIOS E INDUSTRIAS)",
+      "descripcion": "SERVICIOS PAGADOS",
+      "tiempoRespuesta": "1    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 60,
+      "servicio": "SERVICIO DE RECOLECCION ESPECIAL (ARTICULOS VARIOS)",
+      "descripcion": "",
+      "tiempoRespuesta": "2    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 61,
+      "servicio": "SERVICIO DE BARRIDO MANUAL",
+      "descripcion": "",
+      "tiempoRespuesta": "1    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 62,
+      "servicio": "OTROS(Aseo Publico)",
+      "descripcion": "",
+      "tiempoRespuesta": "1    ",
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 155,
+      "servicio": "REPORTAR NO PASO LA RUTA DE RECOLECCIÓN",
+      "descripcion": "REPORTAR NO PASO LA RUTA DE RECOLECCIÓN",
+      "tiempoRespuesta": null,
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    },
+    {
+      "claveServicio": 156,
+      "servicio": "REPORTAR AL PERSONAL DE ASEO PUBLICO",
+      "descripcion": "REPORTAR AL PERSONAL DE ASEO PUBLICO",
+      "tiempoRespuesta": null,
+      "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+      "Departamento": "ASEO PÚBLICO"
+    }
+  ]
+}</ConsultaCatalogosSIACResult></ConsultaCatalogosSIACResponse></soap:Body></soap:Envelope>

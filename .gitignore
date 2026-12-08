@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript outputs
+dist/
+*.tsbuildinfo
+
+# Local runtime state & databases
+.data/
+
+# Environment variables 
+.env
+.env.*
+!.env.example
+
+# Test & coverage artifacts
+coverage/
+
+# Expo / Vite / OS artifacts
+.expo/
+.vite/
+.DS_Store
+Thumbs.db
+*.log
+.certs/

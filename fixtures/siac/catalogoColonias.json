@@ -1,0 +1,1701 @@
+{
+ "_meta": {
+  "fuente": "http://td.celaya.biz:9095/WebService.asmx",
+  "capturado": "2026-11-29",
+  "nota": "Snapshot del entorno de PRUEBAS. claveColonia=1 (placeholder 'SELECCIONE UNA COLONIA') removida."
+ },
+ "catalogoColonias": [
+  {
+   "claveColonia": 47,
+   "Colonia": "10 DE ABRIL"
+  },
+  {
+   "claveColonia": 75,
+   "Colonia": "1RA. FRACCION DE CRESPO"
+  },
+  {
+   "claveColonia": 328,
+   "Colonia": "2DA. FRACCION DE CRESPO"
+  },
+  {
+   "claveColonia": 3,
+   "Colonia": "ALAMEDA"
+  },
+  {
+   "claveColonia": 216,
+   "Colonia": "ALAMO COUNTRY CLUB"
+  },
+  {
+   "claveColonia": 131,
+   "Colonia": "ALAMOS"
+  },
+  {
+   "claveColonia": 42,
+   "Colonia": "ALFREDO V. BONFIL"
+  },
+  {
+   "claveColonia": 65,
+   "Colonia": "AMERICAS DEL BAJIO"
+  },
+  {
+   "claveColonia": 375,
+   "Colonia": "AMPLIACION DE BENITO JUAREZ"
+  },
+  {
+   "claveColonia": 24,
+   "Colonia": "AMPLIACION EMILIANO ZAPATA"
+  },
+  {
+   "claveColonia": 152,
+   "Colonia": "ARBOLEDA DEL PEDREGAL"
+  },
+  {
+   "claveColonia": 103,
+   "Colonia": "ARBOLEDAS"
+  },
+  {
+   "claveColonia": 379,
+   "Colonia": "ARBOLEDAS 1RA SECC."
+  },
+  {
+   "claveColonia": 377,
+   "Colonia": "ARBOLEDAS 2DA SECC."
+  },
+  {
+   "claveColonia": 378,
+   "Colonia": "ARBOLEDAS 3RA SECC."
+  },
+  {
+   "claveColonia": 376,
+   "Colonia": "ARBOLEDAS 4TA SECC."
+  },
+  {
+   "claveColonia": 380,
+   "Colonia": "ARBOLEDAS DE CAMARGO"
+  },
+  {
+   "claveColonia": 236,
+   "Colonia": "ARBOLEDAS DE SAN RAFAEL"
+  },
+  {
+   "claveColonia": 205,
+   "Colonia": "ARBOLEDAS DEL CAMPESTRE"
+  },
+  {
+   "claveColonia": 215,
+   "Colonia": "ARBOLEDAS DEL RIO"
+  },
+  {
+   "claveColonia": 336,
+   "Colonia": "ARREGUIN DE ABAJO"
+  },
+  {
+   "claveColonia": 104,
+   "Colonia": "AZTECAS"
+  },
+  {
+   "claveColonia": 386,
+   "Colonia": "BARRIO DE SAN ANTONIO"
+  },
+  {
+   "claveColonia": 384,
+   "Colonia": "BARRIO DE SAN JUAN"
+  },
+  {
+   "claveColonia": 383,
+   "Colonia": "BARRIO DE SAN MIGUEL"
+  },
+  {
+   "claveColonia": 385,
+   "Colonia": "BARRIO DE SANTIAGUITO"
+  },
+  {
+   "claveColonia": 381,
+   "Colonia": "BARRIO DE SANTO CRISTO"
+  },
+  {
+   "claveColonia": 957,
+   "Colonia": "BARRIO DE TIERRABLANCA"
+  },
+  {
+   "claveColonia": 382,
+   "Colonia": "BARRIO DEL ZAPOTE"
+  },
+  {
+   "claveColonia": 27,
+   "Colonia": "BENITO JUAREZ"
+  },
+  {
+   "claveColonia": 124,
+   "Colonia": "BOSQUE DE LA ALAMEDA"
+  },
+  {
+   "claveColonia": 49,
+   "Colonia": "BOSQUES DEL SOL"
+  },
+  {
+   "claveColonia": 209,
+   "Colonia": "BRISAS DEL CARMEN"
+  },
+  {
+   "claveColonia": 223,
+   "Colonia": "BRISAS DEL VALLE"
+  },
+  {
+   "claveColonia": 183,
+   "Colonia": "CALESA"
+  },
+  {
+   "claveColonia": 367,
+   "Colonia": "CAMARGO"
+  },
+  {
+   "claveColonia": 226,
+   "Colonia": "CAMINO REAL ENTORNO RESIDENCIA"
+  },
+  {
+   "claveColonia": 130,
+   "Colonia": "CAMPESTRE"
+  },
+  {
+   "claveColonia": 268,
+   "Colonia": "CAMPO AZUL"
+  },
+  {
+   "claveColonia": 96,
+   "Colonia": "CANAL DE LABRADORES"
+  },
+  {
+   "claveColonia": 366,
+   "Colonia": "CANOAS"
+  },
+  {
+   "claveColonia": 331,
+   "Colonia": "CAPULINES"
+  },
+  {
+   "claveColonia": 26,
+   "Colonia": "CD. INDUSTRIAL CELAYA"
+  },
+  {
+   "claveColonia": 39,
+   "Colonia": "CIUDADELA"
+  },
+  {
+   "claveColonia": 270,
+   "Colonia": "CLAUSTROS DE ARBOLEDAS"
+  },
+  {
+   "claveColonia": 387,
+   "Colonia": "COL.  LA CRUZ"
+  },
+  {
+   "claveColonia": 395,
+   "Colonia": "COL. LA AURORA"
+  },
+  {
+   "claveColonia": 60,
+   "Colonia": "COL. MONTE BLANCO"
+  },
+  {
+   "claveColonia": 314,
+   "Colonia": "COL. SANTA ANITA"
+  },
+  {
+   "claveColonia": 61,
+   "Colonia": "COL. TIERRABLANCA"
+  },
+  {
+   "claveColonia": 161,
+   "Colonia": "COLINAS DEL SUR"
+  },
+  {
+   "claveColonia": 287,
+   "Colonia": "CONJ. HAB. VALLE RESIDENCIAL"
+  },
+  {
+   "claveColonia": 283,
+   "Colonia": "CONJ. HAB. VILLAS SAN ANGEL"
+  },
+  {
+   "claveColonia": 290,
+   "Colonia": "CONJUNTO HAB. INDUSTRIAL SUR"
+  },
+  {
+   "claveColonia": 240,
+   "Colonia": "CONJUNTO LA TOSCANA I"
+  },
+  {
+   "claveColonia": 147,
+   "Colonia": "CONJUNTO ORO"
+  },
+  {
+   "claveColonia": 286,
+   "Colonia": "CONJUNTO XOCHIPILLI"
+  },
+  {
+   "claveColonia": 67,
+   "Colonia": "CUAUHTEMOC"
+  },
+  {
+   "claveColonia": 200,
+   "Colonia": "DE LOS SANTOS"
+  },
+  {
+   "claveColonia": 40,
+   "Colonia": "DEL BOSQUE"
+  },
+  {
+   "claveColonia": 390,
+   "Colonia": "DEL BOSQUE  3ER SECCION"
+  },
+  {
+   "claveColonia": 388,
+   "Colonia": "DEL BOSQUE 1ER SECCION"
+  },
+  {
+   "claveColonia": 389,
+   "Colonia": "DEL BOSQUE 2 DA SECCION"
+  },
+  {
+   "claveColonia": 129,
+   "Colonia": "DEL PARQUE"
+  },
+  {
+   "claveColonia": 105,
+   "Colonia": "DEL VALLE"
+  },
+  {
+   "claveColonia": 4,
+   "Colonia": "DELICIAS"
+  },
+  {
+   "claveColonia": 289,
+   "Colonia": "DESARROLLO HAB. LAS BRISAS"
+  },
+  {
+   "claveColonia": 190,
+   "Colonia": "DOS PLAZAS"
+  },
+  {
+   "claveColonia": 43,
+   "Colonia": "EJIDAL"
+  },
+  {
+   "claveColonia": 50,
+   "Colonia": "EJIDAL DEL BOSQUE"
+  },
+  {
+   "claveColonia": 958,
+   "Colonia": "EJIDO DE SILVA"
+  },
+  {
+   "claveColonia": 222,
+   "Colonia": "EL ATRIO"
+  },
+  {
+   "claveColonia": 249,
+   "Colonia": "EL ATRIO II"
+  },
+  {
+   "claveColonia": 338,
+   "Colonia": "EL BECERRO"
+  },
+  {
+   "claveColonia": 193,
+   "Colonia": "EL BUEN TONO"
+  },
+  {
+   "claveColonia": 171,
+   "Colonia": "EL CAMPANARIO"
+  },
+  {
+   "claveColonia": 182,
+   "Colonia": "EL CANTAR"
+  },
+  {
+   "claveColonia": 344,
+   "Colonia": "EL NUEVO PORVENIR"
+  },
+  {
+   "claveColonia": 59,
+   "Colonia": "EL OLIVAR"
+  },
+  {
+   "claveColonia": 277,
+   "Colonia": "EL PEDREGAL DE SAN ANGEL"
+  },
+  {
+   "claveColonia": 368,
+   "Colonia": "EL PUENTE"
+  },
+  {
+   "claveColonia": 297,
+   "Colonia": "EL PUESTO"
+  },
+  {
+   "claveColonia": 351,
+   "Colonia": "EL SAUZ DE VILLASEÑOR"
+  },
+  {
+   "claveColonia": 133,
+   "Colonia": "EL VERGEL"
+  },
+  {
+   "claveColonia": 362,
+   "Colonia": "ELGUERA"
+  },
+  {
+   "claveColonia": 5,
+   "Colonia": "EMETERIA VALENCIA"
+  },
+  {
+   "claveColonia": 6,
+   "Colonia": "EMILIANO ZAPATA"
+  },
+  {
+   "claveColonia": 392,
+   "Colonia": "EMILIANO ZAPATA NORTE"
+  },
+  {
+   "claveColonia": 393,
+   "Colonia": "EMILIANO ZAPATA SUR"
+  },
+  {
+   "claveColonia": 7,
+   "Colonia": "ENRIQUE COLUNGA"
+  },
+  {
+   "claveColonia": 54,
+   "Colonia": "ESMERALDA"
+  },
+  {
+   "claveColonia": 298,
+   "Colonia": "ESTRADA"
+  },
+  {
+   "claveColonia": 956,
+   "Colonia": "EXCELARIS"
+  },
+  {
+   "claveColonia": 363,
+   "Colonia": "EX-HACIENDA DE LA SOLEDAD"
+  },
+  {
+   "claveColonia": 347,
+   "Colonia": "EX-HDA. DE MUÑIZ"
+  },
+  {
+   "claveColonia": 64,
+   "Colonia": "EX-HDA. SANTA ANITA"
+  },
+  {
+   "claveColonia": 89,
+   "Colonia": "EX-HDA.STA MARIA DE ANTILLON"
+  },
+  {
+   "claveColonia": 66,
+   "Colonia": "FELIPE ANGELES"
+  },
+  {
+   "claveColonia": 143,
+   "Colonia": "FLORESTA DEL SUR"
+  },
+  {
+   "claveColonia": 279,
+   "Colonia": "FOVISSSTE"
+  },
+  {
+   "claveColonia": 158,
+   "Colonia": "FRACC. 15 DE MAYO"
+  },
+  {
+   "claveColonia": 137,
+   "Colonia": "FRACC. ARCADA ALAMEDA"
+  },
+  {
+   "claveColonia": 162,
+   "Colonia": "FRACC. BONANZA"
+  },
+  {
+   "claveColonia": 178,
+   "Colonia": "FRACC. DEL BOSQUE"
+  },
+  {
+   "claveColonia": 150,
+   "Colonia": "FRACC. EL VERGEL"
+  },
+  {
+   "claveColonia": 148,
+   "Colonia": "FRACC. EXELARIS"
+  },
+  {
+   "claveColonia": 189,
+   "Colonia": "FRACC. FERROPUERTO"
+  },
+  {
+   "claveColonia": 206,
+   "Colonia": "FRACC. HIDALGO"
+  },
+  {
+   "claveColonia": 953,
+   "Colonia": "FRACC. INDUSTRIALES"
+  },
+  {
+   "claveColonia": 122,
+   "Colonia": "FRACC. KARINA"
+  },
+  {
+   "claveColonia": 138,
+   "Colonia": "FRACC. LA PROVIDENCIA"
+  },
+  {
+   "claveColonia": 142,
+   "Colonia": "FRACC. NUEVO CELAYA"
+  },
+  {
+   "claveColonia": 145,
+   "Colonia": "FRACC. PARQUE CENTRAL"
+  },
+  {
+   "claveColonia": 136,
+   "Colonia": "FRACC. QUINTA ARBOLEDAS"
+  },
+  {
+   "claveColonia": 180,
+   "Colonia": "FRACC. QUINTA LOS ARRAYANES"
+  },
+  {
+   "claveColonia": 126,
+   "Colonia": "FRACC. RESIDENCIAL ALAMEDA"
+  },
+  {
+   "claveColonia": 115,
+   "Colonia": "FRACC. VILLA DE LOS REYES"
+  },
+  {
+   "claveColonia": 151,
+   "Colonia": "FRACC. VILLAS DEL ROMERAL"
+  },
+  {
+   "claveColonia": 394,
+   "Colonia": "FRACC.REFORMA"
+  },
+  {
+   "claveColonia": 930,
+   "Colonia": "FRACCIONAMIENTO INDUSTRIAL FERROPUERTO"
+  },
+  {
+   "claveColonia": 30,
+   "Colonia": "FRANCISCO VILLA"
+  },
+  {
+   "claveColonia": 70,
+   "Colonia": "FULGENCIO VARGAS"
+  },
+  {
+   "claveColonia": 227,
+   "Colonia": "GALAXIA DEL PARQUE"
+  },
+  {
+   "claveColonia": 273,
+   "Colonia": "GALAXIAS REAL DEL SUR"
+  },
+  {
+   "claveColonia": 340,
+   "Colonia": "GALVANES"
+  },
+  {
+   "claveColonia": 326,
+   "Colonia": "GASCA"
+  },
+  {
+   "claveColonia": 218,
+   "Colonia": "GEO VILLAS LOS SAUCES"
+  },
+  {
+   "claveColonia": 949,
+   "Colonia": "GIRASOLES 1RA SECCION"
+  },
+  {
+   "claveColonia": 950,
+   "Colonia": "GIRASOLES 2DA SECCION"
+  },
+  {
+   "claveColonia": 951,
+   "Colonia": "GIRASOLES 3RA SECCION"
+  },
+  {
+   "claveColonia": 44,
+   "Colonia": "GOBERNADORES"
+  },
+  {
+   "claveColonia": 242,
+   "Colonia": "GRAN CLASE"
+  },
+  {
+   "claveColonia": 254,
+   "Colonia": "GRAN HACIENDA"
+  },
+  {
+   "claveColonia": 364,
+   "Colonia": "GRANJA MA. LUISA"
+  },
+  {
+   "claveColonia": 51,
+   "Colonia": "GUADALUPE"
+  },
+  {
+   "claveColonia": 106,
+   "Colonia": "GUANAJUATO"
+  },
+  {
+   "claveColonia": 219,
+   "Colonia": "HACIENDA DEL BOSQUE"
+  },
+  {
+   "claveColonia": 170,
+   "Colonia": "HACIENDA DEL SOL"
+  },
+  {
+   "claveColonia": 199,
+   "Colonia": "HACIENDA DON GU"
+  },
+  {
+   "claveColonia": 264,
+   "Colonia": "HACIENDA EL RINCON"
+  },
+  {
+   "claveColonia": 263,
+   "Colonia": "HACIENDAS NATURA"
+  },
+  {
+   "claveColonia": 123,
+   "Colonia": "IGNACIO RAMIREZ"
+  },
+  {
+   "claveColonia": 95,
+   "Colonia": "IMPERIAL"
+  },
+  {
+   "claveColonia": 48,
+   "Colonia": "INDEPENDENCIA"
+  },
+  {
+   "claveColonia": 9,
+   "Colonia": "INSURGENTES"
+  },
+  {
+   "claveColonia": 107,
+   "Colonia": "JARDINES DE CELAYA 1ER SECCION"
+  },
+  {
+   "claveColonia": 409,
+   "Colonia": "JARDINES DE CELAYA 2DA SECCION"
+  },
+  {
+   "claveColonia": 410,
+   "Colonia": "JARDINES DE CELAYA 3ER SECCION"
+  },
+  {
+   "claveColonia": 196,
+   "Colonia": "JARDINES DEL CENTRO"
+  },
+  {
+   "claveColonia": 251,
+   "Colonia": "JARDINES DEL MALECON"
+  },
+  {
+   "claveColonia": 139,
+   "Colonia": "JARDINES DEL SUR"
+  },
+  {
+   "claveColonia": 319,
+   "Colonia": "JAUREGUI "
+  },
+  {
+   "claveColonia": 299,
+   "Colonia": "JOFRE"
+  },
+  {
+   "claveColonia": 29,
+   "Colonia": "JOSE LOPEZ PORTILLO"
+  },
+  {
+   "claveColonia": 132,
+   "Colonia": "JOSE SUAREZ IRIGOYEN"
+  },
+  {
+   "claveColonia": 31,
+   "Colonia": "JUAN MARTIN "
+  },
+  {
+   "claveColonia": 971,
+   "Colonia": "JUAN PABLO II"
+  },
+  {
+   "claveColonia": 296,
+   "Colonia": "LA ALMANZA"
+  },
+  {
+   "claveColonia": 332,
+   "Colonia": "LA AURORA"
+  },
+  {
+   "claveColonia": 231,
+   "Colonia": "LA CAMPIÑA"
+  },
+  {
+   "claveColonia": 252,
+   "Colonia": "LA CANTERA"
+  },
+  {
+   "claveColonia": 128,
+   "Colonia": "LA CAPILLA"
+  },
+  {
+   "claveColonia": 175,
+   "Colonia": "LA CLEMENCIA"
+  },
+  {
+   "claveColonia": 81,
+   "Colonia": "LA CLEMENCIA R.T."
+  },
+  {
+   "claveColonia": 339,
+   "Colonia": "LA CONCEPCIÓN"
+  },
+  {
+   "claveColonia": 300,
+   "Colonia": "LA CRUZ"
+  },
+  {
+   "claveColonia": 174,
+   "Colonia": "LA ESPERANZA"
+  },
+  {
+   "claveColonia": 348,
+   "Colonia": "LA ESPERANZA DE YUSTIS"
+  },
+  {
+   "claveColonia": 337,
+   "Colonia": "LA FAVORITA"
+  },
+  {
+   "claveColonia": 169,
+   "Colonia": "LA HERRADURA"
+  },
+  {
+   "claveColonia": 119,
+   "Colonia": "LA JOYA"
+  },
+  {
+   "claveColonia": 176,
+   "Colonia": "LA JOYITA"
+  },
+  {
+   "claveColonia": 301,
+   "Colonia": "LA LAJA"
+  },
+  {
+   "claveColonia": 302,
+   "Colonia": "LA LUZ"
+  },
+  {
+   "claveColonia": 303,
+   "Colonia": "LA MACHUCA"
+  },
+  {
+   "claveColonia": 157,
+   "Colonia": "LA MISION"
+  },
+  {
+   "claveColonia": 396,
+   "Colonia": "LA PROVIDENCIA"
+  },
+  {
+   "claveColonia": 304,
+   "Colonia": "LA TRINIDAD "
+  },
+  {
+   "claveColonia": 41,
+   "Colonia": "LAGOS"
+  },
+  {
+   "claveColonia": 234,
+   "Colonia": "LAS ALAMEDAS"
+  },
+  {
+   "claveColonia": 93,
+   "Colonia": "LAS AVES"
+  },
+  {
+   "claveColonia": 245,
+   "Colonia": "LAS CARRETAS"
+  },
+  {
+   "claveColonia": 184,
+   "Colonia": "LAS CASAS"
+  },
+  {
+   "claveColonia": 217,
+   "Colonia": "LAS COMPUERTAS DEL CAMPESTRE"
+  },
+  {
+   "claveColonia": 10,
+   "Colonia": "LAS FLORES"
+  },
+  {
+   "claveColonia": 108,
+   "Colonia": "LAS FUENTES"
+  },
+  {
+   "claveColonia": 952,
+   "Colonia": "LAS HUERTAS"
+  },
+  {
+   "claveColonia": 962,
+   "Colonia": "LAS INSURGENTES"
+  },
+  {
+   "claveColonia": 963,
+   "Colonia": "LAS INSURGENTES"
+  },
+  {
+   "claveColonia": 28,
+   "Colonia": "LAS JACARANDAS"
+  },
+  {
+   "claveColonia": 35,
+   "Colonia": "LAS MARGARITAS"
+  },
+  {
+   "claveColonia": 964,
+   "Colonia": "LAS MARGARITAS"
+  },
+  {
+   "claveColonia": 78,
+   "Colonia": "LAS PALMAS"
+  },
+  {
+   "claveColonia": 281,
+   "Colonia": "LATINO"
+  },
+  {
+   "claveColonia": 109,
+   "Colonia": "LAURELES"
+  },
+  {
+   "claveColonia": 33,
+   "Colonia": "LAZARO CARDENAS"
+  },
+  {
+   "claveColonia": 11,
+   "Colonia": "LIBERACION"
+  },
+  {
+   "claveColonia": 12,
+   "Colonia": "LINDAVISTA"
+  },
+  {
+   "claveColonia": 345,
+   "Colonia": "LOS AGUIRRE "
+  },
+  {
+   "claveColonia": 361,
+   "Colonia": "LOS ALAMOS"
+  },
+  {
+   "claveColonia": 13,
+   "Colonia": "LOS ANGELES"
+  },
+  {
+   "claveColonia": 800,
+   "Colonia": "LOS ARENALES                  "
+  },
+  {
+   "claveColonia": 358,
+   "Colonia": "LOS CUATES"
+  },
+  {
+   "claveColonia": 58,
+   "Colonia": "LOS FRESNOS"
+  },
+  {
+   "claveColonia": 305,
+   "Colonia": "LOS HUESOS"
+  },
+  {
+   "claveColonia": 306,
+   "Colonia": "LOS MANCERA"
+  },
+  {
+   "claveColonia": 228,
+   "Colonia": "LOS MEZQUITES"
+  },
+  {
+   "claveColonia": 165,
+   "Colonia": "LOS NARANJOS"
+  },
+  {
+   "claveColonia": 233,
+   "Colonia": "LOS OLIVOS RESIDENCIAL"
+  },
+  {
+   "claveColonia": 134,
+   "Colonia": "LOS PINOS"
+  },
+  {
+   "claveColonia": 188,
+   "Colonia": "LOS PIRULES"
+  },
+  {
+   "claveColonia": 255,
+   "Colonia": "LOS PORTONES"
+  },
+  {
+   "claveColonia": 53,
+   "Colonia": "LOS SAUCES"
+  },
+  {
+   "claveColonia": 167,
+   "Colonia": "LOS TULES"
+  },
+  {
+   "claveColonia": 110,
+   "Colonia": "LOS VEINTE"
+  },
+  {
+   "claveColonia": 94,
+   "Colonia": "LUIS DONALDO COLOSIO"
+  },
+  {
+   "claveColonia": 14,
+   "Colonia": "MADERO"
+  },
+  {
+   "claveColonia": 87,
+   "Colonia": "MAGISTERIAL"
+  },
+  {
+   "claveColonia": 278,
+   "Colonia": "MARES"
+  },
+  {
+   "claveColonia": 127,
+   "Colonia": "MEDITERRANEO"
+  },
+  {
+   "claveColonia": 37,
+   "Colonia": "MEXICO"
+  },
+  {
+   "claveColonia": 307,
+   "Colonia": "MICHINELAS"
+  },
+  {
+   "claveColonia": 52,
+   "Colonia": "MIGUEL HIDALGO"
+  },
+  {
+   "claveColonia": 204,
+   "Colonia": "MISION DE LA ESPERANZA"
+  },
+  {
+   "claveColonia": 185,
+   "Colonia": "MISION SANTA FE"
+  },
+  {
+   "claveColonia": 85,
+   "Colonia": "MOCTEZUMA"
+  },
+  {
+   "claveColonia": 343,
+   "Colonia": "MONTE BLANCO"
+  },
+  {
+   "claveColonia": 156,
+   "Colonia": "MONTE OLIMPO"
+  },
+  {
+   "claveColonia": 238,
+   "Colonia": "MORADAS DE SILVA"
+  },
+  {
+   "claveColonia": 71,
+   "Colonia": "NATHAHI"
+  },
+  {
+   "claveColonia": 965,
+   "Colonia": "NUEVA SANTA MARIA"
+  },
+  {
+   "claveColonia": 82,
+   "Colonia": "NUEVO MEXICO"
+  },
+  {
+   "claveColonia": 210,
+   "Colonia": "NUEVO TECNOLOGICO"
+  },
+  {
+   "claveColonia": 15,
+   "Colonia": "OBRERA"
+  },
+  {
+   "claveColonia": 308,
+   "Colonia": "OJO SECO "
+  },
+  {
+   "claveColonia": 111,
+   "Colonia": "PALAS ATENEA"
+  },
+  {
+   "claveColonia": 271,
+   "Colonia": "PALMA MALLORCA"
+  },
+  {
+   "claveColonia": 246,
+   "Colonia": "PALMA REAL"
+  },
+  {
+   "claveColonia": 360,
+   "Colonia": "PALMITA DE SAN GABRIEL"
+  },
+  {
+   "claveColonia": 88,
+   "Colonia": "PANAMERICANO"
+  },
+  {
+   "claveColonia": 97,
+   "Colonia": "PARAISO 1ER SECCION"
+  },
+  {
+   "claveColonia": 407,
+   "Colonia": "PARAISO 2DA SECCION"
+  },
+  {
+   "claveColonia": 408,
+   "Colonia": "PARAISO 3ER SECCION"
+  },
+  {
+   "claveColonia": 272,
+   "Colonia": "PARQUE TABACHINES"
+  },
+  {
+   "claveColonia": 250,
+   "Colonia": "PARQUE VERDE"
+  },
+  {
+   "claveColonia": 397,
+   "Colonia": "PASEO DE LOS ALAMOS"
+  },
+  {
+   "claveColonia": 159,
+   "Colonia": "PASEO DEL CAMPESTRE"
+  },
+  {
+   "claveColonia": 154,
+   "Colonia": "PASEO DEL CAMPESTRE II"
+  },
+  {
+   "claveColonia": 84,
+   "Colonia": "PATRIA NUEVA"
+  },
+  {
+   "claveColonia": 83,
+   "Colonia": "PEDRO MA. ANAYA"
+  },
+  {
+   "claveColonia": 248,
+   "Colonia": "PIRULES DE SILVA UNO"
+  },
+  {
+   "claveColonia": 63,
+   "Colonia": "PLAN DEL SAUZ"
+  },
+  {
+   "claveColonia": 334,
+   "Colonia": "PLANCARTE"
+  },
+  {
+   "claveColonia": 253,
+   "Colonia": "PORTA MAGGIORE CLUB RESIDENCIA"
+  },
+  {
+   "claveColonia": 262,
+   "Colonia": "PORTONES DE LA HACIENDA"
+  },
+  {
+   "claveColonia": 125,
+   "Colonia": "PRADERAS DE LA HACIENDA"
+  },
+  {
+   "claveColonia": 144,
+   "Colonia": "PRADERAS DE LA PALMITA"
+  },
+  {
+   "claveColonia": 266,
+   "Colonia": "PRADERAS DE SANTA JULIA"
+  },
+  {
+   "claveColonia": 239,
+   "Colonia": "PRADERAS DE SANTA LUCIA"
+  },
+  {
+   "claveColonia": 155,
+   "Colonia": "PRADERAS DEL BOSQUE"
+  },
+  {
+   "claveColonia": 102,
+   "Colonia": "PRADERAS DEL NARANJAL"
+  },
+  {
+   "claveColonia": 398,
+   "Colonia": "PRADERAS DEL ROCK"
+  },
+  {
+   "claveColonia": 333,
+   "Colonia": "PRESA BLANCA"
+  },
+  {
+   "claveColonia": 91,
+   "Colonia": "PRIV. DEL REAL"
+  },
+  {
+   "claveColonia": 291,
+   "Colonia": "PRIV. REAL DEL POTOSI"
+  },
+  {
+   "claveColonia": 276,
+   "Colonia": "PRIVADA DEL PEDREGAL"
+  },
+  {
+   "claveColonia": 232,
+   "Colonia": "PRIVADA LA TOSCANA"
+  },
+  {
+   "claveColonia": 224,
+   "Colonia": "PRIVADAS DEL SAUZ"
+  },
+  {
+   "claveColonia": 25,
+   "Colonia": "PROGRESO"
+  },
+  {
+   "claveColonia": 74,
+   "Colonia": "PROGRESO SOLIDARIDAD"
+  },
+  {
+   "claveColonia": 72,
+   "Colonia": "PROL. EMILIANO ZAPATA"
+  },
+  {
+   "claveColonia": 399,
+   "Colonia": "PUERTA DE PIEDRA"
+  },
+  {
+   "claveColonia": 237,
+   "Colonia": "PUERTAS DE SANTA MARIA"
+  },
+  {
+   "claveColonia": 247,
+   "Colonia": "PUERTAS DEL SOL"
+  },
+  {
+   "claveColonia": 221,
+   "Colonia": "PUESTA DEL SOL"
+  },
+  {
+   "claveColonia": 164,
+   "Colonia": "QUINTA BUGAMBILIAS"
+  },
+  {
+   "claveColonia": 181,
+   "Colonia": "QUINTA SANTA MARIA"
+  },
+  {
+   "claveColonia": 357,
+   "Colonia": "RANCHO ROGE"
+  },
+  {
+   "claveColonia": 309,
+   "Colonia": "RANCHO SECO"
+  },
+  {
+   "claveColonia": 112,
+   "Colonia": "RAQUET CLUB CROSS"
+  },
+  {
+   "claveColonia": 292,
+   "Colonia": "REAL CAMPESTRE"
+  },
+  {
+   "claveColonia": 211,
+   "Colonia": "REAL CELAYA"
+  },
+  {
+   "claveColonia": 220,
+   "Colonia": "REAL DE ARBOLEDAS"
+  },
+  {
+   "claveColonia": 275,
+   "Colonia": "REAL LA CAMPIÑA"
+  },
+  {
+   "claveColonia": 400,
+   "Colonia": "RECODO DE ARBOLEDAS"
+  },
+  {
+   "claveColonia": 68,
+   "Colonia": "REFORMA"
+  },
+  {
+   "claveColonia": 16,
+   "Colonia": "RENACIMIENTO"
+  },
+  {
+   "claveColonia": 285,
+   "Colonia": "RESID EL PUEBLITO DE SAN ANGEL"
+  },
+  {
+   "claveColonia": 17,
+   "Colonia": "RESIDENCIAL"
+  },
+  {
+   "claveColonia": 140,
+   "Colonia": "RESIDENCIAL DEL BOSQUE"
+  },
+  {
+   "claveColonia": 212,
+   "Colonia": "RESIDENCIAL EL CAMPANARIO"
+  },
+  {
+   "claveColonia": 257,
+   "Colonia": "RESIDENCIAL LA ESCONDIDA"
+  },
+  {
+   "claveColonia": 214,
+   "Colonia": "RESIDENCIAL LA TRINIDAD"
+  },
+  {
+   "claveColonia": 208,
+   "Colonia": "RESIDENCIAL LAS PALMAS"
+  },
+  {
+   "claveColonia": 202,
+   "Colonia": "RESIDENCIAL LAS PRADERAS"
+  },
+  {
+   "claveColonia": 274,
+   "Colonia": "RESIDENCIAL LAS QUINTAS"
+  },
+  {
+   "claveColonia": 186,
+   "Colonia": "RESIDENCIAL LOMA LINDA"
+  },
+  {
+   "claveColonia": 267,
+   "Colonia": "RESIDENCIAL LOS FRESNOS"
+  },
+  {
+   "claveColonia": 293,
+   "Colonia": "RESIDENCIAL MAGNOLIAS"
+  },
+  {
+   "claveColonia": 244,
+   "Colonia": "RESIDENCIAL SANTIAGO"
+  },
+  {
+   "claveColonia": 146,
+   "Colonia": "RESIDENCIAL TECNOLOGICO"
+  },
+  {
+   "claveColonia": 18,
+   "Colonia": "RESURECCIÓN"
+  },
+  {
+   "claveColonia": 959,
+   "Colonia": "RESURRECCIÓN"
+  },
+  {
+   "claveColonia": 36,
+   "Colonia": "REVOLUCION"
+  },
+  {
+   "claveColonia": 73,
+   "Colonia": "REVOLUCION R.T."
+  },
+  {
+   "claveColonia": 191,
+   "Colonia": "RIBERAS DEL CAMPESTRE"
+  },
+  {
+   "claveColonia": 229,
+   "Colonia": "RINCON DE CANTARRANAS"
+  },
+  {
+   "claveColonia": 359,
+   "Colonia": "RINCON DE TAMAYO"
+  },
+  {
+   "claveColonia": 391,
+   "Colonia": "RINCON DEL OLIVAR"
+  },
+  {
+   "claveColonia": 177,
+   "Colonia": "RINCONADA ARBOLEDAS"
+  },
+  {
+   "claveColonia": 243,
+   "Colonia": "RINCONADA DE LOS ALAMOS"
+  },
+  {
+   "claveColonia": 187,
+   "Colonia": "RINCONADA DEL BOSQUE"
+  },
+  {
+   "claveColonia": 153,
+   "Colonia": "RINCONADA DEL VALLE"
+  },
+  {
+   "claveColonia": 149,
+   "Colonia": "RINCONADA LA TRINIDAD"
+  },
+  {
+   "claveColonia": 141,
+   "Colonia": "RINCONADA LAURELES"
+  },
+  {
+   "claveColonia": 294,
+   "Colonia": "RINCONADA MEDINA"
+  },
+  {
+   "claveColonia": 192,
+   "Colonia": "RINCONADA SAN JORGE"
+  },
+  {
+   "claveColonia": 213,
+   "Colonia": "RINCONADA SAN MIGUEL"
+  },
+  {
+   "claveColonia": 310,
+   "Colonia": "ROQUE"
+  },
+  {
+   "claveColonia": 113,
+   "Colonia": "ROSA LINDA"
+  },
+  {
+   "claveColonia": 401,
+   "Colonia": "ROSALINDA II"
+  },
+  {
+   "claveColonia": 160,
+   "Colonia": "SAN ANDRES"
+  },
+  {
+   "claveColonia": 19,
+   "Colonia": "SAN ANTONIO"
+  },
+  {
+   "claveColonia": 311,
+   "Colonia": "SAN ANTONIO ESPINOZA"
+  },
+  {
+   "claveColonia": 342,
+   "Colonia": "SAN ANTONIO GALLARDO"
+  },
+  {
+   "claveColonia": 327,
+   "Colonia": "SAN CAYETANO"
+  },
+  {
+   "claveColonia": 325,
+   "Colonia": "SAN ELIAS"
+  },
+  {
+   "claveColonia": 99,
+   "Colonia": "SAN FELIPE"
+  },
+  {
+   "claveColonia": 323,
+   "Colonia": "SAN FRANCISCO"
+  },
+  {
+   "claveColonia": 402,
+   "Colonia": "SAN GABRIEL"
+  },
+  {
+   "claveColonia": 98,
+   "Colonia": "SAN ISIDRO DE CRESPO"
+  },
+  {
+   "claveColonia": 335,
+   "Colonia": "SAN ISIDRO DE LA CONCEPCION"
+  },
+  {
+   "claveColonia": 353,
+   "Colonia": "SAN ISIDRO DE TROJES"
+  },
+  {
+   "claveColonia": 350,
+   "Colonia": "SAN ISIDRO DEL PALMAR"
+  },
+  {
+   "claveColonia": 322,
+   "Colonia": "SAN ISIDRO ELGUERA"
+  },
+  {
+   "claveColonia": 329,
+   "Colonia": "SAN JOSE DE GUANAJUATO"
+  },
+  {
+   "claveColonia": 46,
+   "Colonia": "SAN JOSE DE LA MONTAÑA"
+  },
+  {
+   "claveColonia": 369,
+   "Colonia": "SAN JOSE DE MENDOZA"
+  },
+  {
+   "claveColonia": 403,
+   "Colonia": "SAN JOSE DE TORRES"
+  },
+  {
+   "claveColonia": 370,
+   "Colonia": "SAN JOSE DE YUSTIS "
+  },
+  {
+   "claveColonia": 313,
+   "Colonia": "SAN JOSE EL NUEVO"
+  },
+  {
+   "claveColonia": 371,
+   "Colonia": "SAN JUAN DE LA VEGA"
+  },
+  {
+   "claveColonia": 120,
+   "Colonia": "SAN JUANICO"
+  },
+  {
+   "claveColonia": 312,
+   "Colonia": "SAN LORENZO"
+  },
+  {
+   "claveColonia": 230,
+   "Colonia": "SAN LORENZO RESIDENCIAL CAMPES"
+  },
+  {
+   "claveColonia": 38,
+   "Colonia": "SAN LUIS REY"
+  },
+  {
+   "claveColonia": 349,
+   "Colonia": "SAN MARTIN CAMARGO"
+  },
+  {
+   "claveColonia": 372,
+   "Colonia": "SAN MIGUEL OCTOPAN"
+  },
+  {
+   "claveColonia": 341,
+   "Colonia": "SAN NICOLAS DE ESQUIROS"
+  },
+  {
+   "claveColonia": 32,
+   "Colonia": "SAN NICOLAS DE PARRA"
+  },
+  {
+   "claveColonia": 80,
+   "Colonia": "SAN RAFAEL"
+  },
+  {
+   "claveColonia": 352,
+   "Colonia": "SAN RAFAEL DE YUSTIS"
+  },
+  {
+   "claveColonia": 324,
+   "Colonia": "SAN VICENTE"
+  },
+  {
+   "claveColonia": 373,
+   "Colonia": "SANTA ANITA"
+  },
+  {
+   "claveColonia": 114,
+   "Colonia": "SANTA BARBARA"
+  },
+  {
+   "claveColonia": 76,
+   "Colonia": "SANTA CECILIA"
+  },
+  {
+   "claveColonia": 316,
+   "Colonia": "SANTA ELENA"
+  },
+  {
+   "claveColonia": 961,
+   "Colonia": "SANTA FE DE LOS NARANJOS"
+  },
+  {
+   "claveColonia": 45,
+   "Colonia": "SANTA ISABEL"
+  },
+  {
+   "claveColonia": 198,
+   "Colonia": "SANTA LUCIA I"
+  },
+  {
+   "claveColonia": 207,
+   "Colonia": "SANTA LUCIA II"
+  },
+  {
+   "claveColonia": 203,
+   "Colonia": "SANTA LUCIA III"
+  },
+  {
+   "claveColonia": 20,
+   "Colonia": "SANTA MARIA"
+  },
+  {
+   "claveColonia": 315,
+   "Colonia": "SANTA MARIA DEL REFUGIO"
+  },
+  {
+   "claveColonia": 225,
+   "Colonia": "SANTA MARIA RESIDENCIAL"
+  },
+  {
+   "claveColonia": 56,
+   "Colonia": "SANTA RITA NORTE"
+  },
+  {
+   "claveColonia": 406,
+   "Colonia": "SANTA RITA SUR"
+  },
+  {
+   "claveColonia": 321,
+   "Colonia": "SANTA ROSA DE LIMA"
+  },
+  {
+   "claveColonia": 356,
+   "Colonia": "SANTA TERESA"
+  },
+  {
+   "claveColonia": 23,
+   "Colonia": "SANTA TERESITA"
+  },
+  {
+   "claveColonia": 972,
+   "Colonia": "SENDA REAL "
+  },
+  {
+   "claveColonia": 201,
+   "Colonia": "SIGLO XXI"
+  },
+  {
+   "claveColonia": 374,
+   "Colonia": "SILVA"
+  },
+  {
+   "claveColonia": 90,
+   "Colonia": "SOLIDARIDAD 1"
+  },
+  {
+   "claveColonia": 34,
+   "Colonia": "SUIZA"
+  },
+  {
+   "claveColonia": 197,
+   "Colonia": "TAHI"
+  },
+  {
+   "claveColonia": 330,
+   "Colonia": "TENERIA DEL SANTUARIO"
+  },
+  {
+   "claveColonia": 62,
+   "Colonia": "TIERRA Y LIBERTAD"
+  },
+  {
+   "claveColonia": 354,
+   "Colonia": "TIERRAS NEGRAS"
+  },
+  {
+   "claveColonia": 282,
+   "Colonia": "TRABAJADORES DEL IMSS"
+  },
+  {
+   "claveColonia": 22,
+   "Colonia": "TRES GUERRAS"
+  },
+  {
+   "claveColonia": 346,
+   "Colonia": "TRES PUENTES"
+  },
+  {
+   "claveColonia": 280,
+   "Colonia": "UNID. HAB. GIRASOLES"
+  },
+  {
+   "claveColonia": 284,
+   "Colonia": "UNID. HAB.RINCONADA DEL SILLAR"
+  },
+  {
+   "claveColonia": 404,
+   "Colonia": "UNID.HAB. SAN MIGUEL"
+  },
+  {
+   "claveColonia": 955,
+   "Colonia": "unidad habitacional miguel aleman "
+  },
+  {
+   "claveColonia": 973,
+   "Colonia": "VALLE DE GIRASOLES"
+  },
+  {
+   "claveColonia": 79,
+   "Colonia": "VALLE DE LA PRIMAVERA"
+  },
+  {
+   "claveColonia": 172,
+   "Colonia": "VALLE DE LOS NARANJOS"
+  },
+  {
+   "claveColonia": 135,
+   "Colonia": "VALLE DEL REAL"
+  },
+  {
+   "claveColonia": 21,
+   "Colonia": "VALLE HERMOSO"
+  },
+  {
+   "claveColonia": 86,
+   "Colonia": "VALLE MAGISTERIAL"
+  },
+  {
+   "claveColonia": 405,
+   "Colonia": "VALLE RESIDENCIAL"
+  },
+  {
+   "claveColonia": 195,
+   "Colonia": "VILLA JARDIN"
+  },
+  {
+   "claveColonia": 261,
+   "Colonia": "VILLA LOS ALAMOS"
+  },
+  {
+   "claveColonia": 179,
+   "Colonia": "VILLAS DE CASA BLANCA"
+  },
+  {
+   "claveColonia": 77,
+   "Colonia": "VILLAS DE CELAYA"
+  },
+  {
+   "claveColonia": 960,
+   "Colonia": "VILLAS DE ELGUERA"
+  },
+  {
+   "claveColonia": 173,
+   "Colonia": "VILLAS DE LA ESPERANZA"
+  },
+  {
+   "claveColonia": 166,
+   "Colonia": "VILLAS DE LA HACIENDA"
+  },
+  {
+   "claveColonia": 235,
+   "Colonia": "VILLAS DE LOS ARCOS"
+  },
+  {
+   "claveColonia": 288,
+   "Colonia": "VILLAS DE RIO LERMA"
+  },
+  {
+   "claveColonia": 101,
+   "Colonia": "VILLAS DE ROQUE II"
+  },
+  {
+   "claveColonia": 241,
+   "Colonia": "VILLAS DEL BAJIO"
+  },
+  {
+   "claveColonia": 954,
+   "Colonia": "VILLAS DEL BAJIO 1RA SECCION"
+  },
+  {
+   "claveColonia": 256,
+   "Colonia": "VILLAS DEL BAJIO II"
+  },
+  {
+   "claveColonia": 259,
+   "Colonia": "VILLAS DEL BAJIO III"
+  },
+  {
+   "claveColonia": 260,
+   "Colonia": "VILLAS DEL BAJIO IV"
+  },
+  {
+   "claveColonia": 269,
+   "Colonia": "VILLAS DEL BAJIO V"
+  },
+  {
+   "claveColonia": 168,
+   "Colonia": "VILLAS DEL BENAVENTE"
+  },
+  {
+   "claveColonia": 265,
+   "Colonia": "VILLAS DEL PALMAR"
+  },
+  {
+   "claveColonia": 116,
+   "Colonia": "VILLAS DEL PARAISO"
+  },
+  {
+   "claveColonia": 117,
+   "Colonia": "VILLAS DEL ROCIO"
+  },
+  {
+   "claveColonia": 163,
+   "Colonia": "VILLAS REALES"
+  },
+  {
+   "claveColonia": 355,
+   "Colonia": "VILLAS SANTA RITA"
+  },
+  {
+   "claveColonia": 258,
+   "Colonia": "VILLAS VICENZA"
+  },
+  {
+   "claveColonia": 194,
+   "Colonia": "VIÑAS DE LA HERRADURA"
+  },
+  {
+   "claveColonia": 92,
+   "Colonia": "VIRGEN DEL REFUGIO"
+  },
+  {
+   "claveColonia": 320,
+   "Colonia": "VISTA HERMOSA"
+  },
+  {
+   "claveColonia": 57,
+   "Colonia": "ZEMPOALA"
+  },
+  {
+   "claveColonia": 2,
+   "Colonia": "ZONA CENTRO"
+  },
+  {
+   "claveColonia": 118,
+   "Colonia": "ZONA DE ORO DE CELAYA"
+  },
+  {
+   "claveColonia": 121,
+   "Colonia": "ZONA DE ORO DEL BAJIO"
+  }
+ ]
+}

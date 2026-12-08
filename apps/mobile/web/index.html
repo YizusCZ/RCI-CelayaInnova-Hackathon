@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <script>if (/CelayaReportaAndroid/.test(navigator.userAgent)) document.documentElement.classList.add("native-shell");</script>
+  <meta name="theme-color" content="#f4f6f8">
+  <title>Celaya Reporta</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/img/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/icon-192.png">
+  <link rel="preload" href="/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7 6.3 8.5a8 8 0 1 0 11.4 0z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M15.1 14c.2-1 .7-1.7 1.4-2.5A4.6 4.6 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.2 1.5 1.4 2.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2 6 10h3l-4 6h14l-4-6h3zM12 16v6"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12H4zM4 12h16M8 18v2M16 18v2M8 15h.01M16 15h.01"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="5.5" cy="10" r="2"/><circle cx="9.5" cy="5.5" r="2"/><circle cx="14.5" cy="5.5" r="2"/><circle cx="18.5" cy="10" r="2"/><path d="M8.5 15.5c1-2 2-3 3.5-3s2.5 1 3.5 3 .5 4.5-2 4.5c-1 0-1-.5-1.5-.5s-.5.5-1.5.5c-2.5 0-3-2.5-2-4.5z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10zM2 21c0-3 1.9-5.4 5.2-6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <span id="net" class="net-pill" role="status" aria-live="polite"></span>
+
+  <main id="main" tabindex="-1">
+    <!-- ======================= Inicio ======================= -->
+    <section id="view-home" class="view" aria-labelledby="t-home">
+      <header class="home-header">
+        <div>
+          <p id="greet" class="greet">Hola</p>
+          <h1 id="t-home" class="headline">¿Qué quieres reportar hoy?</h1>
+        </div>
+        <img class="mark" src="/img/paloma.png" width="160" height="116" alt="Gobierno de Celaya">
+      </header>
+
+      <form class="search folio-search" role="search" aria-label="Consultar folio SIAC">
+        <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+        <input name="folio" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="Buscar un folio SIAC, ej. 49294" aria-label="Número de folio SIAC">
+        <button class="go" type="submit" aria-label="Buscar folio"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </form>
+
+      <div class="chips" id="quick" aria-label="Atajos para reportar">
+        <button class="chip" type="button" data-text="La lámpara de la calle está apagada"><svg class="i sm" aria-hidden="true"><use href="#i-lamp"/></svg>Lámpara apagada</button>
+        <button class="chip" type="button" data-text="Hay un bache en la calle"><svg class="i sm" aria-hidden="true"><use href="#i-alert"/></svg>Bache</button>
+        <button class="chip" type="button" data-text="Hay basura tirada en la vía pública"><svg class="i sm" aria-hidden="true"><use href="#i-trash"/></svg>Basura</button>
+        <button class="chip" type="button" data-text="Se cayó un árbol en la calle"><svg class="i sm" aria-hidden="true"><use href="#i-tree"/></svg>Árbol caído</button>
+        <button class="chip" type="button" data-text=""><svg class="i sm" aria-hidden="true"><use href="#i-plus"/></svg>Otro</button>
+      </div>
+
+      <article class="card cta">
+        <h2>¿Ves un problema en tu calle?</h2>
+        <p>Tómale una foto. Nosotros sabemos a qué dependencia le toca y te damos un folio para seguirlo.</p>
+        <div class="actions" style="margin-top:4px">
+          <button id="home-photo" class="btn primary" type="button"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>Tomar foto</button>
+          <button id="home-write" class="btn tonal" type="button"><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg>Escribir o dictar</button>
+        </div>
+      </article>
+
+      <div id="home-recent-wrap" hidden>
+        <div class="section-head"><h2>Tu reporte más reciente</h2><button class="link" type="button" data-go="list">Ver todos</button></div>
+        <div id="home-featured" style="margin-top:8px"></div>
+        <ul id="home-rows" class="rows" style="margin-top:12px"></ul>
+      </div>
+    </section>
+
+    <!-- ======================= Nuevo reporte ======================= -->
+    <section id="view-report" class="view" hidden aria-labelledby="t-report">
+      <header>
+        <h1 id="t-report" class="page-title" tabindex="-1">Nuevo reporte</h1>
+        <p class="page-sub">Una foto basta. Si prefieres, escríbelo o díctalo.</p>
+      </header>
+
+      <label id="drop" class="drop" for="photo-camera">
+        <span class="ring"><svg class="i lg" aria-hidden="true"><use href="#i-camera"/></svg></span>
+        <strong>Tomar foto del problema</strong>
+        <small>Quitamos los datos ocultos de la foto antes de enviarla</small>
+        <input id="photo-camera" type="file" accept="image/*" capture="environment" class="sr-only">
+      </label>
+
+      <figure id="preview" class="preview" hidden>
+        <div id="preview-media"></div>
+        <figcaption id="preview-caption"></figcaption>
+        <button id="preview-clear" class="remove" type="button" aria-label="Quitar foto"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </figure>
+
+      <div class="btn-row">
+        <label class="btn tonal" for="photo-gallery">
+          <svg class="i" aria-hidden="true"><use href="#i-image"/></svg>Galería
+          <input id="photo-gallery" type="file" accept="image/*" class="sr-only">
+        </label>
+        <button id="voice-btn" class="btn tonal" type="button" aria-pressed="false">
+          <svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span id="voice-label">Nota de voz</span>
+        </button>
+      </div>
+      <p id="voice-status" class="hint voice-status" role="status" aria-live="polite"></p>
+
+      <div>
+        <label class="field-label" for="text">¿Qué pasa? <span class="opt">(opcional si hay foto)</span></label>
+        <textarea id="text" class="input" rows="3" maxlength="500" placeholder="Ej. la lámpara de la esquina está apagada"></textarea>
+      </div>
+
+      <div class="place">
+        <svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>
+        <div>
+          <p id="loc" role="status" aria-live="polite">Buscando tu ubicación…</p>
+          <div class="rule"></div>
+          <p class="city">Celaya, Guanajuato, México</p>
+        </div>
+      </div>
+
+      <div class="anon-line"><span id="anon-text">Reportarás de forma anónima.</span><button class="link" type="button" data-go="me">Cambiar</button></div>
+
+      <div class="actions" style="margin-top:0">
+        <button id="send" class="btn primary" type="button" disabled><svg class="i" aria-hidden="true"><use href="#i-send"/></svg>Enviar reporte</button>
+        <p id="send-hint" class="hint" style="text-align:center">Agrega una foto, una nota de voz o una descripción.</p>
+      </div>
+    </section>
+
+    <!-- ======================= Resultado (tarjeta 4 s) ======================= -->
+    <section id="view-result" class="view" hidden aria-labelledby="t-result">
+      <div class="card result" id="result-card">
+        <h2 id="t-result" tabindex="-1">Analizando tu reporte…</h2>
+        <div id="result-body" style="display:grid;gap:12px"></div>
+      </div>
+    </section>
+
+    <!-- ======================= Seguimiento ======================= -->
+    <section id="view-list" class="view" hidden aria-labelledby="t-list">
+      <header class="section-head" style="margin-top:0">
+        <h1 id="t-list" class="page-title" tabindex="-1">Seguimiento</h1>
+        <button id="refresh-list" class="link" type="button"><svg class="i sm" aria-hidden="true"><use href="#i-refresh"/></svg>Actualizar</button>
+      </header>
+      <form class="search folio-search" role="search" aria-label="Consultar folio SIAC">
+        <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+        <input name="folio" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="Consultar cualquier folio SIAC" aria-label="Número de folio SIAC">
+        <button class="go" type="submit" aria-label="Buscar folio"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </form>
+      <p id="outbox-status" class="notice" role="status" aria-live="polite" hidden></p>
+      <div class="section-head"><h2>Mis reportes</h2></div>
+      <ul id="list" class="rows" style="margin-top:-8px"></ul>
+    </section>
+
+    <!-- ======================= Detalle ======================= -->
+    <section id="view-detail" class="view" hidden aria-labelledby="t-detail">
+      <div class="detail-hero" id="detail-hero">
+        <button id="back" class="glass" type="button" aria-label="Volver"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg></button>
+        <div id="detail-media"></div>
+      </div>
+      <div class="sheet">
+        <div class="sheet-head"><h2 id="t-detail" tabindex="-1">Reporte</h2><span id="detail-folio" class="folio-tag"></span></div>
+        <div id="detail-body" style="display:grid;gap:18px"></div>
+      </div>
+    </section>
+
+    <!-- ======================= Ayuda ======================= -->
+    <section id="view-help" class="view" hidden aria-labelledby="t-help">
+      <header>
+        <h1 id="t-help" class="page-title" tabindex="-1">Ayuda</h1>
+        <p class="page-sub">No todo le toca al Municipio. Aquí te decimos a dónde acudir.</p>
+      </header>
+      <ul class="card list-card">
+        <li><a href="tel:911"><span class="thumb" style="background:rgb(180 35 24 / .1);color:var(--danger)"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <span class="grow"><strong>Emergencias: 911</strong><span class="sub">Accidentes, incendios, riesgo para alguien</span></span><svg class="i go" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+        <li><a id="jumapa-link" href="http://ventanillavirtual.jumapacelaya.gob.mx/noagua" target="_blank" rel="noopener"><span class="thumb"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg></span>
+          <span class="grow"><strong>Fugas de agua y drenaje</strong><span class="sub">Las atiende JUMAPA en su ventanilla virtual</span></span><svg class="i go" aria-hidden="true"><use href="#i-ext"/></svg></a></li>
+        <li><a href="tel:071"><span class="thumb"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+          <span class="grow"><strong>Sin luz en tu casa: CFE 071</strong><span class="sub">El alumbrado de la calle sí lo reportas aquí</span></span><svg class="i go" aria-hidden="true"><use href="#i-chev"/></svg></a></li>
+      </ul>
+      <div class="section-head"><h2>Lo que sí puedes reportar aquí</h2></div>
+      <div class="card" style="margin-top:-8px">
+        <div class="cats">
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-lamp"/></svg>Alumbrado</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-alert"/></svg>Baches</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-tree"/></svg>Árboles</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-trash"/></svg>Basura y escombro</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-paw"/></svg>Animal muerto</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-leaf"/></svg>Parques y áreas verdes</span>
+          <span><svg class="i sm" aria-hidden="true"><use href="#i-bus"/></svg>Transporte público</span>
+        </div>
+      </div>
+      <div class="card prose">
+        <p><strong>¿Qué es el folio SIAC?</strong> Es el número con el que el Municipio registra tu reporte en su sistema de atención ciudadana. Con él puedes ver si ya está en proceso o terminado.</p>
+        <p><strong>¿Por qué me piden ubicación?</strong> Para que la cuadrilla llegue al lugar exacto. La ficha pública solo muestra la calle y la colonia.</p>
+      </div>
+    </section>
+
+    <!-- ======================= Tú ======================= -->
+    <section id="view-me" class="view" hidden aria-labelledby="t-me">
+      <header class="profile">
+        <span id="avatar" class="avatar" aria-hidden="true">TÚ</span>
+        <div>
+          <h1 id="t-me" class="page-title" tabindex="-1">Tú</h1>
+          <p class="page-sub" style="margin:0">Preferencias de este teléfono</p>
+        </div>
+      </header>
+
+      <div class="section-head"><h2>Tus datos</h2></div>
+      <div class="card" style="margin-top:-8px">
+        <label class="check"><span class="grow"><strong>Reportar de forma anónima</strong><span class="sub">El Municipio no verá tu nombre ni tu teléfono</span></span>
+          <input id="opt-anon" class="switch" type="checkbox" role="switch" checked></label>
+        <div id="contact" class="contact" hidden>
+          <div><label class="field-label" for="c-name">Nombre</label><input id="c-name" class="input" autocomplete="name"></div>
+          <div><label class="field-label" for="c-phone">Teléfono</label><input id="c-phone" class="input" inputmode="tel" autocomplete="tel"></div>
+          <p class="hint"><svg class="i sm" aria-hidden="true" style="vertical-align:-3px"><use href="#i-lock"/></svg> Solo se envían a SIAC junto con tu reporte; no los guardamos.</p>
+        </div>
+      </div>
+
+      <div class="section-head"><h2>Accesibilidad</h2></div>
+      <div class="card" style="margin-top:-8px">
+        <label class="check"><span class="grow"><strong>Sin temporizador</strong><span class="sub">Para lector de pantalla: confirmas el envío tú mismo</span></span>
+          <input id="opt-a11y" class="switch" type="checkbox" role="switch"></label>
+      </div>
+
+      <div class="section-head"><h2>Demostración</h2></div>
+      <div class="card" style="margin-top:-8px">
+        <label class="check"><span class="grow"><strong>Modo prueba jurado</strong><span class="sub">Usa una ubicación de prueba en Zona Centro</span></span>
+          <input id="opt-jury" class="switch" type="checkbox" role="switch"></label>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabs" aria-label="Secciones">
+    <button data-tab="home" class="tab active" aria-current="page" type="button"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg>Inicio</button>
+    <button data-tab="list" class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-activity"/></svg>Seguimiento</button>
+    <button data-tab="report" class="tab new" type="button"><span class="plus"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span>Reportar</button>
+    <button data-tab="help" class="tab" type="button"><svg class="i" aria-hidden="true"><use href="#i-help"/></svg>Ayuda</button>
+    <button data-tab="me" class="tab" type="button"><span id="me-dot" class="me-dot" aria-hidden="true">TÚ</span>Tú</button>
+  </nav>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
