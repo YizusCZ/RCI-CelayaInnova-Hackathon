@@ -1,0 +1,1215 @@
+{
+ "_meta": {
+  "fuente": "http://td.celaya.biz:9095/WebService.asmx",
+  "capturado": "2026-11-29",
+  "nota": "Snapshot del entorno de PRUEBAS. claveColonia=1 (placeholder 'SELECCIONE UNA COLONIA') removida."
+ },
+ "catalogoServiciosxArea": {
+  "181": [],
+  "157": [],
+  "142": [],
+  "141": [],
+  "140": [],
+  "139": [],
+  "130": [],
+  "123": [
+   {
+    "claveServicio": 80,
+    "servicio": "Citas con el Dirección ",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "CONSEJO DE TURISMO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   }
+  ],
+  "109": [
+   {
+    "claveServicio": 1,
+    "servicio": "Apoyo bajadas de energía eléctrica",
+    "descripcion": "Realizar toma de corriente para eventos",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 2,
+    "servicio": "Cambio de base de medición",
+    "descripcion": "Remplazo de base de medición",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 3,
+    "servicio": "Circuito Apagado",
+    "descripcion": "Más de 3 lámparas consecutivas",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 4,
+    "servicio": "Colocación de adornos",
+    "descripcion": "Fiestas Patrias y Navideñas",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 5,
+    "servicio": "Colocación de ancla",
+    "descripcion": "Anclas para instalar postes nuevos",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 6,
+    "servicio": "Colocación de cristal",
+    "descripcion": "Lámparas sin cristal",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 7,
+    "servicio": "Colocación de línea subterranea",
+    "descripcion": "Reparación de la red de alumbardo Publico",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 8,
+    "servicio": "Colocación de nueva lámpara",
+    "descripcion": "Colocación de lámpara en poste donde no la hay",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 9,
+    "servicio": "Colocación de reflector",
+    "descripcion": "Eventos Especiales",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 10,
+    "servicio": "Colocación de registros",
+    "descripcion": "Proyectos de alumbrado público",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 11,
+    "servicio": "Enderezar ancla",
+    "descripcion": "Poste ladeado",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 12,
+    "servicio": "Revisión de Alumbrado",
+    "descripcion": "Inspección de buen funcionamiento de alumbrado",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 13,
+    "servicio": "Instalación de fotocontactor",
+    "descripcion": "Remplazo de control de alumbrado",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 14,
+    "servicio": "Instalación de poste",
+    "descripcion": "Colocación de nuevo alumbrado",
+    "tiempoRespuesta": "15",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 15,
+    "servicio": "Lampara apagada",
+    "descripcion": "Mantenimiento correctivo de lampara",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 16,
+    "servicio": "Remplazo de lampara",
+    "descripcion": "Remplazo de lamparas obsoletas",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 17,
+    "servicio": "Lampara encendida",
+    "descripcion": "Mantenimiento correctivo de lampara",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 18,
+    "servicio": "Lampara prende y apaga",
+    "descripcion": "Mantenimiento correctivo de lampara",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 19,
+    "servicio": "Lampara y poste",
+    "descripcion": "Solicitud de nuevo alumbrado",
+    "tiempoRespuesta": "15",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 20,
+    "servicio": "Limpieza de lampara",
+    "descripcion": "Mantenimiento preventivo",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 21,
+    "servicio": "Poste dañado",
+    "descripcion": "Poste accidentado (chocado)",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 22,
+    "servicio": "Reconexión en línea",
+    "descripcion": "Lampara (s) apagadas",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 23,
+    "servicio": "Retirar lampara",
+    "descripcion": "Reubicación o reposisición de lampara",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 24,
+    "servicio": "Retirar línea",
+    "descripcion": "Proyectos de alumbrado público",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 25,
+    "servicio": "Retirar poste",
+    "descripcion": "Proyectos de alumbrado público",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 26,
+    "servicio": "Revisión de lampara no conformidad",
+    "descripcion": "Reclamación de reparaciones",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 27,
+    "servicio": "Lampara por caer",
+    "descripcion": "Lampara a punto de caer de poste",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 28,
+    "servicio": "Lampara abierta",
+    "descripcion": "Mantenimiento correctivo de lampara",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 29,
+    "servicio": "Retirar adorno",
+    "descripcion": "Fiestas Patrias y Navideñas",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 30,
+    "servicio": "Tender línea",
+    "descripcion": "Cable para habilitar lampara",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 31,
+    "servicio": "Linea de alumbrado colgada",
+    "descripcion": "Calibración de línea",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 32,
+    "servicio": "Revisión de circuito",
+    "descripcion": "Revisión de funcionamiento de circuito",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 33,
+    "servicio": "Reubicación de lampara",
+    "descripcion": "Reubicar lampara existente",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 34,
+    "servicio": "Otro",
+    "descripcion": "Servicios no caen en ningun concepto del catálogo.",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 35,
+    "servicio": "Apoyo técnico en interdependencias",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 36,
+    "servicio": "Circuito encendido",
+    "descripcion": "Más de 3 lámparas consecutivas",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 153,
+    "servicio": "LUMINARIAS SIN FUNCIONAMIENTO EN CUALQUIER VIALIDAD",
+    "descripcion": "LUMINARIAS SIN FUNCIONAMIENTO EN CUALQUIER VIALIDAD",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   },
+   {
+    "claveServicio": 154,
+    "servicio": "REPORTAR AL PERSONAL DE ALUMBRADO",
+    "descripcion": "REPORTAR AL PERSONAL DE ALUMBRADO",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ALUMBRADO PÚBLICO"
+   }
+  ],
+  "107": [],
+  "106": [
+   {
+    "claveServicio": 57,
+    "servicio": "INSPECCION",
+    "descripcion": "INSPECCION A LOTES BALDIOS, CASAS HABITADAS Y COMERCIOS",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 58,
+    "servicio": "RECOLECCION DOMICILIARIA",
+    "descripcion": "",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 59,
+    "servicio": "SERVICIO DE RECOLECCION ESPECIAL (COMERCIOS E INDUSTRIAS)",
+    "descripcion": "SERVICIOS PAGADOS",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 60,
+    "servicio": "SERVICIO DE RECOLECCION ESPECIAL (ARTICULOS VARIOS)",
+    "descripcion": "",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 61,
+    "servicio": "SERVICIO DE BARRIDO MANUAL",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 62,
+    "servicio": "OTROS(Aseo Publico)",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 155,
+    "servicio": "REPORTAR NO PASO LA RUTA DE RECOLECCIÓN",
+    "descripcion": "REPORTAR NO PASO LA RUTA DE RECOLECCIÓN",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   },
+   {
+    "claveServicio": 156,
+    "servicio": "REPORTAR AL PERSONAL DE ASEO PUBLICO",
+    "descripcion": "REPORTAR AL PERSONAL DE ASEO PUBLICO",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "ASEO PÚBLICO"
+   }
+  ],
+  "105": [
+   {
+    "claveServicio": 37,
+    "servicio": "RECOLECCION PODA DE RAMAS Y PASTO A PARTICULARES",
+    "descripcion": "SERVICIO DE RECOLECCION DE PODA CON COSTO POR METRO CUBICO",
+    "tiempoRespuesta": "3",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 38,
+    "servicio": "LIMPIEZA DE AREA VERDE COMUN SOLO DESHIERBE",
+    "descripcion": "",
+    "tiempoRespuesta": "15",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 39,
+    "servicio": "COTIZACION DE PODA Y/O TALA DE ARBOLES EN PREDIOS PARTICULARES",
+    "descripcion": "SERVICIO DE PODA O TALA CON COSTO POR HORA",
+    "tiempoRespuesta": "3",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 40,
+    "servicio": "COTIZACION DE LIMPIEZA DE LOTES BALDIOS (PREDIO PARTICULAR)",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 41,
+    "servicio": "LIMPIEZA Y MANTENIMIENTO DE CAMELLONES.",
+    "descripcion": "",
+    "tiempoRespuesta": "30",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 42,
+    "servicio": "ARBOLES EN PELIGRO DE CAERSE",
+    "descripcion": "",
+    "tiempoRespuesta": "2",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 43,
+    "servicio": "PODA DE ARBOLES TAPANDO VISIBILIDAD",
+    "descripcion": "",
+    "tiempoRespuesta": "15",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 44,
+    "servicio": "APOYO A SINIESTROS Y EVENTUALIDADES",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 45,
+    "servicio": "MANTENIMIENTO DE AREA VERDE COMUN",
+    "descripcion": "",
+    "tiempoRespuesta": "30",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 46,
+    "servicio": "RECOLECCION DE PODA EN AREAS VERDES COMUNES",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 47,
+    "servicio": "PODA O TALA EN AREAS COMUNES VERDES",
+    "descripcion": "",
+    "tiempoRespuesta": "30",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 48,
+    "servicio": "LIMPIEZA DE GRAFFITIS EN PUENTES",
+    "descripcion": "",
+    "tiempoRespuesta": "15",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 49,
+    "servicio": "APOYO EN AREAS VERDES COMUNIDADES",
+    "descripcion": "",
+    "tiempoRespuesta": "30",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 50,
+    "servicio": "ARBOLES CAIDOS",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 51,
+    "servicio": "Otro (En parques y Jardines)",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 52,
+    "servicio": "MANTENIMIENTO DE JUEGOS",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 53,
+    "servicio": "FABRICACION DE JUEGOS",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 54,
+    "servicio": "OTROS",
+    "descripcion": "",
+    "tiempoRespuesta": "1",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 55,
+    "servicio": "CONSTRUCCION TROTA PISTA",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 56,
+    "servicio": "MANTENIMENTO DE AREAS VERDES COMUNES",
+    "descripcion": "",
+    "tiempoRespuesta": "5",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 149,
+    "servicio": "RETIRO DE ENJAMBRES DE ABEJAS ",
+    "descripcion": "RETIRO DE ENJAMBRE DE ABEJAS EN VIALIDAD PUBLICA ",
+    "tiempoRespuesta": "10 DÍ",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 150,
+    "servicio": "RETIRO DE ENJAMBRES DE ABEJAS ",
+    "descripcion": "RETIRO DE ENJAMBRE DE ABEJAS EN VIALIDAD PUBLICA ",
+    "tiempoRespuesta": "10 DÍ",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 151,
+    "servicio": "RETIRO DE ENJAMBRES DE ABEJAS ",
+    "descripcion": "RETIRO DE ENJAMBRE DE ABEJAS EN ZONAS PUBLICA ",
+    "tiempoRespuesta": "10 DÍ",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 157,
+    "servicio": "REHABILITACIÓN DE ÁREA VERDE",
+    "descripcion": "REHABILITACIÓN DE ÁREA VERDE",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 158,
+    "servicio": "REHABILITACIÓN DE JUEGOS",
+    "descripcion": "REHABILITACIÓN DE JUEGOS",
+    "tiempoRespuesta": "",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   },
+   {
+    "claveServicio": 152,
+    "servicio": "RETIRO DE ENJAMBRES DE ABEJAS ",
+    "descripcion": "RETIRO DE ENJAMBRE DE ABEJAS EN ZONAS PUBLICA ",
+    "tiempoRespuesta": "10 DÍ",
+    "Direccion": "DIRECCIÓN GENERAL DE SERVICIOS MUNICIPALES (CELAYA)",
+    "Departamento": "PARQUES Y JARDINES"
+   }
+  ],
+  "104": [],
+  "86": [],
+  "82": [
+   {
+    "claveServicio": 135,
+    "servicio": "LICENCIA DE CONSTRUCCION DE OBRA NUEVA, AMPLIACION PARA OBRAS MAYORES A 45M2 Y BARDAS DE MAS DE 50M2",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 136,
+    "servicio": "LICENCIA DE CONSTRUCCION PARA PRORROGA, SUSPENSION Y TERMINACION DE OBRA",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 138,
+    "servicio": "LICENCIA DE CONSTRUCCION PARA CANALIZACION EN LA VIA PUBLICA",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 139,
+    "servicio": "LICENCIAS DE CONSTRUCCION Y TERMINACION DE OBRA PARA VIVIENDAS EN FRACCIONAMIENTOS",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 141,
+    "servicio": "LICENCIA DE ALINEAMIENTO Y NUMERO OFICIAL",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 142,
+    "servicio": "LICENCIA DE ANUNCIOS ESPECTACULARES",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 143,
+    "servicio": "LICENCIA DE OBRA EXTERIOR Y OCUPACION DE L A  VIA PUBLICA",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 144,
+    "servicio": "LICENCIA DE ANUNCIOS , MANTAS Y TOLDOS",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 145,
+    "servicio": "REGISTRO DE PROTOTIPOS",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE VIVIENDA DEL MUNICIPIO DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   }
+  ],
+  "58": [],
+  "42": [],
+  "39": [],
+  "30": [],
+  "29": [],
+  "19": [
+   {
+    "claveServicio": 88,
+    "servicio": "Capacitación en temas juveniles",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 89,
+    "servicio": "Creación de Comités Juveniles",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 90,
+    "servicio": "Proyecto y Plan de Vida",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 91,
+    "servicio": "Colocándome",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 92,
+    "servicio": "Inteligencia emocional",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 93,
+    "servicio": "Manejo de conflictos",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 94,
+    "servicio": "Asertivamente hablando",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 95,
+    "servicio": "El poder de las palabras",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 96,
+    "servicio": "Sexting",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 97,
+    "servicio": "Tú eres tú, yo soy yo (Respeto y tolerancia)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 98,
+    "servicio": "Habilidades sociales",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 99,
+    "servicio": "Autoestima",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 100,
+    "servicio": "¿Qué digo, ¿qué hago, qué pienso?",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 101,
+    "servicio": "Estrategias de aprendizaje",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 102,
+    "servicio": "Toma de decisiones",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 103,
+    "servicio": "Sexual…mente…amando",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 104,
+    "servicio": "Liderazgo",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 105,
+    "servicio": "Muestras itinerantes de Artes (exposiciones pintura y fotografía)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 106,
+    "servicio": "Ferias consciencia joven",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 107,
+    "servicio": "Diálogo joven (organización de mesas de trabajo, debates, foros de participación)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 108,
+    "servicio": "Feria de juegos",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 109,
+    "servicio": "Rally deportivo o académico",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 110,
+    "servicio": "Apoyo y gestión deportiva",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 111,
+    "servicio": "Espacio talento joven",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 112,
+    "servicio": "Cine tour consciencia",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 113,
+    "servicio": "Carrera por la Juventud",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 114,
+    "servicio": "Apoyo y gestión a concursos juveniles",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 115,
+    "servicio": "Concurso de Fotografía",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 116,
+    "servicio": "pláticas de promoción y difusión de la Cultura Urbana y Deportes Extremos no Convencionales",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 117,
+    "servicio": "Talleres y Workshops en Cultura Urbana y Deportes Extremos no convencionales",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 118,
+    "servicio": "Elaboración y gestión de proyectos",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 119,
+    "servicio": "Pinta de Murales",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 120,
+    "servicio": "Competencia de Break dance",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 121,
+    "servicio": "Competencia de BMX",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 122,
+    "servicio": "Festival de Roller (Derby, Aggressive, Slalom, Hockey)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 123,
+    "servicio": "Competencia de Skateboarding",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 124,
+    "servicio": "Educación financiera",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 125,
+    "servicio": "Simulador de negocios",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 126,
+    "servicio": "Pensamiento creativo",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 127,
+    "servicio": "Concurso de Oratoria",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 128,
+    "servicio": "Concurso de Debate Púbico",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 129,
+    "servicio": "Concurso de Carta a mis Padres",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 130,
+    "servicio": "Concurso de Hidro Cohete",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 131,
+    "servicio": "Premio Municipal de la Juventud",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 132,
+    "servicio": "Centro Poder Joven (CPJ)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 133,
+    "servicio": "Servicio social",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 134,
+    "servicio": "Convenios de colaboración",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 82,
+    "servicio": "Orientación Vocacional",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 83,
+    "servicio": "Armando el Reven (prevención de adicciones)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 84,
+    "servicio": "Bullying (Acoso escolar)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 85,
+    "servicio": "Prevención de Violencia en el noviazgo",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 86,
+    "servicio": "Prevención de conductas antisociales",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   },
+   {
+    "claveServicio": 87,
+    "servicio": "Moobing (Acoso Labora)",
+    "descripcion": "",
+    "tiempoRespuesta": "",
+    "Direccion": "INSTITUTO MUNICIPAL DE LA JUVENTUD DE CELAYA",
+    "Departamento": "DIRECCIÓN GENERAL"
+   }
+  ],
+  "14": [
+   {
+    "claveServicio": 63,
+    "servicio": "NO REALIZA ASCENSO O DESCENSO EN PARADA AUTORIZADA",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 64,
+    "servicio": "MALTRATO AL USUARIO",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 65,
+    "servicio": "EXCESO DE VELOCIDAD",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 66,
+    "servicio": "EL CONDUCTOR VIENE MANEJANDO MAL",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 67,
+    "servicio": "NO FUNCIONA SISTEMA SIBE",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 68,
+    "servicio": "NO SE COBRA LA TARIFA CORRECTA",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 69,
+    "servicio": "NO HAY RECARGAS SIBE",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 70,
+    "servicio": "EL CONDUCTOR NO ACEPTA PAGO PREFERENCIAL",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 71,
+    "servicio": "NO PROPORCIONAN CAMBIO (DINERO)",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 72,
+    "servicio": "CONDUCTOR TRAE ACOMPAÑANTE",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 73,
+    "servicio": "CONDUCTOR VIENE FUMANDO",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   },
+   {
+    "claveServicio": 74,
+    "servicio": "CONDUCTOR CAMBIA LA RUTA",
+    "descripcion": "",
+    "tiempoRespuesta": "10",
+    "Direccion": "DIRECCIÓN GENERAL DE MOVILIDAD Y TRANSPORTE PÚBLICO (CELAYA)",
+    "Departamento": "ATENCIÓN CIUDADANA"
+   }
+  ],
+  "13": []
+ }
+}

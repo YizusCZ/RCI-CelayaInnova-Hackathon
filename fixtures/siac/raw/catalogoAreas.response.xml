@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><ConsultaCatalogosSIACResponse xmlns="http://siacApp.gob/"><ConsultaCatalogosSIACResult>{
+  "Table": [
+    {
+      "claveArea": 30,
+      "nombre": "ReportedeCultura"
+    },
+    {
+      "claveArea": 86,
+      "nombre": "ReportedeInstitutodelaMujer"
+    },
+    {
+      "claveArea": 39,
+      "nombre": "ReportedeDesarrolloEconomico"
+    },
+    {
+      "claveArea": 130,
+      "nombre": "Reporte de Transito y Policia Vial"
+    },
+    {
+      "claveArea": 123,
+      "nombre": "ReportedeTurismo"
+    },
+    {
+      "claveArea": 14,
+      "nombre": "ReportedeTransportePublico"
+    },
+    {
+      "claveArea": 157,
+      "nombre": "ReportedeBaches"
+    },
+    {
+      "claveArea": 82,
+      "nombre": "ReportedeVivienda"
+    },
+    {
+      "claveArea": 106,
+      "nombre": "ReportedeAseoPublico"
+    },
+    {
+      "claveArea": 29,
+      "nombre": "ReportedeFiscalización"
+    },
+    {
+      "claveArea": 109,
+      "nombre": "ReportedeAlumbradoPublico"
+    },
+    {
+      "claveArea": 107,
+      "nombre": "ReportedeRastroMunicipal"
+    },
+    {
+      "claveArea": 105,
+      "nombre": "ReportedeEcologia"
+    },
+    {
+      "claveArea": 104,
+      "nombre": "ReportedePanteones"
+    },
+    {
+      "claveArea": 58,
+      "nombre": "ReportedeDIF"
+    },
+    {
+      "claveArea": 140,
+      "nombre": "ReportedeCoordinacióndeEducación"
+    },
+    {
+      "claveArea": 139,
+      "nombre": "ReportedeParticipaciónCiudadana"
+    },
+    {
+      "claveArea": 42,
+      "nombre": "ReportedeCoordinacióndeInfraestructura"
+    },
+    {
+      "claveArea": 181,
+      "nombre": "ReportedeDesarrolloUrbano"
+    },
+    {
+      "claveArea": 141,
+      "nombre": "ReportedeCoordinacióndeSalud"
+    },
+    {
+      "claveArea": 142,
+      "nombre": "ReportedeCoordinaciónRural"
+    },
+    {
+      "claveArea": 105,
+      "nombre": "ReportedeParquesyJardines"
+    },
+    {
+      "claveArea": 19,
+      "nombre": "ReportedeInstitutodelaJuventud"
+    },
+    {
+      "claveArea": 13,
+      "nombre": "ReportedeDeporte"
+    }
+  ]
+}</ConsultaCatalogosSIACResult></ConsultaCatalogosSIACResponse></soap:Body></soap:Envelope>

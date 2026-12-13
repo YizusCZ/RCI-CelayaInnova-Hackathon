@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Celaya Reporta",
+    "slug": "celaya-reporta",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "celayareporta",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "mx.gob.celaya.reporta",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Tomar fotografia de la incidencia urbana en via publica sin metadatos privados.",
+        "NSPhotoLibraryUsageDescription": "Adjuntar evidencia de la incidencia y leer coordenadas GPS del lugar antes de limpiar EXIF.",
+        "NSMicrophoneUsageDescription": "Grabar nota de voz breve describiendo el reporte ciudadano.",
+        "NSLocationWhenInUseUsageDescription": "Ubicar automaticamente la colonia y calle dentro del municipio de Celaya."
+      }
+    },
+    "android": {
+      "package": "mx.gob.celaya.reporta",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "extra": {
+      "municipio": "Celaya, Guanajuato (INEGI 11007)",
+      "expoGoCompatible": true
+    }
+  }
+}
