@@ -23,3 +23,5 @@ coverage/
 Thumbs.db
 *.log
 .certs/
+.vercel
+.env*

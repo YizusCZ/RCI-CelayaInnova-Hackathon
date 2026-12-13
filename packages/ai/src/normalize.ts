@@ -7,6 +7,27 @@ import {
 } from "@celaya/contracts";
 import { CATEGORY_DEFAULT_SUBTIPO, getRoute, type RouteEntry } from "./routing-map.ts";
 
+/**
+ * Model free text is shown to citizens, on the public map and sent to SIAC. A photo of a sign saying
+ * "llama al 461…" or "visita evil.mx" must not turn the classifier into a channel for that text, so links,
+ * e-mails, phone numbers and @handles are removed (prompt-injection defence in depth, besides prompt rule 9).
+ */
+const LINK = /\b(?:https?:\/\/|www\.)\S+|\b[\w.-]+\.(?:com|mx|net|org|info|io|ly|me|xyz|app|link|site|online|gob)(?:\.mx)?(?:\/\S*)?/gi;
+const EMAIL = /[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g;
+const PHONE = /(?:\+?\d[\s().-]*){7,}/g;
+const HANDLE = /(?:^|\s)@\w{2,}/g;
+export function scrubFreeText(text: string, fallback: string, max: number): string {
+  const clean = text
+    .replace(EMAIL, " ")
+    .replace(LINK, " ")
+    .replace(PHONE, " ")
+    .replace(HANDLE, " ")
+    .replace(/[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return (clean.length >= 3 ? clean : fallback).slice(0, max);
+}
+
 export class InvalidProviderOutputError extends Error {
   constructor(message: string) {
     super(message);
@@ -85,8 +106,8 @@ export function coerceClassification(raw: unknown): Classification {
     severidad: Number.isFinite(severidad) ? Math.min(5, Math.max(1, severidad)) : (route?.severidadBase ?? 3),
     urgencia: ["BAJA", "MEDIA", "ALTA", "CRITICA"].includes(String(o.urgencia)) ? o.urgencia : (route?.urgenciaBase ?? "MEDIA"),
     riesgos: Array.isArray(o.riesgos) ? o.riesgos.map(String).slice(0, 10) : [...(route?.riesgosBase ?? [])],
-    resumen_tecnico: String(o.resumen_tecnico ?? route?.definicion ?? "").slice(0, 600),
-    titulo_ciudadano: String(o.titulo_ciudadano ?? route?.titulo ?? "Reporte ciudadano").slice(0, 80),
+    resumen_tecnico: scrubFreeText(String(o.resumen_tecnico ?? ""), route?.definicion ?? "Reporte ciudadano", 600),
+    titulo_ciudadano: scrubFreeText(String(o.titulo_ciudadano ?? ""), route?.titulo ?? "Reporte ciudadano", 80),
     privacidad: {
       rostros_detectados: priv.rostros_detectados === true,
       placas_detectadas: priv.placas_detectadas === true,

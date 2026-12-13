@@ -4,6 +4,7 @@ import { createServer, request as httpRequest, type IncomingMessage, type Server
 import { createServer as createHttpsServer } from "node:https";
 import { networkInterfaces } from "node:os";
 import { extname, resolve } from "node:path";
+import { gzipSync } from "node:zlib";
 import { generateQrSvg, getLanIps } from "../../scripts/send-to-phone.ts";
 
 /**
@@ -25,6 +26,7 @@ const TYPES: Record<string, string> = {
   ".webmanifest": "application/manifest+json",
   ".json": "application/json",
   ".png": "image/png",
+  ".webp": "image/webp",
   ".gif": "image/gif",
   ".woff2": "font/woff2",
 };
@@ -44,19 +46,43 @@ function proxy(req: IncomingMessage, res: ServerResponse): void {
   req.pipe(upstream);
 }
 
+// In-memory cache of static files: ETag (304 on revalidation) + gzip for text, rebuilt when the file changes.
+const staticCache = new Map<string, { mtimeMs: number; etag: string; raw: Buffer; gz: Buffer | null }>();
+function cachedFile(file: string) {
+  const st = statSync(file);
+  const hit = staticCache.get(file);
+  if (hit && hit.mtimeMs === st.mtimeMs) return hit;
+  const raw = readFileSync(file);
+  const text = /\.(html|js|css|webmanifest|json|svg)$/.test(file);
+  const entry = { mtimeMs: st.mtimeMs, etag: `W/"${st.size.toString(36)}-${Math.floor(st.mtimeMs).toString(36)}"`, raw, gz: text ? gzipSync(raw, { level: 6 }) : null };
+  staticCache.set(file, entry);
+  return entry;
+}
+
 function serveStatic(req: IncomingMessage, res: ServerResponse): void {
   const path = decodeURIComponent(new URL(req.url ?? "/", "http://x").pathname);
   let file = resolve(WEB, `.${path === "/" ? "/index.html" : path}`);
   if (!file.startsWith(WEB) || !existsSync(file) || statSync(file).isDirectory()) file = resolve(WEB, "index.html");
-  res.writeHead(200, {
+  const f = cachedFile(file);
+  const headers: Record<string, string> = {
     "content-type": TYPES[extname(file)] ?? "application/octet-stream",
-    // html/js/css revalidate every time so a redesign reaches phones at once; images and fonts can be cached.
-    "cache-control": /\.(html|js|css|webmanifest)$/.test(file) ? "no-cache" : "public, max-age=86400",
+    // html/js/css revalidate every time (cheap 304 via ETag) so a redesign reaches phones at once; images and fonts are cached.
+    "cache-control": /\.(html|js|css|webmanifest)$/.test(file) ? "no-cache" : "public, max-age=604800",
+    etag: f.etag,
+    vary: "accept-encoding",
     "x-content-type-options": "nosniff",
     "referrer-policy": "no-referrer",
     "permissions-policy": "camera=(self), microphone=(self), geolocation=(self)",
-  });
-  res.end(readFileSync(file));
+  };
+  if (req.headers["if-none-match"] === f.etag) {
+    res.writeHead(304, headers);
+    res.end();
+    return;
+  }
+  const gzipOk = f.gz && /\bgzip\b/.test(String(req.headers["accept-encoding"] ?? ""));
+  if (gzipOk) headers["content-encoding"] = "gzip";
+  res.writeHead(200, headers);
+  res.end(gzipOk ? f.gz : f.raw);
 }
 
 const APK_PATH = resolve(ROOT, "apps/android/build/celaya-reporta.apk");

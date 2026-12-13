@@ -58,6 +58,6 @@ ${photoUrl ? `<img src="${esc(photoUrl)}" alt="Foto del reporte (sin metadatos)"
 ${obs.entorno_visible ? `<p><strong>Observacion objetiva:</strong> ${esc(obs.entorno_visible)}${obs.objetos_detectados?.length ? ` (${esc(obs.objetos_detectados.join(", "))})` : ""}</p>` : ""}
 ${obs.posible_captura_pantalla ? `<p class="warn">Posible foto tomada a una pantalla: verificar en sitio.</p>` : ""}
 <a class="btn" href="${maps}" rel="noopener">Abrir punto exacto</a><a class="btn" href="${osm}" rel="noopener">Ver en OpenStreetMap</a>
-<footer>GPS ${r.lat.toFixed(5)}, ${r.lng.toFixed(5)} · Clasificado por IA (p=${r.p_calibrated.toFixed(2)}) · Sin datos personales del ciudadano.</footer>
+<footer>GPS ${r.lat.toFixed(5)}, ${r.lng.toFixed(5)} · Clasificado automaticamente · Sin datos personales del ciudadano.</footer>
 </article></main></body></html>`;
 }

@@ -330,3 +330,27 @@ describe("@celaya/api — dedup, photos, evidence sheet and tracking", () => {
     assert.equal(health.data.gateway, "mock");
   });
 });
+
+describe("production hardening", () => {
+  const deps = () => ({
+    db: openDatabase(":memory:"),
+    gateway: new MockGateway(),
+    geo: new GeoResolver({ colonias, geocoder: null }),
+    cascade: { strategy: "free_ensemble" as const, primary: [], arbiters: [], judges: [] },
+    log: () => {},
+  });
+  const strong = "k".repeat(16) + randomUUID();
+
+  it("refuses to start in production with a missing or published install-token secret", () => {
+    assert.throws(() => createApp({ NODE_ENV: "production", GEO_OFFLINE: "true" }, deps()), /INSTALL_TOKEN_SECRET/);
+    assert.throws(() => createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: "celaya-reporta-dev-hmac-secret-change-in-prod-xxxx", GEO_OFFLINE: "true" }, deps()), /INSTALL_TOKEN_SECRET/);
+  });
+
+  it("keeps the demo console closed in production when the PIN is short", async () => {
+    const app = createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: strong, DEMO_ADMIN_PIN: "2026", GEO_OFFLINE: "true", PUSH_DISABLED: "true" }, deps());
+    const res = await app.handle(new Request(`${BASE}/v1/demo/state`, { headers: { "x-demo-pin": "2026" } }));
+    assert.equal(res.status, 403);
+    const ok = createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: strong, DEMO_ADMIN_PIN: strong, GEO_OFFLINE: "true", PUSH_DISABLED: "true" }, deps());
+    assert.equal((await ok.handle(new Request(`${BASE}/v1/demo/state`, { headers: { "x-demo-pin": strong } }))).status, 200);
+  });
+});

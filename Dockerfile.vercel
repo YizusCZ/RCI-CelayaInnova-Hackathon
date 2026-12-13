@@ -1,0 +1,15 @@
+# Celaya Reporta en la nube: API + PWA en un solo proceso (apps/cloud/server.ts). Sin dependencias npm.
+FROM node:26-alpine
+WORKDIR /app
+COPY package.json tsconfig.base.json ./
+COPY scripts/link-workspaces.ts scripts/
+COPY fixtures fixtures
+COPY packages packages
+COPY apps/api apps/api
+COPY apps/mobile/package.json apps/mobile/
+COPY apps/mobile/web apps/mobile/web
+COPY apps/cloud apps/cloud
+RUN node scripts/link-workspaces.ts && rm -rf packages/*/src/__tests__ apps/*/src/__tests__
+ENV NODE_ENV=production PORT=80
+EXPOSE 80
+CMD ["node", "apps/cloud/server.ts"]

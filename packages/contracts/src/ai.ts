@@ -4,6 +4,8 @@ import { z } from "./z.ts";
 
 export const ModelFamilySchema = z.enum([
   "google",
+  // Gemma (open weights, free of charge on the Gemini API even on paid keys): a different lineage than Gemini
+  "google-gemma",
   "meta-groq",
   "mistral",
   "openrouter-open",

@@ -40,11 +40,11 @@ async function token() {
   return t;
 }
 
-async function api(path, { method = "GET", body } = {}) {
+async function api(path, { method = "GET", body, timeoutMs = 30000 } = {}) {
   const headers = { "x-install-token": await token() };
   const form = body instanceof FormData;
   if (body !== undefined && !form) headers["content-type"] = "application/json";
-  const r = await fetch(path, { method, headers, body: body === undefined ? undefined : form ? body : JSON.stringify(body) });
+  const r = await fetch(path, { method, headers, body: body === undefined ? undefined : form ? body : JSON.stringify(body), signal: AbortSignal.timeout(timeoutMs) });
   const data = await r.json().catch(() => ({}));
   if (r.status === 401) store.set("installToken", null);
   if (!r.ok) throw Object.assign(new Error(data.mensaje || data.message || `Error ${r.status}`), { status: r.status, data });
@@ -94,6 +94,40 @@ document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () 
 document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => go(b.dataset.go)));
 
 // ------------------------------------------------------------------ Visual helpers ---------
+// SIAC and the routing map store titles in ASCII; restore the Spanish accents for display only.
+const ACENTOS = { lampara: "lámpara", dia: "día", danado: "dañado", danados: "dañados", socavon: "socavón", arbol: "árbol", arboles: "árboles", caido: "caído", caidos: "caídos", via: "vía", publica: "pública",
+  articulos: "artículos", baldio: "baldío", camion: "camión", recoleccion: "recolección", area: "área", areas: "áreas", camellon: "camellón", acompanante: "acompañante",
+  reparacion: "reparación", vehiculos: "vehículos", publico: "público", jardin: "jardín" };
+// Demo service labels carry internal tags ("[MOCK] … SINTETICO (157/9001)"): the citizen sees the plain service.
+// Office names may carry internal suffixes ("… (AREA 157 ReportedeBaches)"): keep the readable part.
+const depVisible = (d) => nice(String(d ?? "").split(" - ").pop().replace(/\s*\(.*\)\s*$/, "").trim());
+const servicioVisible = (s) => String(s ?? "").replace(/^OTROS\s*\(.*\)\s*$/i, "Otros servicios").replace(/\[MOCK\]\s*/gi, "").replace(/\s*SINT[EÉ]TICO/gi, "").replace(/\s*\(\d+\/\d+\)/g, "").trim();
+const acentos = (s) => String(s ?? "").replace(/\p{L}+/gu, (w) => {
+  const a = ACENTOS[w.toLowerCase()];
+  if (!a) return w;
+  return w[0] === w[0].toUpperCase() ? a[0].toUpperCase() + a.slice(1) : a;
+});
+// Short confirmation that does not steal focus (copy, share, changes).
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.classList.add("on");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => t.classList.remove("on"), 2600);
+}
+const buzz = (ms = 30) => { try { navigator.vibrate?.(ms); } catch {} };
+async function shareFolio(folio, titulo) {
+  const text = `Mi reporte en Celaya Reporta: ${titulo ? `${titulo}, ` : ""}folio SIAC #${folio}.`;
+  if (navigator.share) {
+    try { await navigator.share({ title: "Folio SIAC", text }); return; } catch (e) { if (e?.name === "AbortError") return; }
+  }
+  try { await navigator.clipboard.writeText(String(folio)); toast(`Folio #${folio} copiado`); } catch { toast(`Tu folio es #${folio}`); }
+}
+
+// Skeletons mirror the real layout so content lands without a jump (aria-hidden: the live region speaks instead).
+const skRow = () => `<li class="sk-row" aria-hidden="true"><span class="sk sk-thumb"></span><span class="sk-lines"><span class="sk" style="width:72%"></span><span class="sk" style="width:48%"></span><span class="sk sk-pill"></span></span></li>`;
+const skRows = (n) => Array.from({ length: n }, skRow).join("");
+const skDetail = () => `<div aria-hidden="true" style="display:grid;gap:16px"><span class="sk" style="width:64%;height:20px"></span><span class="sk sk-block"></span><span class="sk" style="width:40%"></span><span class="sk sk-block" style="height:72px"></span><span class="sk sk-block" style="height:120px"></span></div><p class="sr-only" role="status">Cargando el reporte</p>`;
 const icon = (name, cls = "") => `<svg class="i ${cls}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const CAT_ICON = { LUMINARIA: "lamp", BACHE: "alert", ARBOL: "tree", BASURA_ESCOMBRO: "trash", RECOLECCION: "trash", ANIMAL_MUERTO: "paw", FAUNA_RIESGO: "alert", ESPACIO_PUBLICO: "leaf", TRANSPORTE_PUBLICO: "bus" };
 const catIcon = (c) => CAT_ICON[c] ?? "pin";
@@ -163,7 +197,7 @@ async function onPhoto(file) {
   img.src = dataUrl;
   img.alt = "Vista previa de la foto (sin metadatos)";
   $("preview-media").replaceChildren(img);
-  $("preview-caption").textContent = `${canvas.width}×${canvas.height} px · ${Math.round((state.photoB64.length * 3) / 4 / 1024)} KB · metadatos eliminados${state.photoGps ? " · ubicación tomada de la foto" : ""}`;
+  $("preview-caption").textContent = `Foto lista. Quitamos los datos ocultos${state.photoGps ? " y usamos el lugar donde la tomaste" : ""}.`;
   $("preview").hidden = false;
   $("drop").hidden = true;
   renderLoc();
@@ -175,7 +209,10 @@ $("preview-clear").addEventListener("click", () => {
   state.photoB64 = null; state.photoGps = null; $("preview").hidden = true; $("drop").hidden = false; $("preview-media").replaceChildren();
   $("photo-camera").value = ""; $("photo-gallery").value = ""; renderLoc(); updateSend();
 });
-$("text").addEventListener("input", updateSend);
+// Draft: what the citizen typed survives closing the app or switching tabs.
+const saveDraft = () => store.set("draft", $("text").value.slice(0, 500));
+$("text").addEventListener("input", () => { updateSend(); saveDraft(); });
+if (store.get("draft", "")) { $("text").value = store.get("draft", ""); }
 $("opt-jury").addEventListener("change", renderLoc);
 function renderAnon() {
   const anon = $("opt-anon").checked;
@@ -189,7 +226,42 @@ function renderAnon() {
 $("opt-anon").addEventListener("change", renderAnon);
 $("c-name").addEventListener("input", renderAnon);
 
+// Live dictation (Chrome, Safari): words appear in the text box as you speak, $0 and instant.
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (SR) $("voice-label").textContent = "Dictar";
+function dictate() {
+  if (state.dictation) { state.dictation.stop(); return; }
+  const rec = new SR();
+  rec.lang = "es-MX"; rec.interimResults = true; rec.continuous = true;
+  const base = $("text").value.trim();
+  let finalText = "";
+  rec.onresult = (e) => {
+    let interim = "";
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const r = e.results[i];
+      if (r.isFinal) finalText += `${r[0].transcript.trim()} `; else interim += r[0].transcript;
+    }
+    $("text").value = `${base ? `${base} ` : ""}${finalText}${interim}`.trim().slice(0, 500);
+    updateSend(); saveDraft();
+  };
+  rec.onerror = (e) => {
+    $("voice-status").textContent = e.error === "not-allowed" ? "Permite el micrófono para dictar, o escribe la descripción." : "No te escuchamos bien. Intenta de nuevo o escríbelo.";
+  };
+  rec.onend = () => {
+    state.dictation = null;
+    $("voice-btn").setAttribute("aria-pressed", "false");
+    $("voice-label").textContent = "Dictar";
+    if ($("text").value.trim()) $("voice-status").textContent = "Listo. Revisa el texto y corrígelo si hace falta.";
+  };
+  rec.start();
+  state.dictation = rec;
+  $("voice-btn").setAttribute("aria-pressed", "true");
+  $("voice-label").textContent = "Terminar";
+  $("voice-status").textContent = "Te escuchamos. Describe el problema.";
+}
+
 $("voice-btn").addEventListener("click", async () => {
+  if (SR) return dictate();
   if (state.recorder) { state.recorder.stop(); return; }
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
     $("voice-status").textContent = "Este navegador no permite grabar audio aquí (requiere HTTPS). Escribe la descripción.";
@@ -202,22 +274,25 @@ $("voice-btn").addEventListener("click", async () => {
     rec.ondataavailable = (e) => chunks.push(e.data);
     rec.onstop = async () => {
       stream.getTracks().forEach((t) => t.stop());
-      clearTimeout(rec._limit);
+      clearTimeout(rec._limit); clearInterval(rec._tick);
+      const secs = Math.max(1, Math.round((Date.now() - rec._t0) / 1000));
       state.recorder = null;
       $("voice-btn").setAttribute("aria-pressed", "false");
       $("voice-label").textContent = "Grabar otra";
       const blob = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
       const b64 = await new Promise((res) => { const fr = new FileReader(); fr.onload = () => res(String(fr.result).split(",")[1]); fr.readAsDataURL(blob); });
       state.audio = { b64, mime: blob.type };
-      $("voice-status").textContent = `Nota de voz lista (${Math.round(blob.size / 1024)} KB).`;
+      $("voice-status").textContent = `Nota de voz lista (${secs} s). Puedes enviarla así o agregar una foto.`;
       updateSend();
     };
     rec.start();
     rec._limit = setTimeout(() => rec.state === "recording" && rec.stop(), 15000);
+    rec._t0 = Date.now();
+    rec._tick = setInterval(() => { $("voice-label").textContent = `Detener · ${15 - Math.floor((Date.now() - rec._t0) / 1000)} s`; }, 250);
     state.recorder = rec;
     $("voice-btn").setAttribute("aria-pressed", "true");
-    $("voice-label").textContent = "Detener (máx. 15 s)";
-    $("voice-status").textContent = "Grabando…";
+    $("voice-label").textContent = "Detener · 15 s";
+    $("voice-status").textContent = "Grabando. Describe el problema en pocas palabras.";
   } catch {
     $("voice-status").textContent = "No se pudo acceder al micrófono.";
   }
@@ -293,10 +368,18 @@ async function send(forceNew = false) {
   const payload = buildPayload(forceNew);
   show("result");
   $("t-result").textContent = "Analizando tu reporte…";
-  $("result-body").innerHTML = `<div class="loader"><img src="/img/paloma-cargando.gif" width="168" height="128" alt=""><p class="meta">Revisamos la foto y el texto para saber a qué dependencia le toca. Toma unos segundos.</p></div>`;
+  $("result-body").innerHTML = `<div class="loader"><span class="dove-fly" aria-hidden="true"></span><p class="meta" id="load-msg" role="status">Revisamos la foto y el texto para saber a qué dependencia le toca. Toma unos segundos.</p></div>
+    <div class="sk-dest" aria-hidden="true"><span class="sk sk-icon"></span><span class="sk-lines"><span class="sk" style="width:55%"></span><span class="sk" style="width:80%"></span></span></div>
+    <span class="sk" aria-hidden="true" style="width:70%"></span>`;
   if (!navigator.onLine) return queued(payload);
+  // Free models can be slow at peak hours: keep the citizen informed instead of a frozen screen.
+  const slow = [
+    setTimeout(() => { if ($("load-msg")) $("load-msg").textContent = "Seguimos revisando tu foto. A veces tarda un poco más."; }, 9000),
+    setTimeout(() => { if ($("load-msg")) $("load-msg").textContent = "Sigue en revisión. No cierres esta pantalla."; }, 22000),
+  ];
   try {
-    const res = await api("/v1/reports", { method: "POST", body: reportForm(payload) });
+    // Same clientId on retry: the API answers the original report, so a timeout never duplicates it.
+    const res = await api("/v1/reports", { method: "POST", body: reportForm(payload), timeoutMs: payload.audioBase64 ? 120000 : 75000 }).finally(() => slow.forEach(clearTimeout));
     resetCapture();
     renderResult(res);
   } catch (e) {
@@ -326,14 +409,17 @@ function queued(payload) {
 function resetCapture() {
   state.photoB64 = null; state.photoGps = null; state.audio = null;
   $("preview").hidden = true; $("drop").hidden = false; $("preview-media").replaceChildren(); $("text").value = ""; $("voice-status").textContent = "";
-  $("voice-label").textContent = "Nota de voz"; $("photo-camera").value = ""; $("photo-gallery").value = "";
+  store.set("draft", "");
+  $("voice-label").textContent = SR ? "Dictar" : "Nota de voz"; $("photo-camera").value = ""; $("photo-gallery").value = "";
   updateSend(); renderLoc();
 }
 
 // ------------------------------------------------------------------ Result card -----------
 function destLine(r) {
-  const dep = r.routing.servicio ? nice(r.routing.dependencia?.split(" - ").pop() ?? "Municipio") : "Sin dependencia asignada";
-  const svc = r.routing.servicio ? esc(nice(r.routing.servicio)) : "Falta asignar el servicio en SIAC";
+  // Without an active SIAC service we still know which office it belongs to (e.g. "Reporte de baches").
+  const pendingDep = nice(String(r.routing.dependencia ?? "").replace(/\s*\(.*\)\s*$/, ""));
+  const dep = r.routing.servicio ? depVisible(r.routing.dependencia) || "Municipio" : pendingDep || "Sin dependencia asignada";
+  const svc = r.routing.servicio ? esc(acentos(nice(servicioVisible(r.routing.servicio)))) : "Servicio aún no activo en SIAC";
   const place = r.place ? esc(`${nice(r.place.calle)} ${r.place.numero ?? ""}, ${nice(r.place.colonia)}`.replace(/\s+,/, ",")) : "";
   const sla = r.routing.slaDias ? ` · respuesta estimada: ${r.routing.slaDias} día${r.routing.slaDias === 1 ? "" : "s"}` : "";
   return `<div class="dest"><span class="thumb">${icon(catIcon(r.classification?.categoria))}</span><div><strong>${esc(dep)}</strong><span>${svc}</span></div></div>
@@ -343,8 +429,7 @@ function destLine(r) {
 function renderResult(r) {
   state.current = r;
   clearInterval(state.timer);
-  const title = r.classification?.titulo_ciudadano ?? "Reporte";
-  const pct = Math.round((r.ai?.final?.pCalibrated ?? 0) * 100);
+  const title = acentos(r.classification?.titulo_ciudadano ?? "Reporte");
   const outside = r.outsideMunicipality ? `<p class="notice">Tu ubicación está fuera de Celaya; usamos la ubicación de prueba y el reporte se marca como prueba.</p>` : "";
 
   if (r.deduplicatedIntoReportId) {
@@ -387,7 +472,6 @@ function renderResult(r) {
   const a11y = r.correctionWindowMs > 60000;
   $("t-result").textContent = `${title}`;
   $("result-body").innerHTML = `${outside}${destLine(r)}
-    <p class="meta">Clasificado automáticamente · confianza ${pct}%${r.ai.decision !== "AUTO_SEND" ? ` · ${esc(r.ai.decision.replaceAll("_", " ").toLowerCase())}` : ""}</p>
     ${r.routing.status === "ROUTING_PENDING" ? `<p class="notice">${esc(r.routing.citizenMessage ?? "Tu reporte queda guardado.")}</p>` : ""}
     ${a11y ? "" : `<div class="countdown" aria-hidden="true"><i class="run" style="--ms:${r.correctionWindowMs}ms"></i></div><p class="meta" id="cd-text" aria-live="off">Enviando en ${Math.ceil(r.correctionWindowMs / 1000)} s…</p>`}
     <div class="actions">
@@ -421,11 +505,13 @@ function renderCommitted(id, c) {
   const ok = c.estado === "RECIBIDO";
   $("t-result").textContent = ok ? "Reporte enviado" : c.estado === "PENDIENTE_CANALIZACION" ? "Reporte guardado" : "Reporte en verificación";
   const r = state.current;
-  $("result-body").innerHTML = `${r ? destLine(r) : ""}
-    ${ok ? `<p class="big-folio">Folio SIAC <strong>#${c.folio}</strong></p>${c.venceEl ? `<p class="meta">${icon("clock", "sm")} Respuesta estimada antes del ${esc(fmtDay(c.venceEl))}</p>` : ""}` : `<p>${c.estado === "PENDIENTE_CANALIZACION" ? "SIAC aún no tiene un servicio activo para este reporte. Queda guardado con foto y ubicación." : "Estamos confirmando el registro con SIAC."}</p>`}
+  const what = acentos(r?.classification?.titulo_ciudadano);
+  $("result-body").innerHTML = `${ok ? `<span class="success-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>` : ""}${what ? `<p class="detected">${esc(what)}</p>` : ""}${r ? destLine(r) : ""}
+    ${ok ? `<div class="folio-row"><p class="big-folio">Folio SIAC <strong>#${c.folio}</strong></p><button class="btn tonal small" type="button" id="r-share">${icon("ext", "sm")}Compartir</button></div>${c.venceEl ? `<p class="meta">${icon("clock", "sm")} Respuesta estimada antes del ${esc(fmtDay(c.venceEl))}</p>` : ""}` : `<p>${c.estado === "PENDIENTE_CANALIZACION" ? "SIAC aún no tiene un servicio activo para este reporte. Queda guardado con foto y ubicación." : "Estamos confirmando el registro con SIAC."}</p>`}
     <div class="actions"><button class="btn primary" id="r-track">Ver seguimiento</button><button class="btn tonal" id="r-another">Reportar otro</button></div>`;
   $("r-track").onclick = () => openDetail(id);
   $("r-another").onclick = () => show("report");
+  if (ok) { buzz(40); $("r-share").onclick = () => shareFolio(c.folio, what); }
   announce($("t-result"));
 }
 
@@ -444,7 +530,7 @@ async function renderPicker(id) {
   for (const c of state.categorias) (groups[c.categoria] ??= []).push(c);
   const names = { LUMINARIA: "Alumbrado", BACHE: "Baches", ARBOL: "Árboles", BASURA_ESCOMBRO: "Basura y escombro", ANIMAL_MUERTO: "Animal muerto", RECOLECCION: "Recolección de basura", FAUNA_RIESGO: "Abejas", ESPACIO_PUBLICO: "Parques y áreas verdes", TRANSPORTE_PUBLICO: "Transporte público" };
   $("picker").innerHTML = Object.entries(groups).map(([cat, items]) =>
-    `<h3>${esc(names[cat] ?? cat)}</h3>${items.map((i) => `<button type="button" data-c="${esc(cat)}" data-s="${esc(i.subtipo)}">${esc(i.titulo)}${icon("chev", "sm")}</button>`).join("")}`).join("");
+    `<h3>${esc(names[cat] ?? cat)}</h3>${items.map((i) => `<button type="button" data-c="${esc(cat)}" data-s="${esc(i.subtipo)}">${esc(acentos(i.titulo))}${icon("chev", "sm")}</button>`).join("")}`).join("");
   $("picker").querySelectorAll("button").forEach((b) => b.addEventListener("click", async () => {
     $("picker").innerHTML = `<p class="meta">Enviando…</p>`;
     try {
@@ -465,20 +551,38 @@ const ESTADO = {
 };
 const badge = (estado) => { const [t, k] = ESTADO[estado] ?? [estado, ""]; return `<span class="badge ${k}">${esc(t)}</span>`; };
 
+// "Seen" status per report: a report whose SIAC status moved since the citizen last looked gets a mark.
+const seen = () => store.get("seen", {});
+const isChanged = (i) => { const prev = seen()[i.reportId]; return prev !== undefined && prev !== i.estado; };
+function markSeen(items) {
+  const m = seen();
+  for (const i of items) m[i.reportId] = i.estado;
+  store.set("seen", m);
+}
+function renderChangedDot(items) {
+  const n = items.filter(isChanged).length;
+  const tab = document.querySelector('.tab[data-tab="list"]');
+  tab.classList.toggle("has-news", n > 0);
+  tab.setAttribute("aria-label", n > 0 ? `Seguimiento, ${n} ${n === 1 ? "reporte con novedades" : "reportes con novedades"}` : "Seguimiento");
+}
 function rowHtml(i) {
   const where = [nice(i.colonia), i.folio ? `#${i.folio}` : null, fmtShort(i.createdAt)].filter(Boolean).map(esc).join("  ·  ");
   return `<li><button class="row-btn" type="button" data-id="${esc(i.reportId)}">${thumbHtml(i)}
-    <span class="row-info"><strong>${esc(i.tituloCiudadano)}</strong><span class="details">${where}</span><span>${badge(i.estado)}${i.apoyos > 1 ? ` <span class="meta">${i.apoyos} vecinos</span>` : ""}</span></span>
+    <span class="row-info"><strong>${esc(acentos(i.tituloCiudadano))}</strong><span class="details">${where}</span><span>${badge(i.estado)}${isChanged(i) ? ' <span class="news">Cambió de estado</span>' : ""}${i.apoyos > 1 ? ` <span class="meta">${i.apoyos} vecinos</span>` : ""}</span></span>
     ${icon("chev")}</button></li>`;
 }
 function bindRows(root) { root.querySelectorAll("[data-id]").forEach((b) => b.addEventListener("click", () => openDetail(b.dataset.id))); }
 
 async function renderList() {
   renderNet();
-  $("list").innerHTML = `<li class="empty">Cargando tus reportes…</li>`;
+  $("list").setAttribute("aria-busy", "true");
+  if (!$("list").querySelector(".row-btn")) $("list").innerHTML = skRows(3);
   try {
     const { items } = await api("/v1/reports");
     state.items = items;
+    const m = seen(); for (const i of items) if (m[i.reportId] === undefined) m[i.reportId] = i.estado; store.set("seen", m);
+    renderChangedDot(items);
+    $("list").removeAttribute("aria-busy");
     $("list").innerHTML = items.length ? items.map(rowHtml).join("") : `<li class="empty">Aún no tienes reportes. Cuando envíes uno, aquí verás su avance.</li>`;
     bindRows($("list"));
   } catch (e) {
@@ -510,9 +614,15 @@ function renderGreeting() {
 }
 async function renderHome() {
   renderGreeting();
+  if ((state.items?.length || store.get("hasReports", false)) && !$("home-featured").firstElementChild) {
+    $("home-recent-wrap").hidden = false;
+    $("home-featured").innerHTML = `<div class="card sk-card" aria-hidden="true"><span class="sk sk-photo"></span><span class="sk-lines" style="padding:14px 16px 16px"><span class="sk" style="width:66%"></span><span class="sk" style="width:90%"></span></span></div>`;
+  }
   try {
     const { items } = await api("/v1/reports");
     state.items = items;
+    store.set("hasReports", items.length > 0);
+    renderChangedDot(items);
     $("home-recent-wrap").hidden = !items.length;
     if (!items.length) return;
     const [f, ...rest] = items;
@@ -520,7 +630,7 @@ async function renderHome() {
     $("home-featured").innerHTML = `<button class="card flash" type="button" data-id="${esc(f.reportId)}">
       <span class="photo" data-fallback="${esc(catIcon(f.categoria))}" style="display:block">${src ? `<img src="${esc(src)}" alt="">` : icon(catIcon(f.categoria))}</span>
       <span class="card-body">
-        <span class="heading"><strong>${esc(f.tituloCiudadano)}</strong><span class="folio-tag">${f.folio ? `# ${f.folio}` : ""}</span></span>
+        <span class="heading"><strong>${esc(acentos(f.tituloCiudadano))}</strong><span class="folio-tag">${f.folio ? `# ${f.folio}` : ""}</span></span>
         <span class="facts"><span>${icon("pin", "sm")}${esc(nice(f.colonia) || "Celaya")}</span><span>${icon("activity", "sm")}${esc((ESTADO[f.estado] ?? [f.estado])[0])}</span><span>${icon("clock", "sm")}${esc(fmtShort(f.createdAt))}</span></span>
       </span></button>`;
     $("home-rows").innerHTML = rest.slice(0, 2).map(rowHtml).join("");
@@ -535,12 +645,14 @@ document.querySelectorAll("#quick .chip").forEach((c) => c.addEventListener("cli
 $("home-photo").addEventListener("click", () => { show("report"); $("photo-camera").click(); });
 $("home-write").addEventListener("click", () => { show("report"); $("text").focus(); });
 
-const PASO = { CAPTURADO: "Capturado", CLASIFICADO_IA: "Clasificado por IA", RECIBIDO: "Recibido en SIAC", PENDIENTE_CANALIZACION: "Guardado, sin dependencia asignada", EN_PROCESO: "En proceso", RESUELTO: "Resuelto", NO_PROCEDE: "No procede" };
+const PASO = { CAPTURADO: "Capturado", CLASIFICADO_IA: "Revisado y asignado", RECIBIDO: "Recibido en SIAC", PENDIENTE_CANALIZACION: "Guardado, sin dependencia asignada", EN_PROCESO: "En proceso", RESUELTO: "Resuelto", NO_PROCEDE: "No procede" };
 
 function setHero(src, categoria) {
-  $("detail-media").innerHTML = src ? `<img src="${esc(src)}" alt="Foto del reporte" data-hero>` : `<img class="art" src="/img/paloma.png" alt="">`;
-  const img = $("detail-media").querySelector("[data-hero]");
-  if (img) img.addEventListener("error", () => { $("detail-media").innerHTML = `<img class="art" src="/img/paloma.png" alt="">`; }, { once: true });
+  const noPhoto = () => { $("detail-hero").classList.add("no-photo"); $("detail-media").innerHTML = `<img class="art" src="/img/paloma.png" width="132" height="96" alt="">`; };
+  $("detail-hero").classList.remove("no-photo");
+  if (!src) return noPhoto();
+  $("detail-media").innerHTML = `<img src="${esc(src)}" alt="Foto del reporte" data-hero>`;
+  $("detail-media").querySelector("[data-hero]").addEventListener("error", noPhoto, { once: true });
 }
 
 async function openDetail(id) {
@@ -549,7 +661,7 @@ async function openDetail(id) {
   setHero(photoUrl(cached?.evidenceUrl));
   $("t-detail").textContent = "Reporte";
   $("detail-folio").textContent = cached?.folio ? `# ${cached.folio}` : "";
-  $("detail-body").innerHTML = `<p class="meta">Cargando…</p>`;
+  $("detail-body").innerHTML = skDetail();
   const load = async (refresh) => {
     try { renderDetail(await api(`/v1/reports/${id}${refresh ? "?refresh=1" : ""}`)); } catch (e) { $("detail-body").innerHTML = `<p class="notice">${esc(e.message)}</p>`; }
   };
@@ -581,6 +693,7 @@ function stepperHtml(estado) {
 }
 
 function renderDetail(d) {
+  if (d.reportId) { markSeen([{ reportId: d.reportId, estado: d.estado }]); if (state.items) renderChangedDot(state.items.map((i) => (i.reportId === d.reportId ? { ...i, estado: d.estado } : i))); }
   $("t-detail").textContent = "Reporte";
   $("detail-folio").textContent = d.folio ? `# ${d.folio}` : "Sin folio aún";
   if (d.evidenceUrl && !$("detail-media").querySelector("[data-hero]")) setHero(photoUrl(d.evidenceUrl));
@@ -588,9 +701,9 @@ function renderDetail(d) {
     <span class="when">${s.at ? fmtDate(s.at) : "Pendiente"}${s.detalle && s.paso !== "CLASIFICADO_IA" ? ` · ${esc(s.detalle)}` : ""}</span></li>`).join("");
   const place = d.place ? esc(`${nice(d.place.calle)} ${d.place.numero ?? ""}, ${nice(d.place.colonia)}`.replace(/\s+,/, ",")) : "Ubicación registrada en SIAC";
   $("detail-body").innerHTML = `
-    ${d.tituloCiudadano ? `<p class="subject">${esc(d.tituloCiudadano)}</p>` : ""}
+    ${d.tituloCiudadano ? `<p class="subject">${esc(acentos(d.tituloCiudadano))}</p>` : ""}
     <div class="place">${icon("pin")}<div><p>${place}</p><div class="rule"></div><p class="city">Celaya, Guanajuato, México</p></div></div>
-    ${d.routing?.servicio ? `<div class="dest"><span class="thumb">${icon(catIcon(d.categoria))}</span><div><strong>${esc(nice(d.routing.dependencia?.split(" - ").pop() ?? ""))}</strong><span>${esc(nice(d.routing.servicio))}</span></div></div>` : ""}
+    ${d.routing?.servicio ? `<div class="dest"><span class="thumb">${icon(catIcon(d.categoria))}</span><div><strong>${esc(depVisible(d.routing.dependencia))}</strong><span>${esc(acentos(nice(servicioVisible(d.routing.servicio))))}</span></div></div>` : ""}
     <div class="section-head" style="margin:0"><h3>Estado del reporte</h3>${badge(d.estado)}</div>
     ${stepperHtml(d.estado)}
     ${d.venceEl || d.apoyos > 1 ? `<p class="meta">${d.venceEl ? `${icon("clock", "sm")} Respuesta estimada antes del ${esc(fmtDay(d.venceEl))}` : ""}${d.venceEl && d.apoyos > 1 ? " · " : ""}${d.apoyos > 1 ? `${d.apoyos} vecinos apoyan este reporte` : ""}</p>` : ""}
@@ -598,12 +711,29 @@ function renderDetail(d) {
     <div><h3 style="margin-bottom:10px">Historial</h3><ol class="timeline">${steps}</ol></div>
     <div class="actions" style="margin-top:0">
       ${d.evidenceUrl ? `<a class="btn tonal" href="${esc(new URL(d.evidenceUrl, location.href).pathname)}" target="_blank" rel="noopener">${icon("file")}Ver ficha de evidencia</a>` : ""}
+      ${d.folio ? `<button class="btn tonal" type="button" id="d-share">${icon("ext")}Compartir folio</button>` : ""}
       <button class="btn primary" type="button" id="d-back">Volver</button>
     </div>
-    <p class="meta" style="text-align:center">Última consulta a SIAC: ${d.ultimaConsultaSiac ? fmtDate(d.ultimaConsultaSiac) : "—"}</p>`;
+    ${d.ultimaConsultaSiac ? `<p class="meta" style="text-align:center">Actualizado el ${fmtDate(d.ultimaConsultaSiac)}</p>` : ""}`;
   $("d-back").onclick = () => go("list");
+  if ($("d-share")) $("d-share").onclick = () => shareFolio(d.folio, acentos(d.tituloCiudadano));
 }
 $("back").addEventListener("click", () => go("list"));
+
+// ------------------------------------------------------------------ Apariencia ------------
+function applyTheme(t) {
+  if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+  else delete document.documentElement.dataset.theme;
+}
+{
+  const saved = store.get("cr:theme", "auto");
+  const radio = document.querySelector(`input[name="theme"][value="${saved}"]`);
+  if (radio) radio.checked = true;
+  document.querySelectorAll('input[name="theme"]').forEach((r) => r.addEventListener("change", () => {
+    store.set("cr:theme", r.value);
+    applyTheme(r.value);
+  }));
+}
 
 // ------------------------------------------------------------------ Boot ------------------
 if ("serviceWorker" in navigator && window.isSecureContext) navigator.serviceWorker.register("/sw.js").catch(() => {});

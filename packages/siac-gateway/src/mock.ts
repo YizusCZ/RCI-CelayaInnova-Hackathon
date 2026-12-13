@@ -167,6 +167,32 @@ export class MockGateway implements MunicipalGateway {
     return { folio };
   }
 
+  /**
+   * Re-registers folios already persisted in SQLite (e.g. after a serverless cold start), keeping their
+   * original creation time so the timed status progression continues, and moves the folio counter past them.
+   */
+  restore(records: ReadonlyArray<{ folio: number; createdAt: number }>): void {
+    for (const { folio, createdAt } of records) {
+      if (!Number.isSafeInteger(folio) || this.registered.some((r) => r.folio === folio)) continue;
+      this.registered.push({
+        folio,
+        createdAt: Number.isFinite(createdAt) ? createdAt : this.now(),
+        manual: [],
+        payload: {
+          claveServicio: 15,
+          claveColonia: 2,
+          calle: "AV. JUAREZ",
+          numero: "S/N",
+          entrecalle1: "",
+          entrecalle2: "",
+          peticion: "[MOCK] Folio restaurado",
+          ...ANONYMOUS_SOLICITANTE_DEFAULTS,
+        },
+      });
+      if (folio >= this.nextFolio) this.nextFolio = folio + 1;
+    }
+  }
+
   async consultaEstatus(folioInput: number | string): Promise<SiacConsultaEstatusResult> {
     const folio = guardFolio(folioInput, "ConsultaEstatusReporteSIAC");
     const report = this.registered.find((r) => r.folio === folio);

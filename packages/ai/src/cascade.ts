@@ -78,6 +78,13 @@ export interface CascadeDeps {
   minUnconfirmedP?: number;
   /** Pause before the single retry after a 503 "high demand". Default 600 ms. */
   overloadRetryDelayMs?: number;
+  /**
+   * Total wall-clock budget for all LLM calls of one report. Once spent, no new provider is tried and
+   * the cascade decides with what it has (rules / best verdict). Default 40 s: free models can be slow.
+   */
+  budgetMs?: number;
+  /** Speech-to-text wait (separate from budgetMs: audio models can be much slower). Default 55 s. */
+  sttTimeoutMs?: number;
 }
 
 /** Phrases that flip the meaning of a lexical match ("ya arreglaron el bache", "no es un bache"). */
@@ -124,6 +131,7 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
   const tau = deps.tau ?? DEFAULT_TAU;
   const weights = deps.weights ?? DEFAULT_CALIBRATOR_WEIGHTS;
   const timeoutMs = deps.timeoutMs ?? 6000;
+  let deadline = performance.now() + (deps.budgetMs ?? 40_000);
   const stages: AIStageTrace[] = [];
   let costUsd = 0;
   const hasImage = !!input.imageBytes && input.imageBytes.byteLength > 0;
@@ -133,12 +141,15 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
   if (!transcript && input.audioBytes && input.audioBytes.byteLength > 0 && deps.stt) {
     const t0 = performance.now();
     try {
-      transcript = (await deps.stt.transcribe(input.audioBytes, input.audioMimeType ?? "audio/m4a", { signal: AbortSignal.timeout(timeoutMs) })) || null;
+      transcript = (await deps.stt.transcribe(input.audioBytes, input.audioMimeType ?? "audio/m4a", { signal: AbortSignal.timeout(deps.sttTimeoutMs ?? 55_000) })) || null;
       stages.push({ stage: 0, provider: deps.stt.id, subtipo: null, p: null, ms: Math.round(performance.now() - t0) });
     } catch (err) {
       stages.push({ stage: 0, provider: deps.stt.id, subtipo: null, p: null, ms: Math.round(performance.now() - t0), errorCode: err instanceof ProviderError ? err.code : "HTTP" });
     }
   }
+
+  // The classification budget starts after transcription.
+  deadline = performance.now() + (deps.budgetMs ?? 40_000);
 
   // ---- Stage 0b: lexical prior ---------------------------------------------------------------
   const t0 = performance.now();
@@ -194,14 +205,16 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
   const tryProviders = async (list: readonly AIProvider[], stage: number, avoidFamilies: ReadonlySet<string>, extra?: Partial<BlindClassifyInput>): Promise<ProviderVerdict | null> => {
     for (const provider of list) {
       if (avoidFamilies.has(provider.family) || health.isOpen(provider.id)) continue;
+      const left = deadline - performance.now();
+      if (left < 1500) break;
       if (hasImage && !provider.supportsImages && input.inputMode === "PHOTO_ONLY") continue;
       const started = performance.now();
       try {
-        const call = () => provider.classify({ ...blind, ...extra }, { signal: AbortSignal.timeout(timeoutMs) });
+        const call = () => provider.classify({ ...blind, ...extra }, { signal: AbortSignal.timeout(Math.max(1000, Math.min(timeoutMs, deadline - performance.now()))) });
         // One quick retry on transient overload (503 "high demand") before failing over: the same
         // request usually succeeds within a second, and it keeps the best model in the loop.
         const verdict = await call().catch(async (err: unknown) => {
-          if (!(err instanceof ProviderError && err.code === "OVERLOADED")) throw err;
+          if (!(err instanceof ProviderError && err.code === "OVERLOADED") || deadline - performance.now() < 3000) throw err;
           stages.push({ stage, provider: provider.id, subtipo: null, p: null, ms: Math.round(performance.now() - started), errorCode: "OVERLOADED" });
           await new Promise((r) => setTimeout(r, deps.overloadRetryDelayMs ?? 600));
           return call();
@@ -239,6 +252,9 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
     if (key && deps.cache && r.ai.decision !== "MANUAL_LAST_RESORT") await deps.cache.set(key, r);
     return r;
   };
+
+  // Nothing to look at (e.g. a voice note nobody could transcribe): ask the citizen, spend no quota.
+  if (!hasImage && !transcript) return fallbackWithoutAI();
 
   // ---- Stage 1: primary ---------------------------------------------------------------------
   const v1 = await tryProviders(deps.primary, 1, new Set());

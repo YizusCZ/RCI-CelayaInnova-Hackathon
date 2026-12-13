@@ -49,7 +49,7 @@ const SUBTIPO_RULES: ReadonlyArray<readonly [SubtipoCanonico, RegExp, number]> =
   ["POSTE_LADEADO", /\bposte\b.{0,20}\b(ladead\w*|inclinad\w*|chueco)\b/, 0.75],
   ["POSTE_DANADO", /\bposte\b.{0,25}\b(danad\w*|roto|chocad\w*|caido|quebrad\w*)\b/, 0.7],
   ["LAMPARA_SIN_CRISTAL", /\bsin (cristal|mica|vidrio)\b/, 0.7],
-  ["LAMPARA_APAGADA", /\b((lampara|luminaria|foco|arbotante|alumbrado|farol)\w*\b.{0,30}\b(apagad\w*|fundid\w*|no (prende|sirve|funciona|enciende)|sin luz)|(apagad\w*|fundid\w*)\b.{0,20}\b(lampara|luminaria|foco)|no hay alumbrado)\b/, 0.7],
+  ["LAMPARA_APAGADA", /\b((lampara|luminaria|foco|arbotante|alumbrado|farol)\w*\b.{0,45}\b(apagad\w*|fundid\w*|no (prende|sirve|funciona|enciende)|sin luz)|(apagad\w*|fundid\w*)\b.{0,20}\b(lampara|luminaria|foco)|no hay alumbrado)\b/, 0.7],
   // Baches
   ["SOCAVON", /\bsocav\w*\b/, 0.8],
   ["HUNDIMIENTO_ASFALTO", /\b(hundimiento|se hundio|hundid\w*)\b/, 0.7],

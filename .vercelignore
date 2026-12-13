@@ -1,0 +1,9 @@
+.env
+.env.*
+**/.data
+**/.certs
+**/node_modules
+apps/android
+Desing
+Contexto
+postman

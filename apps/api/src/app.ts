@@ -30,6 +30,7 @@ export type AppEnv = AIEnv &
     DATABASE_PATH?: string;
     INSTALL_TOKEN_SECRET?: string;
     DEMO_ADMIN_PIN?: string;
+    NODE_ENV?: string;
     SIAC_TEST_PREFIX?: string;
     GEO_OFFLINE?: string;
     PHOTON_BASE_URL?: string;
@@ -123,7 +124,15 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
   const push = new PushService(db, { enabled: env.PUSH_DISABLED !== "true", ...(overrides.fetchImpl ? { fetchImpl: overrides.fetchImpl } : {}) });
   const media = new MediaRepository(db, { dir: env.EVIDENCE_DIR?.trim() || null });
   const publicBaseUrl = env.PUBLIC_BASE_URL ?? "http://localhost:3000";
-  const secret = env.INSTALL_TOKEN_SECRET ?? "celaya-reporta-dev-hmac-secret-change-in-prod";
+  const production = env.NODE_ENV === "production";
+  const secret = env.INSTALL_TOKEN_SECRET?.trim() || (production ? "" : "celaya-reporta-dev-hmac-secret-change-in-prod");
+  // In production a missing, short or published secret would let anyone mint install tokens: refuse to start.
+  if (production && (secret.length < 32 || secret.startsWith("celaya-reporta-dev"))) {
+    throw new Error("INSTALL_TOKEN_SECRET must be a random value of at least 32 characters in production");
+  }
+  // The demo console (status simulation) stays off in production unless its PIN is long and random.
+  const demoPinValue = env.DEMO_ADMIN_PIN?.trim() ?? "";
+  const demoEnabled = demoPinValue.length > 0 && (!production || demoPinValue.length >= 24);
   const service = new ReportService({
     db,
     gateway,
@@ -134,7 +143,8 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
     media,
     publicBaseUrl,
     testPrefix: env.SIAC_TEST_PREFIX !== "false",
-    syntheticBaches: env.SIAC_SYNTHETIC_BACHES === "true",
+    // Demo-only: the synthetic 157/9001 service never reaches the real SIAC.
+    syntheticBaches: env.SIAC_SYNTHETIC_BACHES === "true" && gateway instanceof MockGateway,
     ...(env.CORRECTION_WINDOW_MS ? { correctionWindowMs: Number(env.CORRECTION_WINDOW_MS) } : {}),
     ...(env.POLL_INTERVAL_MS ? { pollIntervalMs: Number(env.POLL_INTERVAL_MS) } : {}),
     log,
@@ -151,8 +161,7 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
     return installId;
   };
   const demoPin = (req: Request): void => {
-    const pin = env.DEMO_ADMIN_PIN;
-    if (!pin || !safeEqual(req.headers.get("x-demo-pin") ?? "", pin)) throw new HttpError(403, "DEMO_PIN_REQUIRED", "Invalid X-Demo-Pin");
+    if (!demoEnabled || !safeEqual(req.headers.get("x-demo-pin") ?? "", demoPinValue)) throw new HttpError(403, "DEMO_PIN_REQUIRED", "Invalid X-Demo-Pin");
   };
 
   const router = new Router()
@@ -183,7 +192,7 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
     })
     .on("GET", "/v1/catalog/categorias", () =>
       json({
-        items: ROUTING_ENTRIES.map((r) => ({ categoria: r.categoria, subtipo: r.subtipo, anillo: r.anillo, titulo: r.titulo, ruteable: r.claveServicio !== null || env.SIAC_SYNTHETIC_BACHES === "true" })),
+        items: ROUTING_ENTRIES.map((r) => ({ categoria: r.categoria, subtipo: r.subtipo, anillo: r.anillo, titulo: r.titulo, ruteable: r.claveServicio !== null || (env.SIAC_SYNTHETIC_BACHES === "true" && gateway instanceof MockGateway) })),
       }),
     )
     .on("POST", "/v1/reports", async (req) => {

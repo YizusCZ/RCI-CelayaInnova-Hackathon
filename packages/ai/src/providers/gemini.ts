@@ -31,7 +31,7 @@ export interface GeminiOptions {
  */
 export class GeminiProvider implements AIProvider {
   readonly id: string;
-  readonly family = "google" as const;
+  readonly family: "google" | "google-gemma";
   readonly supportsImages = true;
   readonly costPerCallUsd = 0;
   private readonly opts: Required<GeminiOptions>;
@@ -48,10 +48,12 @@ export class GeminiProvider implements AIProvider {
       fetchImpl: opts.fetchImpl ?? fetch,
     };
     this.id = `gemini:${this.opts.model}`;
+    this.family = this.opts.model.startsWith("gemma") ? "google-gemma" : "google";
   }
 
   private thinkingConfig(): Record<string, unknown> {
-    if (this.opts.thinking === "default") return {};
+    // Gemma rejects thinkingConfig (HTTP 400).
+    if (this.opts.thinking === "default" || this.opts.model.startsWith("gemma")) return {};
     const is25 = this.opts.model.startsWith("gemini-2.5");
     if (is25) return { thinkingConfig: { thinkingBudget: this.opts.thinking === "off" ? 0 : 512 } };
     return { thinkingConfig: { thinkingLevel: this.opts.thinking === "off" ? "minimal" : "low" } };

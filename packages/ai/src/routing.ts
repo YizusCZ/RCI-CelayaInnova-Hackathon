@@ -70,6 +70,23 @@ export function resolveRouting(c: Classification, opts: ResolveRoutingOptions = 
   });
 
   if (route.claveServicio === null) {
+    // Baches: the moment SIAC publishes services in area 157, use them (the sweeper re-routes pending
+    // reports with the refreshed catalog), preferring a service whose name mentions the problem.
+    const liveArea = (opts.catalog?.serviciosPorArea(route.claveArea) ?? []).filter((s) => !DENYLIST_SERVICE_IDS.has(s.claveServicio));
+    const real = liveArea.filter((s) => s.claveServicio !== SYNTHETIC_BACHE_ROUTE.claveServicio);
+    if (real.length > 0) {
+      const wanted = normalizeCatalogText(route.titulo).split(" ").filter((w) => w.length > 3);
+      const best = real.find((s) => wanted.some((w) => normalizeCatalogText(s.servicio).includes(w))) ?? [...real].sort((a, b) => a.claveServicio - b.claveServicio)[0]!;
+      return {
+        status: "ROUTED",
+        anillo: route.anillo,
+        claveArea: route.claveArea,
+        claveServicio: best.claveServicio,
+        servicio: best.servicio.replace(/[\s ]+/g, " ").trim(),
+        dependencia: route.dependencia,
+        slaDias: parseTiempoRespuestaDias(best.tiempoRespuesta) ?? null,
+      };
+    }
     if (opts.syntheticBaches) {
       return {
         status: "ROUTED",
