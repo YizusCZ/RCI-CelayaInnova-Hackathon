@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="122" viewBox="0 0 760 122" font-family="Inter, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="¿Cuánto tarda en clasificar?">
+<rect x="0.5" y="0.5" width="759" height="121" rx="14" fill="#ffffff" stroke="#e3e6ea"/>
+<text x="24" y="34" font-size="17" font-weight="650" fill="#191919">¿Cuánto tarda en clasificar?</text>
+<text x="24" y="56" font-size="12.5" fill="#5f6670">Tiempo por reporte de texto, de la mediana al p95. Menos es mejor.</text>
+<line x1="230" x2="230" y1="72" y2="78" stroke="#eceef1"/><text x="230" y="94" font-size="11" fill="#5f6670" text-anchor="middle">0 s</text><line x1="401.42857142857144" x2="401.42857142857144" y1="72" y2="78" stroke="#eceef1"/><text x="401.42857142857144" y="94" font-size="11" fill="#5f6670" text-anchor="middle">2 s</text><line x1="572.8571428571429" x2="572.8571428571429" y1="72" y2="78" stroke="#eceef1"/><text x="572.8571428571429" y="94" font-size="11" fill="#5f6670" text-anchor="middle">4 s</text><circle cx="30" cy="104" r="5" fill="#257de0"/><text x="40" y="108" font-size="11.5" fill="#5f6670">mediana (la mitad de los reportes tarda menos)</text><circle cx="330" cy="104" r="4" fill="#ffffff" stroke="#257de0" stroke-width="2"/><text x="340" y="108" font-size="11.5" fill="#5f6670">p95 (19 de cada 20 reportes tardan menos)</text>
+
+</svg>

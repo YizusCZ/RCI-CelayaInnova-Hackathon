@@ -222,6 +222,8 @@ function serveStatic(req: IncomingMessage, res: ServerResponse): void {
     "x-content-type-options": "nosniff",
     "referrer-policy": "no-referrer",
     "permissions-policy": "camera=(self), microphone=(self), geolocation=(self)",
+    // Only our own scripts run: an injected <script> or inline handler is refused by the browser.
+    "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; font-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
   };
   if (req.headers["if-none-match"] === f.etag) {
     res.writeHead(304, headers);

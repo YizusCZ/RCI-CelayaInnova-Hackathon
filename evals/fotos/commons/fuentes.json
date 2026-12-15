@@ -1,0 +1,167 @@
+{
+ "c01.jpg": {
+  "titulo": "A pothole in Dilova Street in Kyiv.jpg",
+  "esperado": [
+   "BACHE"
+  ],
+  "licencia": "CC0",
+  "autor": "Роман Рябенко",
+  "fuente": "https://commons.wikimedia.org/wiki/File:A_pothole_in_Dilova_Street_in_Kyiv.jpg"
+ },
+ "c02.jpg": {
+  "titulo": "Pothole in Villeray, Montréal.jpg",
+  "esperado": [
+   "BACHE"
+  ],
+  "licencia": "Public domain",
+  "autor": "Miguel Tremblay",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pothole_in_Villeray,_Montr%C3%A9al.jpg"
+ },
+ "c03.jpg": {
+  "titulo": "Pothole on local Road in County Monaghan.jpg",
+  "esperado": [
+   "BACHE"
+  ],
+  "licencia": "CC0",
+  "autor": "Computerfan0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pothole_on_local_Road_in_County_Monaghan.jpg"
+ },
+ "c04.jpg": {
+  "titulo": "Potholes in Bengaluru road.jpg",
+  "esperado": [
+   "BACHE"
+  ],
+  "licencia": "CC0",
+  "autor": "Mallikarjunasj",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Potholes_in_Bengaluru_road.jpg"
+ },
+ "c05.jpg": {
+  "titulo": "Pothole on Huntington Creek Road.JPG",
+  "esperado": [
+   "BACHE"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Jakec",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pothole_on_Huntington_Creek_Road.JPG"
+ },
+ "c06.jpg": {
+  "titulo": "Illegal dumping - geograph.org.uk - 6238303.jpg",
+  "esperado": [
+   "ESCOMBRO_ARTICULOS",
+   "TIRADERO_BALDIO",
+   "BASURA_EN_VIA"
+  ],
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Mick Garratt",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Illegal_dumping_-_geograph.org.uk_-_6238303.jpg"
+ },
+ "c07.jpg": {
+  "titulo": "Illegal dumping at Foxbar - geograph.org.uk - 214954.jpg",
+  "esperado": [
+   "ESCOMBRO_ARTICULOS",
+   "TIRADERO_BALDIO",
+   "BASURA_EN_VIA"
+  ],
+  "licencia": "CC BY-SA 2.0",
+  "autor": "John Allan",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Illegal_dumping_at_Foxbar_-_geograph.org.uk_-_214954.jpg"
+ },
+ "c08.jpg": {
+  "titulo": "Illegal dumping of rubbish - geograph.org.uk - 8039864.jpg",
+  "esperado": [
+   "ESCOMBRO_ARTICULOS",
+   "TIRADERO_BALDIO",
+   "BASURA_EN_VIA"
+  ],
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Bill Kasman",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Illegal_dumping_of_rubbish_-_geograph.org.uk_-_8039864.jpg"
+ },
+ "c09.jpg": {
+  "titulo": "Garbage bags broken by crows in Tokyo.jpg",
+  "esperado": [
+   "BASURA_EN_VIA"
+  ],
+  "licencia": "CC0",
+  "autor": "Syced",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Garbage_bags_broken_by_crows_in_Tokyo.jpg"
+ },
+ "c10.jpg": {
+  "titulo": "DOG LIES DEAD ON MAJOR TRUCKING ROAD, ROUTE 101 - NARA - 542954.jpg",
+  "esperado": [
+   "ANIMAL_EN_VIA"
+  ],
+  "licencia": "Public domain",
+  "autor": "Tomas Sennett",
+  "fuente": "https://commons.wikimedia.org/wiki/File:DOG_LIES_DEAD_ON_MAJOR_TRUCKING_ROAD,_ROUTE_101_-_NARA_-_542954.jpg"
+ },
+ "c11.jpg": {
+  "titulo": "Deaddogroute101.jpg",
+  "esperado": [
+   "ANIMAL_EN_VIA"
+  ],
+  "licencia": "Public domain",
+  "autor": "Environmental Protection Agency",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Deaddogroute101.jpg"
+ },
+ "c12.jpg": {
+  "titulo": "Broken Lamp, Roding Lane South - geograph.org.uk - 7742323.jpg",
+  "esperado": [
+   "LAMPARA_SIN_CRISTAL",
+   "LAMPARA_POR_CAER",
+   "LAMPARA_APAGADA",
+   "POSTE_DANADO"
+  ],
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Des Blenkinsopp",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Broken_Lamp,_Roding_Lane_South_-_geograph.org.uk_-_7742323.jpg"
+ },
+ "c13.jpg": {
+  "titulo": "Broken lamp post, Verhorechye.jpg",
+  "esperado": [
+   "POSTE_DANADO",
+   "POSTE_LADEADO",
+   "LAMPARA_POR_CAER",
+   "LINEA_COLGADA"
+  ],
+  "licencia": "CC BY 3.0",
+  "autor": "Дмитрий Cкляренко",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Broken_lamp_post,_Verhorechye.jpg"
+ },
+ "c14.jpg": {
+  "titulo": "Kohlman Park Broken Swing - Maplewood, MN - panoramio.jpg",
+  "esperado": [
+   "JUEGOS_INFANTILES_DANADOS"
+  ],
+  "licencia": "CC BY 3.0",
+  "autor": "Gabriel Vanslette",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kohlman_Park_Broken_Swing_-_Maplewood,_MN_-_panoramio.jpg"
+ },
+ "c15.jpg": {
+  "titulo": "Unchained swing, Provenierswijk, Rotterdam (2023) 01.jpg",
+  "esperado": [
+   "JUEGOS_INFANTILES_DANADOS"
+  ],
+  "licencia": "CC BY-SA 4.0",
+  "autor": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 22:18, 26 May 2023 (UTC)",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Unchained_swing,_Provenierswijk,_Rotterdam_(2023)_01.jpg"
+ },
+ "c16.jpg": {
+  "titulo": "Bee swarm in Plymouth.jpg",
+  "esperado": [
+   "ENJAMBRE_ABEJAS"
+  ],
+  "licencia": "CC BY-SA 3.0",
+  "autor": "Nilfanion",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bee_swarm_in_Plymouth.jpg"
+ },
+ "c17.jpg": {
+  "titulo": "Bee swarm in hawthorn tree - geograph.org.uk - 2953524.jpg",
+  "esperado": [
+   "ENJAMBRE_ABEJAS"
+  ],
+  "licencia": "CC BY-SA 2.0",
+  "autor": "Richard Law",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bee_swarm_in_hawthorn_tree_-_geograph.org.uk_-_2953524.jpg"
+ }
+}

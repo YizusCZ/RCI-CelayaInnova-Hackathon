@@ -26,10 +26,10 @@ import {
 import { getRoute, resolveRouting, runCascade, type CascadeDeps } from "@celaya/ai";
 import type { GeoResolver } from "@celaya/geo";
 import { SiacError, buildPeticion, type MunicipalGateway } from "@celaya/siac-gateway";
-import { DETALLE_PENDIENTE, preguntaFaltante, pushAvance, pushRecibido } from "@celaya/voz";
+import { DETALLE_PENDIENTE, DETALLE_SIAC_SIN_RESPUESTA, preguntaFaltante, pushAvance, pushRecibido } from "@celaya/voz";
 import type { Db, EventRow, ReportRow } from "../db.ts";
 import { HttpError } from "../http.ts";
-import { evidenceToken, reportId as newReportId } from "../security.ts";
+import { evidenceToken, reportId as newReportId, openContact, sealContact } from "../security.ts";
 import type { CatalogService } from "./catalog.ts";
 import { findDuplicate } from "./duplicates.ts";
 import type { MediaRepository } from "./media.ts";
@@ -47,6 +47,13 @@ export interface ReportServiceDeps {
   /** Prefix every peticion with PRUEBA TECNICA - NO ATENDER (SIAC_TEST_PREFIX). */
   testPrefix: boolean;
   syntheticBaches: boolean;
+  /**
+   * Accept the demo location (DEMO_FALLBACK) and points outside Celaya, filed as test reports.
+   * Off in production: a made-up location would merge unrelated reports as duplicates of one spot.
+   */
+  allowTestLocations?: boolean;
+  /** AES-256 key for the opt-in citizen contact while it waits for the SIAC call (see security.ts). */
+  contactKey: Buffer;
   correctionWindowMs?: number;
   pollIntervalMs?: number;
   log?: (msg: string, extra?: Record<string, unknown>) => void;
@@ -64,6 +71,27 @@ const DEDUP_MIN_RULES_P = 0.7;
 const MAX_SIAC_ATTEMPTS = 5;
 const ABANDONED_HOLD_MS = 5 * 60_000;
 const ACCESSIBLE_WINDOW_MS = 10 * 60_000;
+const CONTACT_TTL_MS = 30 * 60_000;
+/** While SIAC is down, probe it (read-only catalog call) with backoff: 30 s, 1 min, 2 min ... up to 10 min. */
+const SIAC_PROBE_BASE_MS = 30_000;
+const SIAC_PROBE_MAX_MS = 10 * 60_000;
+/** HTTP status codes a proxy returns when the request never reached SIAC (same set the gateway fails over on). */
+const SIAC_NOT_DELIVERED = new Set([404, 502, 503, 504]);
+
+/** True when the error proves the request never reached SIAC (network/TLS error or proxy 404/502/503/504). */
+function siacNotDelivered(err: unknown): boolean {
+  if (!(err instanceof SiacError) || err.kind !== "HTTP") return false;
+  return err.statusCode === undefined || err.statusCode === null || SIAC_NOT_DELIVERED.has(err.statusCode);
+}
+
+export interface SiacStatus {
+  disponible: boolean;
+  /** ISO time of the first failure of the current outage. */
+  sinRespuestaDesde: string | null;
+  fallosSeguidos: number;
+  ultimoError: string | null;
+  proximoIntento: string | null;
+}
 
 /** YYYY-MM-DD in America/Mexico_City (UTC-6). */
 function mxDate(ms: number): string {
@@ -73,8 +101,12 @@ function mxDate(ms: number): string {
 export class ReportService {
   private readonly d: ReportServiceDeps;
   private readonly now: () => number;
-  /** Citizen contact lives ONLY here (process memory) until the SIAC call (§5.1, §5.7). */
-  private readonly ephemeralContacts = new Map<string, { contact: EphemeralContact; expires: number }>();
+  /**
+   * SIAC outage tracker (process memory). While set, commits skip the SOAP call and queue the report
+   * as PENDIENTE_CANALIZACION; the sweeper probes SIAC with backoff and flushes the queue when it answers.
+   * Not-delivered failures do not count toward MAX_SIAC_ATTEMPTS, so a long outage never strands a report.
+   */
+  private siacOutage: { since: number; failures: number; lastError: string; nextProbeAt: number } | null = null;
 
   constructor(deps: ReportServiceDeps) {
     this.d = deps;
@@ -87,6 +119,45 @@ export class ReportService {
 
   private log(msg: string, extra?: Record<string, unknown>): void {
     this.d.log?.(msg, extra);
+  }
+
+  siacStatus(): SiacStatus {
+    const o = this.siacOutage;
+    return {
+      disponible: !o,
+      sinRespuestaDesde: o ? this.iso(o.since) : null,
+      fallosSeguidos: o?.failures ?? 0,
+      ultimoError: o?.lastError ?? null,
+      proximoIntento: o ? this.iso(o.nextProbeAt) : null,
+    };
+  }
+
+  private markSiacDown(err: unknown): void {
+    const t = this.now();
+    const failures = (this.siacOutage?.failures ?? 0) + 1;
+    const wait = Math.min(SIAC_PROBE_BASE_MS * 2 ** (failures - 1), SIAC_PROBE_MAX_MS);
+    const lastError = err instanceof Error ? err.message : String(err);
+    if (!this.siacOutage) this.log("siac.down", { error: lastError });
+    this.siacOutage = { since: this.siacOutage?.since ?? t, failures, lastError, nextProbeAt: t + wait };
+  }
+
+  private markSiacUp(): void {
+    if (this.siacOutage) this.log("siac.up", { downSince: this.iso(this.siacOutage.since), failures: this.siacOutage.failures });
+    this.siacOutage = null;
+  }
+
+  /** True when SIAC may be called now. During an outage, probes it (read-only) once the backoff expires. */
+  private async siacReady(): Promise<boolean> {
+    if (!this.siacOutage) return true;
+    if (this.now() < this.siacOutage.nextProbeAt) return false;
+    try {
+      await this.d.gateway.getAreas();
+      this.markSiacUp();
+      return true;
+    } catch (err) {
+      this.markSiacDown(err);
+      return false;
+    }
   }
 
   getRow(id: string): ReportRow | undefined {
@@ -130,6 +201,10 @@ export class ReportService {
   async create(installId: string, meta: ReportCreateMeta, photo?: MediaPart, audio?: MediaPart): Promise<{ status: number; body: ReportCreateResponse }> {
     const prior = this.d.db.prepare("SELECT response_json FROM client_requests WHERE client_id = ?").get(meta.clientId) as { response_json: string } | undefined;
     if (prior) return { status: 200, body: JSON.parse(prior.response_json) as ReportCreateResponse };
+    const allowTest = this.d.allowTestLocations ?? true;
+    if (!allowTest && meta.location.source === "DEMO_FALLBACK") {
+      throw new HttpError(422, "LOCATION_REQUIRED", "A real device or photo location is required");
+    }
 
     const token = evidenceToken();
     const mime = (photo?.mime ?? "image/jpeg") as "image/jpeg" | "image/png" | "image/webp";
@@ -145,6 +220,9 @@ export class ReportService {
         this.d.cascade,
       ),
     ]);
+    if (!allowTest && geo.outsideMunicipality) {
+      throw new HttpError(422, "OUTSIDE_MUNICIPALITY", "The location is outside the municipality of Celaya");
+    }
     const { classification, ai } = cascade;
     const routing = resolveRouting(classification, { catalog: this.d.catalog, syntheticBaches: this.d.syntheticBaches });
     const place = geo.place;
@@ -231,7 +309,9 @@ export class ReportService {
     this.addEvent(id, "CAPTURADO", "APP", null, meta.capturedAt, `${id}|capturado`);
     this.addEvent(id, "CLASIFICADO_IA", "IA", `${classification.titulo_ciudadano} | p=${Math.round(ai.final.pCalibrated * 100)}% | ${ai.final.decididoPor}`, created, `${id}|ia`);
     if (meta.ephemeralContact && estado === "PENDING_COMMIT") {
-      this.ephemeralContacts.set(id, { contact: meta.ephemeralContact, expires: nowMs + 30 * 60_000 });
+      // Encrypted, so any instance can send it to SIAC; erased on send and after CONTACT_TTL_MS.
+      const sealed = sealContact(this.d.contactKey, id, { contact: meta.ephemeralContact, expires: nowMs + CONTACT_TTL_MS });
+      this.d.db.prepare("UPDATE reports SET contact_enc = ? WHERE id = ?").run(sealed, id);
     }
 
     const body: ReportCreateResponse = {
@@ -282,7 +362,15 @@ export class ReportService {
       return row;
     }
 
-    const contact = this.ephemeralContacts.get(id);
+    // SIAC is known to be down and not due for a probe: queue without waiting on a dead endpoint.
+    const queueForSiac = (): ReportRow => {
+      const row = setState("PENDIENTE_CANALIZACION", ", commit_attempts = MAX(commit_attempts - 1, 0)");
+      this.addEvent(id, "PENDIENTE_CANALIZACION", "APP", DETALLE_SIAC_SIN_RESPUESTA, this.iso(), `${id}|siac-espera`);
+      return row;
+    };
+    if (this.siacOutage && this.now() < this.siacOutage.nextProbeAt) return queueForSiac();
+
+    const contact = openContact<{ contact: EphemeralContact; expires: number }>(this.d.contactKey, id, locked.contact_enc);
     const peticion = buildPeticion({
       categoria: locked.categoria,
       subtipo: locked.subtipo,
@@ -309,8 +397,8 @@ export class ReportService {
         peticion,
         ...(contact && contact.expires > this.now() ? contact.contact : {}),
       });
-      this.ephemeralContacts.delete(id);
-      const row = setState("RECIBIDO", ", folio = ?, estado_siac_codigo = 1", folio);
+      this.markSiacUp();
+      const row = setState("RECIBIDO", ", folio = ?, estado_siac_codigo = 1, contact_enc = NULL", folio);
       this.addEvent(id, "RECIBIDO", "SIAC", `Folio SIAC #${folio}`, this.iso(), `${id}|recibido`);
       const msg = pushRecibido(folio);
       void this.d.push.notifyReport(id, msg.title, msg.body);
@@ -320,6 +408,10 @@ export class ReportService {
       const kind = err instanceof SiacError ? err.kind : "HTTP";
       this.log("report.commit_failed", { id, kind, message: err instanceof Error ? err.message : String(err) });
       if (kind === "TIMEOUT") return setState("NEEDS_RECONCILIATION"); // never retry blindly (§4.4.1)
+      if (siacNotDelivered(err)) {
+        this.markSiacDown(err);
+        return queueForSiac(); // outage, not a rejection: does not use up an attempt
+      }
       return setState("PENDIENTE_CANALIZACION"); // definite failure: sweeper retries later
     }
   }
@@ -606,7 +698,9 @@ export class ReportService {
       this.d.db.prepare("UPDATE reports SET estado = 'CORRECTED_READY', updated_at = ? WHERE id = ? AND estado = 'HALTED_FOR_CORRECTION'").run(this.iso(), id);
       if ((await this.commitLocked(id, ["CORRECTED_READY"]))?.estado === "RECIBIDO") committed++;
     }
-    for (const id of ids(
+    // Queued reports and status polling need SIAC: skip them (one cheap probe) while it is down.
+    const siacUp = await this.siacReady();
+    for (const id of !siacUp ? [] : ids(
       "SELECT id FROM reports WHERE estado = 'PENDIENTE_CANALIZACION' AND routing_status = 'ROUTED' AND commit_attempts < ? AND updated_at <= ?",
       MAX_SIAC_ATTEMPTS,
       this.iso(nowMs - 60_000),
@@ -615,7 +709,7 @@ export class ReportService {
     }
     // ROUTING_PENDING (e.g. Baches with empty area 157): re-resolve against the refreshed catalog.
     await this.d.catalog.refresh();
-    for (const row of this.d.db.prepare("SELECT * FROM reports WHERE estado = 'PENDIENTE_CANALIZACION' AND routing_status = 'ROUTING_PENDING'").all() as unknown as ReportRow[]) {
+    for (const row of (siacUp ? this.d.db.prepare("SELECT * FROM reports WHERE estado = 'PENDIENTE_CANALIZACION' AND routing_status = 'ROUTING_PENDING'").all() : []) as unknown as ReportRow[]) {
       const routing = resolveRouting(JSON.parse(row.classification_json) as Classification, { catalog: this.d.catalog, syntheticBaches: this.d.syntheticBaches });
       if (routing.status !== "ROUTED") continue;
       this.d.db
@@ -625,14 +719,22 @@ export class ReportService {
     }
 
     const pollEvery = this.d.pollIntervalMs ?? 600_000;
-    const toPoll = this.d.db
+    const toPoll = !siacUp ? [] : this.d.db
       .prepare(
         `SELECT * FROM reports WHERE estado IN ('RECIBIDO', 'EN_PROCESO') AND folio IS NOT NULL
          AND (last_polled_at IS NULL OR last_polled_at <= ?) ORDER BY last_polled_at IS NOT NULL, last_polled_at LIMIT 25`,
       )
       .all(this.iso(nowMs - pollEvery)) as unknown as ReportRow[];
     for (const row of toPoll) await this.pollStatus(row);
-    for (const [k, v] of this.ephemeralContacts) if (v.expires < nowMs) this.ephemeralContacts.delete(k);
+    // Rate-limit hits older than the longest window (24 h) are no longer needed.
+    this.d.db.prepare("DELETE FROM rate_hits WHERE at < ?").run(nowMs - 24 * 3600_000);
+    // Contact data never outlives its purpose: erase it once sent, closed or older than the TTL.
+    this.d.db
+      .prepare(
+        `UPDATE reports SET contact_enc = NULL, updated_at = ? WHERE contact_enc IS NOT NULL
+         AND (estado NOT IN ('PENDING_COMMIT', 'COMMITTING', 'CORRECTED_READY', 'HALTED_FOR_CORRECTION', 'PENDIENTE_CANALIZACION') OR created_at < ?)`,
+      )
+      .run(this.iso(nowMs), this.iso(nowMs - CONTACT_TTL_MS));
     return { committed, retried, rerouted, polled: toPoll.length };
   }
 }

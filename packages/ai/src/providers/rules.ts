@@ -33,7 +33,7 @@ const OUT_OF_SCOPE: ReadonlyArray<readonly [FueraDeAlcanceCode, RegExp]> = [
 
 const SUBTIPO_RULES: ReadonlyArray<readonly [SubtipoCanonico, RegExp, number]> = [
   // Recolección (before transporte: "camion de la basura")
-  ["NO_PASO_RUTA", /\b((camion|carro|ruta) de (la )?basura\b.{0,40}\bno (paso|ha pasado|vino|ha venido)|no (paso|ha pasado|vino) (el )?(camion|carro) de (la )?basura|no (han )?recog\w* la basura)\b/, 0.75],
+  ["NO_PASO_RUTA", /\b((camion|carro|ruta) de (la )?basura\b.{0,40}\bno (paso|ha pasado|vino|ha venido)|no (paso|pasa|ha pasado|vino|viene) (el )?(camion|carro) de (la )?basura|no (han )?recog\w* la basura)\b/, 0.75],
   ["QUEJA_PERSONAL_ASEO", /\b(recolector\w*|basurer\w*|personal de aseo)\b.{0,40}\b(grosero\w*|cobr\w*|propina|maltrat\w*)\b/, 0.7],
   ["RECOLECCION_DOMICILIARIA", /\b(recoleccion (domiciliaria|de basura)|pasen por la basura)\b/, 0.6],
   // Animal muerto

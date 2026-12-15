@@ -53,6 +53,7 @@ export const DecididoPorSchema = z.enum([
   "MULTI_FAMILY_CONSENSUS",
   "CONTRASTIVE_ARBITER",
   "RULES",
+  "DISTILLED",
   "USER_CORRECTION",
 ]);
 export type DecididoPor = z.infer<typeof DecididoPorSchema>;

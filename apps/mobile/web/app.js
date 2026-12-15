@@ -84,7 +84,32 @@ function show(view) {
   document.body.classList.toggle("immersive", view === "detail");
   if (view !== "detail") clearInterval(state.detailTimer);
   window.scrollTo(0, 0);
+  currentView = view;
+  syncHistory();
 }
+
+// ---- Back button (Android, browser) -------------------------------------------------------
+// Inicio is the root. Any other screen keeps ONE history entry above it, so "back" walks the app
+// (detail → list → inicio) instead of closing it. Only "back" on Inicio leaves the app.
+let currentView = "home";
+let guarded = false;
+let skipPop = false;
+function syncHistory() {
+  if (currentView !== "home" && !guarded) { history.pushState({ celaya: 1 }, ""); guarded = true; }
+  else if (currentView === "home" && guarded) { guarded = false; skipPop = true; history.back(); }
+}
+/** Goes one step back inside the app; `false` when already on Inicio (the shell may then close). */
+window.celayaBack = () => {
+  if (currentView === "home") return false;
+  if (currentView === "detail") go("list");
+  else go("home");
+  return true;
+};
+window.addEventListener("popstate", () => {
+  if (skipPop) { skipPop = false; return; }
+  guarded = false;
+  window.celayaBack();
+});
 function go(tab) {
   show(tab);
   if (tab === "list") renderList();
@@ -156,25 +181,39 @@ document.addEventListener("error", (e) => {
 }, true);
 
 // ------------------------------------------------------------------ Location --------------
+// Test location only for presentations (open the app with ?demo=1). Citizens never get a made-up
+// location: otherwise every report without GPS would land on the same spot and be merged as duplicates.
+const DEMO_MODE = (() => {
+  const q = new URLSearchParams(location.search).get("demo");
+  if (q === "1") sessionStorage.setItem("demo", "1");
+  if (q === "0") sessionStorage.removeItem("demo");
+  return sessionStorage.getItem("demo") === "1";
+})();
 function locationForReport() {
-  if ($("opt-jury").checked) return { ...DEMO_LOCATION, source: "DEMO_FALLBACK" };
   if (state.photoGps) return { ...state.photoGps, source: "PHOTO_EXIF" };
   if (state.device) return { ...state.device, source: "DEVICE_GPS" };
-  return { ...DEMO_LOCATION, source: "DEMO_FALLBACK" };
+  if (DEMO_MODE) return { ...DEMO_LOCATION, source: "DEMO_FALLBACK" };
+  return null;
 }
 function renderLoc() {
   const l = locationForReport();
+  updateSend();
+  if (!l) {
+    $("loc").textContent = state.locError ?? "Buscando tu ubicación…";
+    return;
+  }
   const label = { DEVICE_GPS: "Ubicación del GPS de tu teléfono", PHOTO_EXIF: "Ubicación guardada en la foto", DEMO_FALLBACK: "Ubicación de prueba en Zona Centro" }[l.source];
   $("loc").textContent = `${label} · ${l.lat.toFixed(5)}, ${l.lng.toFixed(5)}`;
 }
 function locate() {
   if (!("geolocation" in navigator) || !window.isSecureContext) {
-    $("loc").textContent = "Este navegador no permite usar el GPS aquí (requiere HTTPS). Usaremos la ubicación de la foto o la de prueba.";
+    state.locError = "Este navegador no permite usar el GPS aquí. Toma la foto en el lugar del problema para usar su ubicación.";
+    renderLoc();
     return;
   }
   navigator.geolocation.getCurrentPosition(
     (p) => { state.device = { lat: p.coords.latitude, lng: p.coords.longitude, accuracyM: Math.round(p.coords.accuracy) }; renderLoc(); },
-    () => { renderLoc(); },
+    () => { state.locError = "No pudimos obtener tu ubicación. Activa el GPS del teléfono o toma la foto en el lugar del problema."; renderLoc(); },
     { enableHighAccuracy: true, timeout: 8000, maximumAge: 30000 },
   );
 }
@@ -213,7 +252,6 @@ $("preview-clear").addEventListener("click", () => {
 const saveDraft = () => store.set("draft", $("text").value.slice(0, 500));
 $("text").addEventListener("input", () => { updateSend(); saveDraft(); });
 if (store.get("draft", "")) { $("text").value = store.get("draft", ""); }
-$("opt-jury").addEventListener("change", renderLoc);
 function renderAnon() {
   const anon = $("opt-anon").checked;
   $("contact").hidden = anon;
@@ -306,9 +344,12 @@ function inputMode() {
   return "TEXT_ONLY";
 }
 function updateSend() {
-  const ok = !!state.photoB64 || !!state.audio || $("text").value.trim().length >= 3;
-  $("send").disabled = !ok;
-  $("send-hint").hidden = ok;
+  const content = !!state.photoB64 || !!state.audio || $("text").value.trim().length >= 3;
+  const located = !!locationForReport();
+  $("send").disabled = !(content && located);
+  $("send-hint").hidden = content && located;
+  if (!located && content) $("send-hint").textContent = "Necesitamos la ubicación del problema. Activa el GPS o toma la foto en el lugar.";
+  else if (!content) $("send-hint").textContent = "Agrega una foto, una nota de voz o una descripción.";
 }
 
 // ------------------------------------------------------------------ Outbox (offline) ------
@@ -347,7 +388,7 @@ function buildPayload(forceNew = false) {
     location: locationForReport(),
     capturedAt: new Date().toISOString(),
     accessibilityNoTimer: $("opt-a11y").checked,
-    modoPruebaJurado: $("opt-jury").checked,
+    modoPruebaJurado: DEMO_MODE,
     forceNew,
     locale: "es-MX",
   };
@@ -430,7 +471,7 @@ function renderResult(r) {
   state.current = r;
   clearInterval(state.timer);
   const title = acentos(r.classification?.titulo_ciudadano ?? "Reporte");
-  const outside = r.outsideMunicipality ? `<p class="notice">Tu ubicación está fuera de Celaya; usamos la ubicación de prueba y el reporte se marca como prueba.</p>` : "";
+  const outside = r.outsideMunicipality ? `<p class="notice">Tu ubicación está fuera de Celaya; el reporte se guardó como prueba y no lo atenderá el Municipio.</p>` : "";
 
   if (r.deduplicatedIntoReportId) {
     const d = r.duplicates[0];

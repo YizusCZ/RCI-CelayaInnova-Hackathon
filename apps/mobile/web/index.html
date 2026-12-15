@@ -3,8 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <script>if (/CelayaReportaAndroid/.test(navigator.userAgent)) document.documentElement.classList.add("native-shell");</script>
-  <script>try { const t = JSON.parse(localStorage.getItem("cr:theme") || "null"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+  <script src="/boot.js"></script>
   <meta name="theme-color" content="#f4f6f8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
   <title>Celaya Reporta</title>
@@ -301,11 +300,6 @@
           <input id="opt-a11y" class="switch" type="checkbox" role="switch"></label>
       </div>
 
-      <div class="section-head"><h2>Demostración</h2></div>
-      <div class="card" style="margin-top:-8px">
-        <label class="check"><span class="grow"><strong>Modo prueba jurado</strong><span class="sub">Usa una ubicación de prueba en Zona Centro</span></span>
-          <input id="opt-jury" class="switch" type="checkbox" role="switch"></label>
-      </div>
     </section>
   </main>
 

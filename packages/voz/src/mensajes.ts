@@ -79,6 +79,9 @@ export const PASO_CIUDADANO: Record<string, string> = {
 
 export const DETALLE_PENDIENTE = "SIAC aún no tiene un servicio activo para este reporte.";
 
+/** SIAC caído: el reporte queda en cola y el sweeper lo envía al volver (sin prometer plazo). */
+export const DETALLE_SIAC_SIN_RESPUESTA = "El sistema del municipio no responde por ahora. Tu reporte queda guardado y se envía solo en cuanto vuelva.";
+
 // ------------------------------------------------------------------ Errores para la app -------
 
 /** Código de error del API → texto que puede leer la ciudadanía. */
@@ -97,6 +100,8 @@ export const ERROR_CIUDADANO: Record<string, string> = {
   VALIDATION_ERROR: "Falta un dato para enviar el reporte. ¿Agregaste una foto, una nota de voz o una descripción?",
   INVALID_JSON: "No pudimos leer el reporte. Intenta enviarlo de nuevo.",
   UNKNOWN_SUBTIPO: "Esa opción ya no está disponible. Elige otra de la lista.",
+  LOCATION_REQUIRED: "Necesitamos la ubicación del problema. Activa el GPS o toma la foto en el lugar.",
+  OUTSIDE_MUNICIPALITY: "Esa ubicación está fuera de Celaya. Este servicio solo recibe reportes del municipio.",
 };
 
 export function errorCiudadano(codigo: string): string {

@@ -129,6 +129,18 @@ export function coerceClassification(raw: unknown): Classification {
   return parsed.data;
 }
 
+/**
+ * Removes contact data (phones, e-mails, links, @usuarios) from text that reaches SIAC or the crews.
+ * The citizen chooses to share contact only through the opt-in form, never through the description.
+ */
+export function redactPII(text: string): string {
+  return text
+    .replace(/https?:\/\/\S+|www\.\S+/gi, "[enlace]")
+    .replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, "[correo]")
+    .replace(/(?<![\w])@\w{3,}/g, "[usuario]")
+    .replace(/(\+?\d[\d\s().-]{6,}\d)/g, (m) => (m.replace(/\D/g, "").length >= 7 ? "[telefono]" : m));
+}
+
 /** Builds a full Classification from a routing entry (used by the rules-only path). */
 export function classificationFromRoute(
   subtipo: string,
@@ -156,7 +168,7 @@ export function classificationFromRoute(
     severidad: route?.severidadBase ?? 3,
     urgencia: route?.urgenciaBase ?? "MEDIA",
     riesgos: [...(route?.riesgosBase ?? [])],
-    resumen_tecnico: `${route?.titulo ?? "Reporte ciudadano"}. ${opts.transcript ? `Ciudadano: ${opts.transcript.trim().slice(0, 200)}` : ""}`.trim(),
+    resumen_tecnico: `${route?.titulo ?? "Reporte ciudadano"}. ${opts.transcript ? `Ciudadano: ${redactPII(opts.transcript.trim()).slice(0, 200)}` : ""}`.trim(),
     titulo_ciudadano: route?.titulo ?? "Reporte ciudadano",
     privacidad: { rostros_detectados: false, placas_detectadas: false, cajas_difuminado: [] },
   });

@@ -12,10 +12,12 @@ import type {
 } from "@celaya/contracts";
 import { MemoryProviderHealth, type ProviderHealth } from "./breaker.ts";
 import { DEFAULT_CALIBRATOR_WEIGHTS, DEFAULT_TAU, calibrateConfidence, visualClarityScore } from "./calibrator.ts";
-import { anilloFor, classificationFromRoute } from "./normalize.ts";
+import { anilloFor, classificationFromRoute, redactPII } from "./normalize.ts";
 import { ProviderError, type AIProvider, type SpeechToText } from "./providers/base.ts";
 import { classifyByRules, normalizeText, type RulesVerdict } from "./providers/rules.ts";
 import { getRoute } from "./routing-map.ts";
+import { predecir, type ModeloAlumno } from "./destilado/alumno.ts";
+import type { FueraDeAlcanceCode } from "@celaya/contracts";
 
 export interface CascadeInput {
   inputMode: InputMode;
@@ -85,7 +87,14 @@ export interface CascadeDeps {
   budgetMs?: number;
   /** Speech-to-text wait (separate from budgetMs: audio models can be much slower). Default 55 s. */
   sttTimeoutMs?: number;
+  /**
+   * Text classifier distilled from a large model (destilado/alumno.ts). Runs in-process ($0, no quota) and
+   * is only consulted when no external model answered and the lexicon was not enough. null disables it.
+   */
+  distilled?: ModeloAlumno | null;
 }
+
+const EXTERNOS: ReadonlySet<string> = new Set<FueraDeAlcanceCode>(["JUMAPA_AGUA", "EMERGENCIA_911", "CFE_DOMICILIARIO", "PREDIO_PRIVADO_CON_COSTO", "OTRA_DEPENDENCIA"]);
 
 /** Phrases that flip the meaning of a lexical match ("ya arreglaron el bache", "no es un bache"). */
 const NEGATION = /\b(ya (lo |la |los |las )?(arreglaron|repararon|quitaron|recogieron|taparon|compusieron|atendieron)|no es (un|una|el|la)|ya no (hay|esta))\b/;
@@ -153,10 +162,17 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
 
   // ---- Stage 0b: lexical prior ---------------------------------------------------------------
   const t0 = performance.now();
-  const rules = classifyByRules(transcript);
-  stages.push({ stage: 0, provider: "rules", subtipo: rules?.subtipo ?? null, p: rules?.p ?? null, ms: Math.round(performance.now() - t0) });
+  // "Ya arreglaron el bache" / "no es un bache": the lexicon match describes something that is NOT a
+  // current problem, so it must never route the report by itself (the models still see the text).
+  const negated = NEGATION.test(normalizeText(transcript));
+  const lexical = classifyByRules(transcript);
+  const rules = negated && lexical && !lexical.fueraDeAlcance ? null : lexical;
+  stages.push({ stage: 0, provider: "rules", subtipo: lexical?.subtipo ?? null, p: lexical?.p ?? null, ms: Math.round(performance.now() - t0) });
 
-  const finish = (classification: Classification, decision: AIDecision, decididoPor: DecididoPor, pRaw: number, pCal: number, escalated: boolean, cacheHit = false): CascadeResult => ({
+  const finish = (raw: Classification, decision: AIDecision, decididoPor: DecididoPor, pRaw: number, pCal: number, escalated: boolean, cacheHit = false): CascadeResult => {
+    // Defense in depth: whatever a model wrote, contact data never reaches SIAC or the crew sheet.
+    const classification = { ...raw, titulo_ciudadano: redactPII(raw.titulo_ciudadano), resumen_tecnico: redactPII(raw.resumen_tecnico) };
+    return {
     classification,
     transcript,
     ai: {
@@ -175,7 +191,8 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
       cacheHit,
       costUsd: Number(costUsd.toFixed(6)),
     },
-  });
+  };
+  };
 
   // Out-of-scope keywords (JUMAPA, 911, CFE, predio privado) short-circuit without spending quota.
   if (rules?.fueraDeAlcance) {
@@ -184,7 +201,7 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
 
   // Confident text/voice report: the lexicon already knows the SIAC service, so skip the LLM.
   const shortCircuitP = deps.rulesShortCircuitP ?? 0.7;
-  if (shortCircuitP > 0 && !hasImage && rules && getRoute(rules.subtipo) && rules.p >= shortCircuitP && !NEGATION.test(normalizeText(transcript))) {
+  if (shortCircuitP > 0 && !hasImage && rules && getRoute(rules.subtipo) && rules.p >= shortCircuitP) {
     return finish(rulesClassification(rules, hasImage, transcript), "AUTO_SEND", "RULES", rules.p, rules.p, false);
   }
 
@@ -243,6 +260,19 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
   const fallbackWithoutAI = (): CascadeResult => {
     if (rules && getRoute(rules.subtipo)) {
       return finish(rulesClassification(rules, hasImage, transcript), "AUTO_SEND", "RULES", rules.p, rules.p, false);
+    }
+    const alumno = deps.distilled && transcript ? predecir(deps.distilled, transcript) : null;
+    if (alumno) stages.push({ stage: 0, provider: "distilled", subtipo: alumno.etiqueta, p: Number(alumno.p.toFixed(4)), ms: 0 });
+    if (alumno && alumno.p >= deps.distilled!.umbral) {
+      if (EXTERNOS.has(alumno.etiqueta)) {
+        const c = classificationFromRoute("OTRO", { confianza: alumno.p, hasImage, transcript: transcript ?? undefined });
+        return finish({ ...c, anillo: null, fuera_de_alcance: alumno.etiqueta as FueraDeAlcanceCode, titulo_ciudadano: "Fuera de alcance municipal" }, "REDIRECT_EXTERNAL", "DISTILLED", alumno.p, alumno.p, false);
+      }
+      if (getRoute(alumno.etiqueta)) {
+        const c = classificationFromRoute(alumno.etiqueta, { confianza: alumno.p, hasImage, transcript: transcript ?? undefined });
+        return finish(c, "AUTO_SEND", "DISTILLED", alumno.p, alumno.p, false);
+      }
+      // NO_VALIDO ("ya lo arreglaron", saludos): nunca se descarta solo; se le pregunta al vecino.
     }
     const manual = classificationFromRoute("OTRO", { confianza: 0, hasImage, transcript: transcript ?? undefined });
     return finish(manual, "MANUAL_LAST_RESORT", "RULES", 0, 0, false);

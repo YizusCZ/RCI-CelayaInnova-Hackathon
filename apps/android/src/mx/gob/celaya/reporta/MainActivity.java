@@ -272,6 +272,11 @@ public class MainActivity extends Activity {
             }
         });
 
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                    android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::handleBack);
+        }
+
         ensurePerms(Manifest.permission.CAMERA, Manifest.permission.ACCESS_FINE_LOCATION,
                 Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.RECORD_AUDIO);
         WebView.setWebContentsDebuggingEnabled(BuildConfig.DEBUG);
@@ -332,11 +337,20 @@ public class MainActivity extends Activity {
         }
     }
 
-    @Override
-    public void onBackPressed() {
-        if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+    /**
+     * Back walks the app's own screens (detail → list → Inicio) through window.celayaBack();
+     * only on Inicio does it leave, and then it just sends the app to the background.
+     * Android 13+ with targetSdk 36 uses predictive back and never calls onBackPressed, hence the callback.
+     */
+    private void handleBack() {
+        if (offlineShown || web == null) { moveTaskToBack(true); return; }
+        web.evaluateJavascript("(window.celayaBack && window.celayaBack()) ? 1 : 0", r -> {
+            if (!"1".equals(r)) moveTaskToBack(true);
+        });
     }
+
+    @Override
+    public void onBackPressed() { handleBack(); }
 
     @Override
     protected void onSaveInstanceState(Bundle out) {

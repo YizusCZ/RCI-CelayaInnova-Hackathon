@@ -6,7 +6,8 @@ import { DatabaseSync } from "node:sqlite";
  * Local persistence on `node:sqlite` (zero dependencies). The schema mirrors the Postgres design in
  * PLAN §5.7 (minus PostGIS): every FSM transition is a single-statement Compare-And-Swap
  * `UPDATE ... WHERE estado IN (...) RETURNING *`, so concurrent commit / hold / sweeper calls are safe.
- * No citizen PII is stored (contact data only lives in process memory until the SIAC call).
+ * Citizen contact data (only when the citizen opts in) is kept AES-256-GCM encrypted in
+ * `reports.contact_enc` until the SIAC call, then erased; it expires after 30 minutes either way.
  */
 const SCHEMA = `
 PRAGMA journal_mode = WAL;
@@ -121,6 +122,14 @@ CREATE TABLE IF NOT EXISTS media (
   created_at TEXT NOT NULL
 );
 
+-- Sliding-window rate limits shared by every instance (merged through the cloud snapshot).
+CREATE TABLE IF NOT EXISTS rate_hits (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  key TEXT NOT NULL,
+  at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS rate_hits_key ON rate_hits (key, at);
+
 CREATE TABLE IF NOT EXISTS evidence_media (
   token TEXT PRIMARY KEY,
   sha256 TEXT NOT NULL REFERENCES media(sha256)
@@ -170,6 +179,7 @@ export interface ReportRow {
   accessibility_no_timer: number;
   estado_siac_codigo: number | null;
   last_polled_at: string | null;
+  contact_enc: string | null;
   captured_at: string;
   created_at: string;
   updated_at: string;
@@ -188,6 +198,9 @@ export function openDatabase(path: string): DatabaseSync {
   if (path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
   const db = new DatabaseSync(path);
   db.exec(SCHEMA);
+  // Additive migrations for databases created by older versions (snapshots restored from Blob).
+  const cols = new Set((db.prepare("PRAGMA table_info(reports)").all() as Array<{ name: string }>).map((c) => c.name));
+  if (!cols.has("contact_enc")) db.exec("ALTER TABLE reports ADD COLUMN contact_enc TEXT");
   return db;
 }
 

@@ -5,6 +5,7 @@ import { GeminiProvider } from "./providers/gemini.ts";
 import { GeminiSpeechToText } from "./providers/gemini-stt.ts";
 import { GroqWhisper } from "./providers/groq-whisper.ts";
 import { OpenAICompatProvider } from "./providers/openai-compat.ts";
+import { modeloAlumno } from "./destilado/alumno.ts";
 
 export interface AIEnv {
   AI_STRATEGY?: string;
@@ -44,6 +45,8 @@ export interface AIEnv {
    * Gemma on the Gemini API, Groq/Mistral free tiers and self-hosted. "false" restores paid fallbacks.
    */
   AI_FREE_ONLY?: string;
+  /** "false" apaga el clasificador destilado. */
+  AI_DISTILLED?: string;
   /** "true" only when the Gemini key has NO billing linked (AI Studio free tier): then Gemini Flash costs $0 too. */
   GEMINI_FREE_TIER?: string;
   /** Comma-separated Gemma models (free of charge on the Gemini API). "none" disables. */
@@ -195,5 +198,6 @@ export function buildCascadeDepsFromEnv(env: AIEnv, fetchImpl?: typeof fetch): O
     ...(Number.isFinite(timeoutMs) && timeoutMs > 0 ? { timeoutMs } : {}),
     ...(Number.isFinite(budgetMs) && budgetMs > 0 ? { budgetMs } : {}),
     ...(shortCircuit !== null && Number.isFinite(shortCircuit) ? { rulesShortCircuitP: shortCircuit } : {}),
+    distilled: env.AI_DISTILLED === "false" ? null : modeloAlumno(),
   };
 }

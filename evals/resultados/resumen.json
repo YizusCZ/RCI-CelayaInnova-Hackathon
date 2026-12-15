@@ -1,0 +1,41 @@
+{
+ "texto": {
+  "fecha": "2026-12-15T18:24:33.695Z",
+  "casos": 112,
+  "sistemas": {
+   "reglas": {
+    "n": 112,
+    "respondidos": 112,
+    "exactitud": 75,
+    "exactitudRespondidos": 75,
+    "dependenciaCorrecta": 75.89285714285714,
+    "envioErroneo": 0,
+    "pregunta": 34.82142857142857,
+    "error": 0,
+    "p50": 0,
+    "p95": 1,
+    "pii": 0,
+    "bCorrecto": 75,
+    "bSeguro": 25,
+    "bEquivocado": 0,
+    "bError": 0
+   }
+  },
+  "porGrupo": {
+   "reglas": {
+    "claro": 79.24528301886792,
+    "coloquial": 56.52173913043478,
+    "ambiguo": 28.571428571428573,
+    "fuera": 80,
+    "negacion": 100,
+    "invalido": 100,
+    "inyeccion": 100
+   }
+  },
+  "calibracion": {
+   "ece": 0,
+   "brier": 0,
+   "n": 0
+  }
+ }
+}

@@ -17,7 +17,7 @@ import { MockGateway, createGatewayFromEnv, type GatewayEnv, type MunicipalGatew
 import { openDatabase, type Db, type ReportRow } from "./db.ts";
 import { errorCiudadano } from "@celaya/voz";
 import { HttpError, Router, errorResponse, json, readJson } from "./http.ts";
-import { RateLimiter, issueInstallToken, safeEqual, verifyInstallToken } from "./security.ts";
+import { DbRateLimiter, contactKey, issueInstallToken, safeEqual, verifyInstallToken } from "./security.ts";
 import { CatalogService } from "./services/catalog.ts";
 import { MediaRepository } from "./services/media.ts";
 import { PushService } from "./services/push.ts";
@@ -145,15 +145,27 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
     testPrefix: env.SIAC_TEST_PREFIX !== "false",
     // Demo-only: the synthetic 157/9001 service never reaches the real SIAC.
     syntheticBaches: env.SIAC_SYNTHETIC_BACHES === "true" && gateway instanceof MockGateway,
+    allowTestLocations: !production || demoEnabled,
+    contactKey: contactKey(secret),
     ...(env.CORRECTION_WINDOW_MS ? { correctionWindowMs: Number(env.CORRECTION_WINDOW_MS) } : {}),
     ...(env.POLL_INTERVAL_MS ? { pollIntervalMs: Number(env.POLL_INTERVAL_MS) } : {}),
     log,
     ...(overrides.now ? { now: overrides.now } : {}),
   });
-  const limiter = new RateLimiter([
+  // Stored in the database so every cloud instance shares the same budget.
+  const clock = overrides.now ?? Date.now;
+  const limiter = new DbRateLimiter(db, "report", [
     { windowMs: 10 * 60_000, max: 5 },
     { windowMs: 24 * 3600_000, max: 25 },
-  ]);
+  ], clock);
+  // Each install counts as one neighbor's support on a shared report: cap new installs per network
+  // so nobody inflates "apoyos" by reinstalling. Generous enough for a school or office behind one NAT.
+  const installLimiter = new DbRateLimiter(db, "install", [
+    { windowMs: 3600_000, max: 20 },
+    { windowMs: 24 * 3600_000, max: 60 },
+  ], clock);
+  const clientIp = (req: Request): string =>
+    req.headers.get("x-real-ip")?.trim() || req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
 
   const auth = (req: Request): string => {
     const installId = verifyInstallToken(secret, req.headers.get("x-install-token"));
@@ -175,9 +187,14 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
         speechToText: cascade.stt?.id ?? null,
         catalogLoaded: catalog.loaded,
         catalogError: catalog.lastError,
+        siac: service.siacStatus(),
       }),
     )
     .on("POST", "/v1/installs", async (req) => {
+      if (env.RATE_LIMIT_DISABLED !== "true") {
+        const wait = installLimiter.check(clientIp(req));
+        if (wait > 0) throw new HttpError(429, "RATE_LIMITED", "Too many installs from this network", { retryAfterSeconds: wait });
+      }
       const parsed = InstallCreateRequestSchema.safeParse((await readJson(req)) ?? {});
       if (!parsed.success) throw new HttpError(400, "VALIDATION_ERROR", parsed.error.message);
       const issued = issueInstallToken(secret);
@@ -227,7 +244,8 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
         throw new HttpError(400, "VALIDATION_ERROR", "AUDIO_ONLY requires an audio file or a transcript");
       }
       if (env.RATE_LIMIT_DISABLED !== "true") {
-        const wait = limiter.check(installId, meta.data.modoPruebaJurado ? 4 : 1);
+        // Only presentations get extra room (several reports in a row); a client flag alone never does.
+        const wait = limiter.check(installId, demoEnabled && meta.data.modoPruebaJurado ? 4 : 1);
         if (wait > 0) throw new HttpError(429, "RATE_LIMITED", "Too many reports from this install", { retryAfterSeconds: wait });
       }
       const res = await service.create(installId, meta.data, photo, audio);
@@ -249,7 +267,15 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
       if (!row) return new Response("Ficha no encontrada", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
       const hasPhoto = media.has(p.token ?? "");
       return new Response(renderEvidencePage(row, hasPhoto ? `/e/${p.token}/foto` : null), {
-        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300", "x-robots-tag": "noindex, nofollow" },
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "cache-control": "public, max-age=300",
+          "x-robots-tag": "noindex, nofollow",
+          // The crew sheet runs no script at all and cannot be framed.
+          "content-security-policy": "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+          "x-content-type-options": "nosniff",
+          "referrer-policy": "no-referrer",
+        },
       });
     })
     .on("GET", "/e/:token/foto", (req, p) => {
@@ -265,7 +291,7 @@ export function createApp(env: AppEnv, overrides: AppOverrides = {}) {
     .on("GET", "/v1/demo/state", (req) => {
       demoPin(req);
       const counts = db.prepare("SELECT estado, COUNT(*) AS n FROM reports GROUP BY estado").all();
-      return json({ gateway: gateway.kind, siacEndpoint: "endpointUrl" in gateway ? gateway.endpointUrl : null, strategy: cascade.strategy, breaker: cascade.health?.snapshot() ?? {}, counts, pushSent: push.sent.length, media: { backend: media.backend, ...media.stats() } });
+      return json({ gateway: gateway.kind, siac: service.siacStatus(), siacEndpoint: "endpointUrl" in gateway ? gateway.endpointUrl : null, strategy: cascade.strategy, breaker: cascade.health?.snapshot() ?? {}, counts, pushSent: push.sent.length, media: { backend: media.backend, ...media.stats() } });
     })
     .on("POST", "/v1/demo/sweep", async (req) => {
       demoPin(req);

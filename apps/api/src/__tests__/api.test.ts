@@ -138,11 +138,15 @@ describe("@celaya/api — autonomous flow (§5.2)", () => {
     assert.equal(b.data.reportId, a.data.reportId);
   });
 
-  it("uses ephemeral contact data for SIAC without persisting it", async () => {
+  it("keeps the opt-in contact encrypted only until SIAC receives it", async () => {
     const { app, call, install, gateway } = setup();
     const h = await install();
     const r = await call("POST", "/v1/reports", meta({ ephemeralContact: { nombreSolicitante: "Maria Lopez", telefono: "4611234567" } }), h);
+    const waiting = JSON.stringify(app.db.prepare("SELECT * FROM reports").all());
+    assert.ok(!waiting.includes("Maria Lopez") && !waiting.includes("4611234567"), "encrypted at rest while it waits");
+    assert.ok((app.db.prepare("SELECT contact_enc FROM reports").get() as { contact_enc: string | null }).contact_enc);
     await call("POST", `/v1/reports/${r.data.reportId}/commit`, undefined, h);
+    assert.equal((app.db.prepare("SELECT contact_enc FROM reports").get() as { contact_enc: string | null }).contact_enc, null, "erased after sending");
     assert.equal(gateway.registered[0]?.payload.nombreSolicitante, "Maria Lopez");
     const dump = JSON.stringify(app.db.prepare("SELECT * FROM reports").all());
     assert.ok(!dump.includes("Maria Lopez") && !dump.includes("4611234567"));
@@ -210,6 +214,62 @@ describe("@celaya/api — autonomous flow (§5.2)", () => {
     const c = await call("POST", `/v1/reports/${r.data.reportId}/commit`, undefined, h);
     assert.equal(c.data.estado, "NEEDS_RECONCILIATION");
   });
+
+  it("a SIAC outage (502 / no connection) queues reports and sends them when SIAC comes back", async () => {
+    const clock = { t: Date.parse("2026-12-15T17:40:00.000Z") };
+    const gw = new MockGateway();
+    const realRegistra = gw.registraReporte.bind(gw);
+    const realAreas = gw.getAreas.bind(gw);
+    let down = true;
+    let registraCalls = 0;
+    let probes = 0;
+    gw.registraReporte = async (input) => {
+      registraCalls++;
+      if (down) throw new SiacError("HTTP", "RegistraReporteSIAC", "SIAC answered HTTP 502", { statusCode: 502 });
+      return realRegistra(input);
+    };
+    const { app, call, install } = setup({ gateway: gw, clock });
+    gw.getAreas = async () => {
+      probes++;
+      if (down) throw new SiacError("HTTP", "ConsultaCatalogosSIAC", "Network error reaching SIAC endpoint");
+      return realAreas();
+    };
+    const h = await install();
+
+    const r1 = await call("POST", "/v1/reports", meta(), h);
+    const c1 = await call("POST", `/v1/reports/${r1.data.reportId}/commit`, undefined, h);
+    assert.equal(c1.data.estado, "PENDIENTE_CANALIZACION");
+    assert.equal(registraCalls, 1);
+    const health = await call("GET", "/health");
+    assert.equal(health.data.siac.disponible, false);
+
+    // While SIAC is known down, a second report is queued without waiting on the dead endpoint.
+    const r2 = await call("POST", "/v1/reports", meta({ transcript: "luminaria apagada", forceNew: true }), h);
+    const c2 = await call("POST", `/v1/reports/${r2.data.reportId}/commit`, undefined, h);
+    assert.equal(c2.data.estado, "PENDIENTE_CANALIZACION");
+    assert.equal(registraCalls, 1, "no SOAP call during a known outage");
+    const detail = await call("GET", `/v1/reports/${r2.data.reportId}`);
+    assert.ok(JSON.stringify(detail.data).includes("no responde"), "the citizen sees why it is waiting");
+
+    // A long outage: many sweeps, attempts are not used up.
+    for (let i = 0; i < 12; i++) {
+      clock.t += 11 * 60_000;
+      await app.service.sweep();
+    }
+    assert.equal(registraCalls, 1, "sweeps only probe (read-only) while SIAC is down");
+    assert.ok(probes >= 10);
+    const row = app.db.prepare("SELECT commit_attempts FROM reports WHERE id = ?").get(r1.data.reportId) as { commit_attempts: number };
+    assert.equal(row.commit_attempts, 0, "outage failures do not count toward the retry limit");
+
+    // SIAC comes back: the next sweep flushes the queue and both reports get a folio.
+    down = false;
+    clock.t += 11 * 60_000;
+    const s = await app.service.sweep();
+    assert.equal(s.retried, 2);
+    assert.equal((await call("GET", `/v1/reports/${r1.data.reportId}`)).data.estado, "RECIBIDO");
+    assert.equal((await call("GET", `/v1/reports/${r2.data.reportId}`)).data.estado, "RECIBIDO");
+    assert.equal((await call("GET", "/health")).data.siac.disponible, true);
+  });
 });
 
 describe("@celaya/api — dedup, photos, evidence sheet and tracking", () => {
@@ -233,6 +293,14 @@ describe("@celaya/api — dedup, photos, evidence sheet and tracking", () => {
     assert.equal(gateway.registered.length, 1, "no second SIAC folio");
     const list = ReportListResponseSchema.parse((await call("GET", "/v1/reports", undefined, h2)).data);
     assert.equal(list.items[0]?.reportId, r1.data.reportId, "supporters see the joined report in Mis reportes");
+    // The same phone sending it again does not add a second support.
+    const again = await call("POST", "/v1/reports", meta({ transcript: "sigue el foco apagado", location: { lat: 20.52284, lng: -100.81426, source: "DEVICE_GPS" } }), h2);
+    assert.equal(again.data.deduplicatedIntoReportId, r1.data.reportId);
+    assert.equal(again.data.duplicates[0]?.apoyos, 2, "one support per phone");
+    // Nor does the original reporter.
+    const own = await call("POST", "/v1/reports", meta({ transcript: "luminaria apagada" }), h1);
+    assert.equal(own.data.duplicates[0]?.apoyos, 2);
+    assert.equal(gateway.registered.length, 1);
     // forceNew lets the citizen insist it is a different problem
     const r3 = await call("POST", "/v1/reports", meta({ transcript: "otro foco", forceNew: true, location: { lat: 20.52285, lng: -100.81425, source: "DEVICE_GPS" } }), h2);
     assert.equal(r3.data.deduplicatedIntoReportId, undefined);
@@ -352,5 +420,39 @@ describe("production hardening", () => {
     assert.equal(res.status, 403);
     const ok = createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: strong, DEMO_ADMIN_PIN: strong, GEO_OFFLINE: "true", PUSH_DISABLED: "true" }, deps());
     assert.equal((await ok.handle(new Request(`${BASE}/v1/demo/state`, { headers: { "x-demo-pin": strong } }))).status, 200);
+  });
+
+  it("in production, refuses made-up or out-of-town locations and gives no rate-limit bonus to the test flag", async () => {
+    const app = createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: strong, GEO_OFFLINE: "true", PUSH_DISABLED: "true", PUBLIC_BASE_URL: BASE }, deps());
+    const post = async (path: string, body: unknown, headers: Record<string, string> = {}) => {
+      const res = await app.handle(new Request(`${BASE}${path}`, { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json", ...headers } }));
+      return { status: res.status, data: (await res.json()) as Record<string, any> };
+    };
+    const inst = await post("/v1/installs", { platform: "web" }, { "x-forwarded-for": "10.0.0.1" });
+    const h = { "x-install-token": inst.data.installToken as string };
+    const demo = await post("/v1/reports", meta({ location: { lat: 20.52281, lng: -100.81427, source: "DEMO_FALLBACK" } }), h);
+    assert.equal(demo.status, 422);
+    assert.equal(demo.data.error, "LOCATION_REQUIRED");
+    assert.ok(String(demo.data.mensaje).includes("ubicación"));
+    const far = await post("/v1/reports", meta({ location: { lat: 19.4326, lng: -99.1332, source: "DEVICE_GPS" } }), h);
+    assert.equal(far.data.error, "OUTSIDE_MUNICIPALITY");
+
+    // 5 attempts per 10 minutes (the 2 refused above count), even when the client claims to be in test mode.
+    const statuses: number[] = [];
+    for (let i = 0; i < 7; i++) {
+      statuses.push((await post("/v1/reports", meta({ modoPruebaJurado: true, transcript: `bache numero ${i} en la calle`, forceNew: true }), h)).status);
+    }
+    assert.equal(statuses.filter((x) => x === 201).length, 3, `statuses: ${statuses}`);
+    assert.equal(statuses.at(-1), 429);
+  });
+
+  it("caps new installs per network so supports cannot be inflated by reinstalling", async () => {
+    const app = createApp({ NODE_ENV: "production", INSTALL_TOKEN_SECRET: strong, GEO_OFFLINE: "true", PUSH_DISABLED: "true" }, deps());
+    const mk = (ip: string) => app.handle(new Request(`${BASE}/v1/installs`, { method: "POST", body: JSON.stringify({ platform: "web" }), headers: { "content-type": "application/json", "x-forwarded-for": ip } }));
+    const codes: number[] = [];
+    for (let i = 0; i < 21; i++) codes.push((await mk("10.0.0.2")).status);
+    assert.equal(codes.filter((c) => c === 201).length, 20);
+    assert.equal(codes.at(-1), 429);
+    assert.equal((await mk("10.0.0.3")).status, 201, "other networks are not affected");
   });
 });

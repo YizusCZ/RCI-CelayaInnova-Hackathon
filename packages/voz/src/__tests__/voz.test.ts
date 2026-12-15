@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
   DETALLE_PENDIENTE,
+  DETALLE_SIAC_SIN_RESPUESTA,
   ERROR_CIUDADANO,
   MENSAJE_REDIRECCION,
   MENSAJE_RUTEO,
@@ -72,6 +73,7 @@ describe("@celaya/voz — mensajes canónicos cumplen la guía", () => {
     ...Object.entries(ERROR_CIUDADANO),
     ...Object.entries(PASO_CIUDADANO),
     ["DETALLE_PENDIENTE", DETALLE_PENDIENTE],
+    ["DETALLE_SIAC_SIN_RESPUESTA", DETALLE_SIAC_SIN_RESPUESTA],
     ["pushRecibido", pushRecibido(49412).body],
     ...([1, 2, 3, 4] as const).flatMap((c) => {
       const p = pushAvance(49412, c, "Cuadrilla asignada turno matutino!");

@@ -25,3 +25,7 @@ Thumbs.db
 .certs/
 .vercel
 .env*
+
+# Generated photo distillation datasets (keep scripts, metrics, and exported weights)
+evals/destilado-fotos/dataset/
+evals/destilado-fotos/commons_raw/
