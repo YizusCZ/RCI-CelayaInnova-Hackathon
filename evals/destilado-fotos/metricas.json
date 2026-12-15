@@ -1,0 +1,122 @@
+{
+  "n_train": 528,
+  "n_val": 132,
+  "val_accuracy": 1.0,
+  "val_macro_f1": 1.0,
+  "ece_sin_calibrar": 0.0998,
+  "ece_calibrado": 0.0078,
+  "temperatura_calibrada": 0.45,
+  "alpha_kd": 0.65,
+  "tau_kd": 2.0,
+  "arquitectura": [
+    200,
+    96,
+    48,
+    11
+  ],
+  "historial": [
+    {
+      "epoca": 1,
+      "loss": 1.5804,
+      "val_acc": 0.9015
+    },
+    {
+      "epoca": 20,
+      "loss": 0.0529,
+      "val_acc": 1.0
+    },
+    {
+      "epoca": 40,
+      "loss": 0.0458,
+      "val_acc": 1.0
+    },
+    {
+      "epoca": 60,
+      "loss": 0.0426,
+      "val_acc": 1.0
+    },
+    {
+      "epoca": 80,
+      "loss": 0.0414,
+      "val_acc": 1.0
+    },
+    {
+      "epoca": 100,
+      "loss": 0.0411,
+      "val_acc": 1.0
+    },
+    {
+      "epoca": 120,
+      "loss": 0.041,
+      "val_acc": 1.0
+    }
+  ],
+  "por_clase_val": {
+    "BACHE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "CIRCUITO_APAGADO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "POSTE_DANADO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "ARBOL_CAIDO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "BASURA_EN_VIA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "ESCOMBRO_ARTICULOS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "ANIMAL_EN_VIA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "ENJAMBRE_ABEJAS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "JUEGOS_INFANTILES_DANADOS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "JUMAPA_AGUA": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    },
+    "NO_VALIDO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "soporte": 12
+    }
+  }
+}

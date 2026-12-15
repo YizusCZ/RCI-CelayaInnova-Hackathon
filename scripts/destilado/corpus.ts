@@ -1,3 +1,5 @@
+import { existsSync, readFileSync } from "node:fs";
+
 /**
  * Corpus de entrenamiento para el clasificador destilado: frases semilla por tipo de problema, escritas
  * aparte del examen (evals/casos-texto.ts), combinadas con lugares, tiempos y ruido realista (sin acentos,
@@ -109,6 +111,16 @@ export function generarCorpus(porSemilla = 4, seed = 20261215): Ejemplo[] {
         out.push({ id: `e${String(out.length + 1).padStart(4, "0")}`, tema, semilla: nSemilla, texto });
       }
     }
+  }
+  // Frases escritas por el maestro (scripts/destilado/generar.ts): cada una es su propio grupo.
+  const gen = new URL("../../evals/destilado/generadas.jsonl", import.meta.url);
+  if (existsSync(gen)) {
+    readFileSync(gen, "utf8").trim().split("\n").filter(Boolean).forEach((l, i) => {
+      const { tema, texto } = JSON.parse(l) as { tema: string; texto: string };
+      if (vistos.has(texto.toLowerCase())) return;
+      vistos.add(texto.toLowerCase());
+      out.push({ id: `g${String(i + 1).padStart(4, "0")}`, tema, semilla: 10_000 + i, texto });
+    });
   }
   return out;
 }

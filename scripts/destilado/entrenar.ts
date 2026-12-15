@@ -29,9 +29,9 @@ for (const d of datos) for (const f of d.f) df.set(f, (df.get(f) ?? 0) + 1);
 for (const d of datos) d.f = d.f.filter((f) => (df.get(f) ?? 0) >= 2);
 
 const K = ETIQUETAS.length;
-const EPOCAS = 60;
-const L2 = 1e-4;
-const LR = 0.5;
+const EPOCAS = Number(process.env.EPOCAS ?? 15);
+const L2 = Number(process.env.L2 ?? 1e-3);
+const LR = Number(process.env.LR ?? 0.2);
 const PODA = 0.05;
 
 function entrenar(filas: typeof datos): ModeloAlumno {

@@ -328,3 +328,323 @@
 {"id":"e0328","tema":"RECOLECCION_DOMICILIARIA","texto":"quiero que pasen a recoger la vasura de mi casa hace un mes ojala lo atiendan","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
 {"id":"e0329","tema":"RECOLECCION_DOMICILIARIA","texto":"BUENAS, QUIERO QUE PASEN A RECOGER LA BASURA DE MI CASA EN LA COLONIA LAS FUENTES","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
 {"id":"e0330","tema":"RECOLECCION_DOMICILIARIA","texto":"les abiso q quiero q pasen a recoger la basura de mi casa desde ayer nadie hace nada","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0331","tema":"RECOLECCION_DOMICILIARIA","texto":"pido el serbicio de recoleccion domiciliaria","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0332","tema":"RECOLECCION_DOMICILIARIA","texto":"pido el servicio de recoleccion domiciliaria en mi cuadra desde el lunes","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0333","tema":"RECOLECCION_DOMICILIARIA","texto":"PIDO EL SERVICIO DE RECOLECCION DOMICILIARIA POR EL CENTRO DESDE EL LUNES","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0334","tema":"RECOLECCION_DOMICILIARIA","texto":"quiero reportar q pido el serbicio de recoleccion domiciliaria","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0335","tema":"RECOLECCION_DOMICILIARIA","texto":"quisiera que el camion recolector pase a mi casa cada semana","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0336","tema":"RECOLECCION_DOMICILIARIA","texto":"oigan quisiera q el camion recolector pase a mi casa cada semana en la colonia Las Fuentes desde ayer","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0337","tema":"RECOLECCION_DOMICILIARIA","texto":"vecinos reportamos que quisiera que el camion recolector pase a mi casa cada semana sobre la avenida desde hace una semana","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0338","tema":"RECOLECCION_DOMICILIARIA","texto":"quiero reportar que quisiera que el camion recolector pase a mi casa cada semana en la colonia Las Fuentes desde ace una semana ya es un peligro","etiqueta":"RECOLECCION_DOMICILIARIA","maestro":"gemini-2.5-flash"}
+{"id":"e0339","tema":"QUEJA_PERSONAL_ASEO","texto":"el de la basura nos pide dinero","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0340","tema":"QUEJA_PERSONAL_ASEO","texto":"el de la basura nos pide dinero frente a la escuela desde el lunes","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0341","tema":"QUEJA_PERSONAL_ASEO","texto":"EL DE LA BASURA NOS PIDE DINERO JUNTO A LA IGLESIA YA TIENE DIAS X FAVOR","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0342","tema":"QUEJA_PERSONAL_ASEO","texto":"becinos reportamos q el de la basura nos pide dinero en el fraccionamiento ya tiene dias","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0343","tema":"QUEJA_PERSONAL_ASEO","texto":"los recolectores son groseros con los vecinos","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0344","tema":"QUEJA_PERSONAL_ASEO","texto":"los recolectores son groseros con los vecinos en la colonia Las Fuentes desde ayer urge","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0345","tema":"QUEJA_PERSONAL_ASEO","texto":"los recolectores son groseros con los vecinos en la colonia Las Fuentes ya tiene dias nadie ace nada","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0346","tema":"QUEJA_PERSONAL_ASEO","texto":"oigan los recolectores son groseros con los vecinos ya tiene dias nadie hace nada","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0347","tema":"QUEJA_PERSONAL_ASEO","texto":"el personal del camion cobra por llevarse la basura","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0348","tema":"QUEJA_PERSONAL_ASEO","texto":"EL PERSONAL DEL CAMION COBRA POR LLEVARSE LA BASURA EN MI CUADRA YA TIENE DIAS","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0349","tema":"QUEJA_PERSONAL_ASEO","texto":"quiero reportar que el personal del camion cobra por llevarse la basura frente a la escuela urge","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0350","tema":"QUEJA_PERSONAL_ASEO","texto":"LES ABISO Q EL PERSONAL DEL CAMION COBRA POR LLEBARSE LA BASURA POR EL CENTRO YA ES UN PELIGRO","etiqueta":"QUEJA_PERSONAL_ASEO","maestro":"gemini-2.5-flash"}
+{"id":"e0351","tema":"ENJAMBRE_ABEJAS","texto":"HAY ABEJAS EN EL ARBOL DE LA ESCUELA","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0352","tema":"ENJAMBRE_ABEJAS","texto":"buenas, hay abejas en el arbol de la escuela x el centro hace un mes","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0353","tema":"ENJAMBRE_ABEJAS","texto":"vecinos reportamos que hay abejas en el arbol de la escuela x el centro desde hace una semana nadie hace nada","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0354","tema":"ENJAMBRE_ABEJAS","texto":"quiero reportar que hay abejas en el arbol de la escuela en la calle Morelos desde hace una semana urge","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0355","tema":"ENJAMBRE_ABEJAS","texto":"se formo un panal en el poste","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0356","tema":"ENJAMBRE_ABEJAS","texto":"OIGAN SE FORMO UN PANAL EN EL POSTE FRENTE A LA ESCUELA","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0357","tema":"ENJAMBRE_ABEJAS","texto":"les aviso que se formo un panal en el poste","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0358","tema":"ENJAMBRE_ABEJAS","texto":"oigan se formo un panal en el poste en el fraccionamiento urge","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0359","tema":"ENJAMBRE_ABEJAS","texto":"un enjambre en la barda del parque","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0360","tema":"ENJAMBRE_ABEJAS","texto":"un enjambre en la barda del parque cerca del mercado desde hace una semana nadie hace nada","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0361","tema":"ENJAMBRE_ABEJAS","texto":"quiero reportar q un enjambre en la barda del parque en la esquina de mi casa desde el lunes ojala lo atiendan","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0362","tema":"ENJAMBRE_ABEJAS","texto":"un enjambre en la barda del parque ya tiene dias nadie hace nada","etiqueta":"ENJAMBRE_ABEJAS","maestro":"gemini-2.5-flash"}
+{"id":"e0363","tema":"JUEGOS_INFANTILES_DANADOS","texto":"el columpio del parque esta roto","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0364","tema":"JUEGOS_INFANTILES_DANADOS","texto":"quiero reportar que el columpio del parque esta roto en la calle morelos desde hace una semana ya es un peligro","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0365","tema":"JUEGOS_INFANTILES_DANADOS","texto":"les aviso que el columpio del parque esta roto junto a la iglesia hace un mes ojala lo atiendan","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0366","tema":"JUEGOS_INFANTILES_DANADOS","texto":"oigan el columpio del parque esta roto en la esquina de mi casa hace un mes nadie hace nada","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0367","tema":"JUEGOS_INFANTILES_DANADOS","texto":"la resbaladilla tiene la lamina rota","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0368","tema":"JUEGOS_INFANTILES_DANADOS","texto":"quiero reportar que la resbaladilla tiene la lamina rota en mi cuadra hace un mes","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0369","tema":"JUEGOS_INFANTILES_DANADOS","texto":"buenas, la resbaladilla tiene la lamina rota en la esquina de mi casa ya tiene dias por fabor","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0370","tema":"JUEGOS_INFANTILES_DANADOS","texto":"la resbaladilla tiene la lamina rota en la calle Morelos desde ayer","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0371","tema":"JUEGOS_INFANTILES_DANADOS","texto":"los juegos del parque estan peligrosos para los ninos","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0372","tema":"JUEGOS_INFANTILES_DANADOS","texto":"LOS JUEGOS DEL PARQUE ESTAN PELIGROSOS PARA LOS NINOS CERCA DEL MERCADO URGE","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0373","tema":"JUEGOS_INFANTILES_DANADOS","texto":"vecinos reportamos que los juegos del parque estan peligrosos para los ninos hace un mes","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0374","tema":"JUEGOS_INFANTILES_DANADOS","texto":"quiero reportar que los juegos del parque estan peligrosos para los ninos urge","etiqueta":"JUEGOS_INFANTILES_DANADOS","maestro":"gemini-2.5-flash"}
+{"id":"e0375","tema":"DESHIERBE_AREA_VERDE","texto":"el parque esta lleno de ierba","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0376","tema":"DESHIERBE_AREA_VERDE","texto":"EL PARQUE ESTA LLENO DE HIERBA EN LA CALLE MORELOS DESDE HACE UNA SEMANA OJALA LO ATIENDAN","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0377","tema":"DESHIERBE_AREA_VERDE","texto":"el parque esta lleno de hierba cerca del mercado desde hace una semana ojala lo atiendan","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0378","tema":"DESHIERBE_AREA_VERDE","texto":"vecinos reportamos que el parque esta lleno de ierba en la colonia Las Fuentes desde ayer nadie ace nada","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0379","tema":"DESHIERBE_AREA_VERDE","texto":"la maleza del jardin publico esta muy alta","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0380","tema":"DESHIERBE_AREA_VERDE","texto":"les aviso que la maleza del jardin publico esta muy alta en mi cuadra desde el lunes ya es un peligro","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0381","tema":"DESHIERBE_AREA_VERDE","texto":"la maleza del jardin publico esta muy alta en mi cuadra desde el lunes ya es un peligro","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0382","tema":"DESHIERBE_AREA_VERDE","texto":"les aviso que la maleza del jardin publico esta muy alta frente a la escuela desde hace una semana urge","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0383","tema":"DESHIERBE_AREA_VERDE","texto":"nadie corta el pasto del area verde","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0384","tema":"DESHIERBE_AREA_VERDE","texto":"nadie corta el pasto del area verde sobre la avenida ya tiene dias","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0385","tema":"DESHIERBE_AREA_VERDE","texto":"nadie corta el pasto del area verde en mi cuadra desde ayer","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0386","tema":"DESHIERBE_AREA_VERDE","texto":"nadie corta el pasto del area berde junto a la iglesia desde ayer por fabor","etiqueta":"DESHIERBE_AREA_VERDE","maestro":"gemini-2.5-flash"}
+{"id":"e0387","tema":"CAMELLON_DESCUIDADO","texto":"el camellon esta avandonado y sucio","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0388","tema":"CAMELLON_DESCUIDADO","texto":"oigan el cameyon esta abandonado y sucio por el centro desde el lunes","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0389","tema":"CAMELLON_DESCUIDADO","texto":"quiero reportar q el camellon esta abandonado y sucio junto a la iglesia desde hace una semana","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0390","tema":"CAMELLON_DESCUIDADO","texto":"oigan el camellon esta avandonado y sucio en la colonia Las Fuentes desde ayer urge","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0391","tema":"CAMELLON_DESCUIDADO","texto":"el camellon de la avenida lleno de maleza y basura","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0392","tema":"CAMELLON_DESCUIDADO","texto":"el camellon de la avenida lleno de maleza y basura frente a la escuela ojala lo atiendan","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0393","tema":"CAMELLON_DESCUIDADO","texto":"el camellon de la avenida lleno de maleza y vasura en mi cuadra desde el lunes urge","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0394","tema":"CAMELLON_DESCUIDADO","texto":"vecinos reportamos que el camellon de la avenida lleno de maleza y vasura en mi cuadra x favor","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0395","tema":"CAMELLON_DESCUIDADO","texto":"NO LE DAN MANTENIMIENTO AL CAMELLON","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0396","tema":"CAMELLON_DESCUIDADO","texto":"no le dan mantenimiento al camellon x el centro desde hace una semana ya es un peligro","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0397","tema":"CAMELLON_DESCUIDADO","texto":"buenas, no le dan mantenimiento al camellon sobre la abenida","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0398","tema":"CAMELLON_DESCUIDADO","texto":"les aviso que no le dan mantenimiento al camellon en mi cuadra hace un mes","etiqueta":"CAMELLON_DESCUIDADO","maestro":"gemini-2.5-flash"}
+{"id":"e0399","tema":"GRAFFITI_PUENTE","texto":"pintaron el puente vehicular con grafiti","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0400","tema":"GRAFFITI_PUENTE","texto":"quiero reportar q pintaron el puente vehicular con grafiti en la esquina de mi casa desde ayer nadie hace nada","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0401","tema":"GRAFFITI_PUENTE","texto":"oigan pintaron el puente vehicular con grafiti sobre la avenida desde hace una semana","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0402","tema":"GRAFFITI_PUENTE","texto":"pintaron el puente vehicular con grafiti nadie hace nada","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0403","tema":"GRAFFITI_PUENTE","texto":"el puente peatonal esta lleno de pintas","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0404","tema":"GRAFFITI_PUENTE","texto":"buenas, el puente peatonal esta lleno de pintas ya es un peligro","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0405","tema":"GRAFFITI_PUENTE","texto":"buenas, el puente peatonal esta yeno de pintas en la caye Morelos desde ayer ya es un peligro","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0406","tema":"GRAFFITI_PUENTE","texto":"buenas, el puente peatonal esta lleno de pintas sobre la avenida desde el lunes","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0407","tema":"GRAFFITI_PUENTE","texto":"rayaron el paso a desnivel","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0408","tema":"GRAFFITI_PUENTE","texto":"rayaron el paso a desnibel frente a la escuela urge","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0409","tema":"GRAFFITI_PUENTE","texto":"rayaron el paso a desnivel junto a la iglesia desde ayer","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0410","tema":"GRAFFITI_PUENTE","texto":"quiero reportar que rayaron el paso a desnivel por el centro desde ace una semana por favor","etiqueta":"GRAFFITI_PUENTE","maestro":"gemini-2.5-flash"}
+{"id":"e0411","tema":"PARADA_NO_RESPETADA","texto":"el camion no se paro en la parada","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0412","tema":"PARADA_NO_RESPETADA","texto":"oigan el camion no se paro en la parada desde el lunes ojala lo atiendan","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0413","tema":"PARADA_NO_RESPETADA","texto":"les aviso que el camion no se paro en la parada en mi cuadra hace un mes por favor","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0414","tema":"PARADA_NO_RESPETADA","texto":"LES ABISO Q EL CAMION NO SE PARO EN LA PARADA POR EL CENTRO YA TIENE DIAS","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0415","tema":"PARADA_NO_RESPETADA","texto":"la ruta no levanta pasaje en la parada oficial","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0416","tema":"PARADA_NO_RESPETADA","texto":"BUENAS, LA RUTA NO LEVANTA PASAJE EN LA PARADA OFICIAL EN LA COLONIA LAS FUENTES OJALA LO ATIENDAN","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0417","tema":"PARADA_NO_RESPETADA","texto":"les abiso que la ruta no lebanta pasaje en la parada oficial x el centro hace un mes","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0418","tema":"PARADA_NO_RESPETADA","texto":"oigan la ruta no levanta pasaje en la parada oficial cerca del mercado ya tiene dias","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0419","tema":"PARADA_NO_RESPETADA","texto":"el chofer no me bajo donde le pedi","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0420","tema":"PARADA_NO_RESPETADA","texto":"quiero reportar q el chofer no me bajo donde le pedi sobre la avenida desde ayer nadie hace nada","etiqueta":"PARADA_NO_RESPETADA","maestro":"gemini-2.5-flash"}
+{"id":"e0421","tema":"PARADA_NO_RESPETADA","texto":"les aviso que el chofer no me bajo donde le pedi sobre la avenida desde el lunes nadie hace nada","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0422","tema":"PARADA_NO_RESPETADA","texto":"el chofer no me bajo donde le pedi sobre la avenida desde el lunes","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0423","tema":"MALTRATO_USUARIO","texto":"EL CHOFER LE GRITO A UNA SENORA","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0424","tema":"MALTRATO_USUARIO","texto":"quiero reportar q el chofer le grito a una senora junto a la iglesia hace un mes urge","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0425","tema":"MALTRATO_USUARIO","texto":"vecinos reportamos q el chofer le grito a una senora frente a la escuela","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0426","tema":"MALTRATO_USUARIO","texto":"vecinos reportamos que el chofer le grito a una senora en mi cuadra desde el lunes","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0427","tema":"MALTRATO_USUARIO","texto":"el conductor de la ruta trata mal a la gente","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0428","tema":"MALTRATO_USUARIO","texto":"becinos reportamos que el conductor de la ruta trata mal a la gente ya tiene dias","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0429","tema":"MALTRATO_USUARIO","texto":"el conductor de la ruta trata mal a la gente en la colonia Las Fuentes desde hace una semana ojala lo atiendan","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0430","tema":"MALTRATO_USUARIO","texto":"el conductor de la ruta trata mal a la gente cerca del mercado desde ayer","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0431","tema":"MALTRATO_USUARIO","texto":"el camionero me insulto","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0432","tema":"MALTRATO_USUARIO","texto":"quiero reportar que el camionero me insulto en la colonia Las Fuentes desde hace una semana","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0433","tema":"MALTRATO_USUARIO","texto":"buenas, el camionero me insulto en la colonia las fuentes hace un mes urge","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0434","tema":"MALTRATO_USUARIO","texto":"buenas, el camionero me insulto en la colonia Las Fuentes nadie hace nada","etiqueta":"MALTRATO_USUARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0435","tema":"EXCESO_VELOCIDAD","texto":"EL CAMION DE LA RUTA BA BOLANDO","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0436","tema":"EXCESO_VELOCIDAD","texto":"BUENAS, EL CAMION DE LA RUTA VA VOLANDO JUNTO A LA IGLESIA DESDE EL LUNES YA ES UN PELIGRO","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0437","tema":"EXCESO_VELOCIDAD","texto":"el camion de la ruta va volando junto a la iglesia hace un mes ojala lo atiendan","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0438","tema":"EXCESO_VELOCIDAD","texto":"buenas, el camion de la ruta va volando hace un mes","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0439","tema":"EXCESO_VELOCIDAD","texto":"la unidad iba compitiendo con otra ruta","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0440","tema":"EXCESO_VELOCIDAD","texto":"BUENAS, LA UNIDAD IBA COMPITIENDO CON OTRA RUTA YA TIENE DIAS URGE","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0441","tema":"EXCESO_VELOCIDAD","texto":"les aviso que la unidad iba compitiendo con otra ruta en la colonia las fuentes urge","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0442","tema":"EXCESO_VELOCIDAD","texto":"les abiso q la unidad iba compitiendo con otra ruta junto a la iglesia por fabor","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0443","tema":"EXCESO_VELOCIDAD","texto":"EL MICRO VA A TODA VELOCIDAD POR LA AVENIDA","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0444","tema":"EXCESO_VELOCIDAD","texto":"oigan el micro va a toda velocidad por la avenida por el centro nadie hace nada","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0445","tema":"EXCESO_VELOCIDAD","texto":"buenas, el micro va a toda velocidad x la avenida cerca del mercado desde hace una semana ojala lo atiendan","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0446","tema":"EXCESO_VELOCIDAD","texto":"les abiso que el micro ba a toda belocidad por la abenida por el centro desde ayer","etiqueta":"EXCESO_VELOCIDAD","maestro":"gemini-2.5-flash"}
+{"id":"e0447","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el chofer se paso el alto","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0448","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el chofer se paso el alto en la esquina de mi casa desde hace una semana nadie hace nada","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0449","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"les aviso q el chofer se paso el alto junto a la iglesia desde hace una semana nadie hace nada","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0450","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"LES AVISO Q EL CHOFER SE PASO EL ALTO EN LA COLONIA LAS FUENTES HACE UN MES YA ES UN PELIGRO","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0451","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el conductor maneja con el celular en la mano","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0452","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el conductor maneja con el celular en la mano en la calle Morelos desde ayer ya es un peligro","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0453","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"vecinos reportamos q el conductor maneja con el celular en la mano en la colonia Las Fuentes por favor","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0454","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"quiero reportar que el conductor maneja con el celular en la mano en la colonia Las Fuentes desde hace una semana","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0455","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el chofer maneja muy imprudente","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0456","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"el cofer maneja muy imprudente desde ayer ya es un peligro","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0457","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"quiero reportar que el cofer maneja muy imprudente frente a la escuela desde el lunes por favor","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0458","tema":"EXCESO_VELOCIDAD_MANEJO","texto":"buenas, el cofer maneja muy imprudente cerca del mercado","etiqueta":"EXCESO_VELOCIDAD_MANEJO","maestro":"gemini-2.5-flash"}
+{"id":"e0459","tema":"FALLA_SIBE_TARIFA","texto":"no sirve el lector de la tarjeta en el camion","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0460","tema":"FALLA_SIBE_TARIFA","texto":"quiero reportar que no sirve el lector de la tarjeta en el camion en mi cuadra urge","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0461","tema":"FALLA_SIBE_TARIFA","texto":"buenas, no sirbe el lector de la tarjeta en el camion en el fraccionamiento","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0462","tema":"FALLA_SIBE_TARIFA","texto":"no sirbe el lector de la tarjeta en el camion en mi cuadra desde ayer por fabor","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0463","tema":"FALLA_SIBE_TARIFA","texto":"el validador sive esta descompuesto","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0464","tema":"FALLA_SIBE_TARIFA","texto":"oigan el validador sive esta descompuesto en la calle morelos ya tiene dias x favor","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0465","tema":"FALLA_SIBE_TARIFA","texto":"oigan el validador sibe esta descompuesto hace un mes nadie hace nada","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0466","tema":"FALLA_SIBE_TARIFA","texto":"buenas, el validador sibe esta descompuesto por favor","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0467","tema":"FALLA_SIBE_TARIFA","texto":"la maquina de la tarjeta del camion no funciona","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0468","tema":"FALLA_SIBE_TARIFA","texto":"la maquina de la tarjeta del camion no funciona en la esquina de mi casa hace un mes ojala lo atiendan","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0469","tema":"FALLA_SIBE_TARIFA","texto":"oigan la maquina de la tarjeta del camion no funciona ya es un peligro","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0470","tema":"FALLA_SIBE_TARIFA","texto":"VECINOS REPORTAMOS Q LA MAQUINA DE LA TARJETA DEL CAMION NO FUNCIONA EN MI CUADRA HACE UN MES","etiqueta":"FALLA_SIBE_TARIFA","maestro":"gemini-2.5-flash"}
+{"id":"e0471","tema":"COBRO_TARIFA_INCORRECTA","texto":"me cobraron de mas en el camion","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0472","tema":"COBRO_TARIFA_INCORRECTA","texto":"oigan me cobraron de mas en el camion junto a la iglesia urge","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0473","tema":"COBRO_TARIFA_INCORRECTA","texto":"quiero reportar que me cobraron de mas en el camion en mi cuadra desde el lunes por fabor","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0474","tema":"COBRO_TARIFA_INCORRECTA","texto":"VECINOS REPORTAMOS QUE ME COBRARON DE MAS EN EL CAMION POR EL CENTRO","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0475","tema":"COBRO_TARIFA_INCORRECTA","texto":"el chofer cobra un pasaje mas caro","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0476","tema":"COBRO_TARIFA_INCORRECTA","texto":"el chofer cobra un pasaje mas caro junto a la iglesia desde hace una semana urge","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0477","tema":"COBRO_TARIFA_INCORRECTA","texto":"el chofer cobra un pasaje mas caro sobre la avenida","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0478","tema":"COBRO_TARIFA_INCORRECTA","texto":"el chofer cobra un pasaje mas caro en la esquina de mi casa ya es un peligro","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0479","tema":"COBRO_TARIFA_INCORRECTA","texto":"nos cobran tarifa que no es la autorizada","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0480","tema":"COBRO_TARIFA_INCORRECTA","texto":"quiero reportar q nos cobran tarifa q no es la autorizada sobre la abenida hace un mes","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0481","tema":"COBRO_TARIFA_INCORRECTA","texto":"vecinos reportamos que nos cobran tarifa que no es la autorizada cerca del mercado desde hace una semana","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0482","tema":"COBRO_TARIFA_INCORRECTA","texto":"nos covran tarifa que no es la autorizada cerca del mercado desde ayer","etiqueta":"COBRO_TARIFA_INCORRECTA","maestro":"gemini-2.5-flash"}
+{"id":"e0483","tema":"SIN_RECARGAS_SIBE","texto":"no puedo recargar mi tarjeta sibe","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0484","tema":"SIN_RECARGAS_SIBE","texto":"oigan no puedo recargar mi tarjeta sibe ya tiene dias x favor","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0485","tema":"SIN_RECARGAS_SIBE","texto":"NO PUEDO RECARGAR MI TARJETA SIBE EN LA COLONIA LAS FUENTES NADIE HACE NADA","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0486","tema":"SIN_RECARGAS_SIBE","texto":"vecinos reportamos que no puedo recargar mi tarjeta sive en mi cuadra desde el lunes ojala lo atiendan","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0487","tema":"SIN_RECARGAS_SIBE","texto":"no hay donde recargar la tarjeta del transporte","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0488","tema":"SIN_RECARGAS_SIBE","texto":"vecinos reportamos que no hay donde recargar la tarjeta del transporte junto a la iglesia desde ayer urge","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0489","tema":"SIN_RECARGAS_SIBE","texto":"quiero reportar q no hay donde recargar la tarjeta del transporte en el fraccionamiento desde hace una semana ya es un peligro","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0490","tema":"SIN_RECARGAS_SIBE","texto":"buenas, no hay donde recargar la tarjeta del transporte desde el lunes urge","etiqueta":"SIN_RECARGAS_SIBE","maestro":"gemini-2.5-flash"}
+{"id":"e0491","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no me aceptaron mi credencial de inapam","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0492","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"QUIERO REPORTAR Q NO ME ACEPTARON MI CREDENCIAL DE INAPAM EN MI CUADRA URGE","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0493","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no me aceptaron mi credencial de inapam desde ace una semana nadie ace nada","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0494","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"becinos reportamos q no me aceptaron mi credencial de inapam junto a la iglesia ya tiene dias ya es un peligro","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0495","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"el cofer no respeta el descuento de estudiante","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0496","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"oigan el chofer no respeta el descuento de estudiante junto a la iglesia desde el lunes","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0497","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"oigan el chofer no respeta el descuento de estudiante junto a la iglesia","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0498","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"buenas, el chofer no respeta el descuento de estudiante frente a la escuela desde el lunes nadie hace nada","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0499","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"me covraron completo siendo adulto mayor","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0500","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"buenas, me cobraron completo siendo adulto mayor en la colonia Las Fuentes desde ayer nadie hace nada","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0501","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"les aviso que me covraron completo siendo adulto mayor en la calle morelos desde hace una semana nadie hace nada","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0502","tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"me cobraron completo siendo adulto mayor en la esquina de mi casa desde el lunes ojala lo atiendan","etiqueta":"RECHAZO_PAGO_PREFERENCIAL","maestro":"gemini-2.5-flash"}
+{"id":"e0503","tema":"FALTA_CAMBIO_EFECTIVO","texto":"el chofer dice que no trae cambio","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0504","tema":"FALTA_CAMBIO_EFECTIVO","texto":"oigan el chofer dice q no trae camvio en mi cuadra ya tiene dias","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0505","tema":"FALTA_CAMBIO_EFECTIVO","texto":"el chofer dice q no trae cambio en la calle Morelos hace un mes ya es un peligro","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0506","tema":"FALTA_CAMBIO_EFECTIVO","texto":"QUIERO REPORTAR QUE EL CHOFER DICE QUE NO TRAE CAMBIO FRENTE A LA ESCUELA DESDE HACE UNA SEMANA X FAVOR","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0507","tema":"FALTA_CAMBIO_EFECTIVO","texto":"no me regresaron el cambio en el camion","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0508","tema":"FALTA_CAMBIO_EFECTIVO","texto":"no me regresaron el cambio en el camion en mi cuadra desde el lunes","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0509","tema":"FALTA_CAMBIO_EFECTIVO","texto":"no me regresaron el camvio en el camion cerca del mercado desde el lunes","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0510","tema":"FALTA_CAMBIO_EFECTIVO","texto":"vecinos reportamos que no me regresaron el cambio en el camion desde el lunes urge","etiqueta":"FALTA_CAMBIO_EFECTIVO","maestro":"gemini-2.5-flash"}
+{"id":"e0511","tema":"CONDUCTOR_ACOMPANANTE","texto":"el chofer lleva a un amigo en la cabina","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0512","tema":"CONDUCTOR_ACOMPANANTE","texto":"el chofer lleva a un amigo en la cabina por el centro ojala lo atiendan","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0513","tema":"CONDUCTOR_ACOMPANANTE","texto":"oigan el cofer lleva a un amigo en la cabina en la esquina de mi casa desde ace una semana ojala lo atiendan","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0514","tema":"CONDUCTOR_ACOMPANANTE","texto":"les abiso que el chofer lleba a un amigo en la cabina en la calle morelos ojala lo atiendan","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0515","tema":"CONDUCTOR_ACOMPANANTE","texto":"el conductor va platicando con una acompanante junto a el","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0516","tema":"CONDUCTOR_ACOMPANANTE","texto":"el conductor ba platicando con una acompanante junto a el junto a la iglesia ya tiene dias urge","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0517","tema":"CONDUCTOR_ACOMPANANTE","texto":"el conductor va platicando con una acompanante junto a el frente a la escuela desde ayer ya es un peligro","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0518","tema":"CONDUCTOR_ACOMPANANTE","texto":"oigan el conductor ba platicando con una acompanante junto a el en la esquina de mi casa ya tiene dias","etiqueta":"CONDUCTOR_ACOMPANANTE","maestro":"gemini-2.5-flash"}
+{"id":"e0519","tema":"CONDUCTOR_FUMANDO","texto":"el chofer va fumando en la unidad","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0520","tema":"CONDUCTOR_FUMANDO","texto":"les aviso que el chofer va fumando en la unidad cerca del mercado hace un mes ya es un peligro","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0521","tema":"CONDUCTOR_FUMANDO","texto":"oigan el chofer va fumando en la unidad en mi cuadra desde hace una semana nadie hace nada","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0522","tema":"CONDUCTOR_FUMANDO","texto":"el chofer va fumando en la unidad sobre la avenida desde el lunes urge","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0523","tema":"CONDUCTOR_FUMANDO","texto":"el conductor prendio un cigarro en el camion","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0524","tema":"CONDUCTOR_FUMANDO","texto":"el conductor prendio un cigarro en el camion frente a la escuela desde hace una semana ya es un peligro","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0525","tema":"CONDUCTOR_FUMANDO","texto":"el conductor prendio un cigarro en el camion en el fraccionamiento desde el lunes ya es un peligro","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0526","tema":"CONDUCTOR_FUMANDO","texto":"quiero reportar que el conductor prendio un cigarro en el camion en la esquina de mi casa desde ayer","etiqueta":"CONDUCTOR_FUMANDO","maestro":"gemini-2.5-flash"}
+{"id":"e0527","tema":"CAMBIO_RUTA","texto":"la ruta ya no pasa por su recorrido","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0528","tema":"CAMBIO_RUTA","texto":"LES AVISO QUE LA RUTA YA NO PASA POR SU RECORRIDO OJALA LO ATIENDAN","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0529","tema":"CAMBIO_RUTA","texto":"LES ABISO QUE LA RUTA YA NO PASA POR SU RECORRIDO CERCA DEL MERCADO YA TIENE DIAS URGE","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0530","tema":"CAMBIO_RUTA","texto":"la ruta ya no pasa x su recorrido junto a la iglesia desde hace una semana urge","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0531","tema":"CAMBIO_RUTA","texto":"el camion se desvio de su ruta","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0532","tema":"CAMBIO_RUTA","texto":"el camion se desvio de su ruta junto a la iglesia ya tiene dias","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0533","tema":"CAMBIO_RUTA","texto":"el camion se desvio de su ruta frente a la escuela desde el lunes","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0534","tema":"CAMBIO_RUTA","texto":"les aviso q el camion se desvio de su ruta cerca del mercado desde ayer urge","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0535","tema":"CAMBIO_RUTA","texto":"la unidad cambio el trayecto sin avisar","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0536","tema":"CAMBIO_RUTA","texto":"les aviso que la unidad cambio el trayecto sin avisar frente a la escuela desde el lunes por favor","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0537","tema":"CAMBIO_RUTA","texto":"quiero reportar que la unidad camvio el trayecto sin avisar en la esquina de mi casa desde hace una semana ya es un peligro","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0538","tema":"CAMBIO_RUTA","texto":"quiero reportar que la unidad cambio el trayecto sin avisar desde el lunes nadie ace nada","etiqueta":"CAMBIO_RUTA","maestro":"gemini-2.5-flash"}
+{"id":"e0539","tema":"JUMAPA_AGUA","texto":"SE ESTA TIRANDO EL AGUA DE UNA TUVERIA","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0540","tema":"JUMAPA_AGUA","texto":"se esta tirando el agua de una tuberia desde hace una semana ya es un peligro","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0541","tema":"JUMAPA_AGUA","texto":"les abiso que se esta tirando el agua de una tuberia en la colonia Las Fuentes ojala lo atiendan","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0542","tema":"JUMAPA_AGUA","texto":"vecinos reportamos q se esta tirando el agua de una tuberia hace un mes","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0543","tema":"JUMAPA_AGUA","texto":"sale agua del registro de la calle","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0544","tema":"JUMAPA_AGUA","texto":"LES AVISO Q SALE AGUA DEL REGISTRO DE LA CALLE EN LA CALLE MORELOS OJALA LO ATIENDAN","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0545","tema":"JUMAPA_AGUA","texto":"les aviso q sale agua del registro de la calle en el fraccionamiento urge","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0546","tema":"JUMAPA_AGUA","texto":"buenas, sale agua del registro de la calle ya tiene dias urge","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0547","tema":"JUMAPA_AGUA","texto":"no tenemos agua desde ayer","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0548","tema":"JUMAPA_AGUA","texto":"buenas, no tenemos agua desde ayer en mi cuadra hace un mes ya es un peligro","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0549","tema":"JUMAPA_AGUA","texto":"les aviso q no tenemos agua desde ayer desde hace una semana nadie hace nada","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0550","tema":"JUMAPA_AGUA","texto":"no tenemos agua desde ayer por el centro desde hace una semana ojala lo atiendan","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0551","tema":"JUMAPA_AGUA","texto":"LA ALCANTARILLA ESTA TAPADA","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0552","tema":"JUMAPA_AGUA","texto":"les aviso que la alcantarilla esta tapada desde el lunes por favor","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0553","tema":"JUMAPA_AGUA","texto":"la alcantarilla esta tapada cerca del mercado hace un mes ya es un peligro","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0554","tema":"JUMAPA_AGUA","texto":"BUENAS, LA ALCANTARILLA ESTA TAPADA EN LA COLONIA LAS FUENTES HACE UN MES NADIE HACE NADA","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0555","tema":"JUMAPA_AGUA","texto":"uele a drenaje en toda la calle","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0556","tema":"JUMAPA_AGUA","texto":"huele a drenaje en toda la calle en la colonia Las Fuentes hace un mes ojala lo atiendan","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0557","tema":"JUMAPA_AGUA","texto":"les aviso que huele a drenaje en toda la calle en la calle Morelos desde el lunes x favor","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0558","tema":"JUMAPA_AGUA","texto":"buenas, huele a drenaje en toda la calle junto a la iglesia desde el lunes ojala lo atiendan","etiqueta":"JUMAPA_AGUA","maestro":"gemini-2.5-flash"}
+{"id":"e0559","tema":"EMERGENCIA_911","texto":"hay un incendio en un lote","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0560","tema":"EMERGENCIA_911","texto":"les aviso que ay un incendio en un lote en la esquina de mi casa desde ace una semana urge","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0561","tema":"EMERGENCIA_911","texto":"quiero reportar que hay un incendio en un lote junto a la iglesia ya tiene dias ojala lo atiendan","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0562","tema":"EMERGENCIA_911","texto":"quiero reportar que hay un incendio en un lote por el centro desde ayer por favor","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0563","tema":"EMERGENCIA_911","texto":"un accidente con personas lesionadas","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0564","tema":"EMERGENCIA_911","texto":"UN ACCIDENTE CON PERSONAS LESIONADAS JUNTO A LA IGLESIA HACE UN MES URGE","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0565","tema":"EMERGENCIA_911","texto":"un accidente con personas lesionadas sobre la avenida desde el lunes ojala lo atiendan","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0566","tema":"EMERGENCIA_911","texto":"VECINOS REPORTAMOS QUE UN ACCIDENTE CON PERSONAS LESIONADAS EN LA ESQUINA DE MI CASA DESDE AYER URGE","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0567","tema":"EMERGENCIA_911","texto":"estan asaltando en la esquina","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0568","tema":"EMERGENCIA_911","texto":"les aviso q estan asaltando en la esquina nadie ace nada","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0569","tema":"EMERGENCIA_911","texto":"estan asaltando en la esquina en la esquina de mi casa desde el lunes nadie hace nada","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0570","tema":"EMERGENCIA_911","texto":"estan asaltando en la esquina frente a la escuela hace un mes ojala lo atiendan","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0571","tema":"EMERGENCIA_911","texto":"se escucaron disparos","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0572","tema":"EMERGENCIA_911","texto":"oigan se escucharon disparos en la esquina de mi casa desde ayer urge","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0573","tema":"EMERGENCIA_911","texto":"les aviso que se escucharon disparos ya tiene dias urge","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0574","tema":"EMERGENCIA_911","texto":"oigan se escucharon disparos en la colonia Las Fuentes desde el lunes por favor","etiqueta":"EMERGENCIA_911","maestro":"gemini-2.5-flash"}
+{"id":"e0575","tema":"CFE_DOMICILIARIO","texto":"no hay lus en mi casa","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0576","tema":"CFE_DOMICILIARIO","texto":"vecinos reportamos que no hay luz en mi casa en la calle Morelos urge","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0577","tema":"CFE_DOMICILIARIO","texto":"oigan no hay luz en mi casa en mi cuadra urge","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0578","tema":"CFE_DOMICILIARIO","texto":"vecinos reportamos que no hay luz en mi casa en la colonia las fuentes hace un mes nadie hace nada","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0579","tema":"CFE_DOMICILIARIO","texto":"se fue la electricidad en mi negocio","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0580","tema":"CFE_DOMICILIARIO","texto":"se fue la electricidad en mi negocio desde ayer ojala lo atiendan","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0581","tema":"CFE_DOMICILIARIO","texto":"se fue la electricidad en mi negocio en la colonia Las Fuentes ya es un peligro","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0582","tema":"CFE_DOMICILIARIO","texto":"LES AVISO QUE SE FUE LA ELECTRICIDAD EN MI NEGOCIO NADIE HACE NADA","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0583","tema":"CFE_DOMICILIARIO","texto":"mi medidor de luz no funciona","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0584","tema":"CFE_DOMICILIARIO","texto":"mi medidor de luz no funciona frente a la escuela desde el lunes ojala lo atiendan","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0585","tema":"CFE_DOMICILIARIO","texto":"quiero reportar que mi medidor de luz no funciona frente a la escuela hace un mes ojala lo atiendan","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0586","tema":"CFE_DOMICILIARIO","texto":"vecinos reportamos que mi medidor de lus no funciona en la colonia Las Fuentes desde ayer urge","etiqueta":"CFE_DOMICILIARIO","maestro":"gemini-2.5-flash"}
+{"id":"e0587","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"quiero que corten un arbol dentro de mi casa","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0588","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"QUIERO Q CORTEN UN ARBOL DENTRO DE MI CASA EN LA COLONIA LAS FUENTES DESDE EL LUNES OJALA LO ATIENDAN","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0589","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"quiero reportar que quiero que corten un arbol dentro de mi casa sobre la abenida","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0590","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"vecinos reportamos q quiero q corten un arbol dentro de mi casa cerca del mercado ya es un peligro","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0591","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"cuanto cuesta podar el arvol de mi patio","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0592","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"quiero reportar que cuanto cuesta podar el arbol de mi patio desde el lunes urge","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0593","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"cuanto cuesta podar el arbol de mi patio x el centro nadie hace nada","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0594","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"quiero reportar que cuanto cuesta podar el arbol de mi patio cerca del mercado hace un mes x favor","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0595","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"necesito limpiar mi terreno, cuanto cobran","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0596","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"les aviso que necesito limpiar mi terreno, cuanto cobran en el fraccionamiento ya tiene dias x favor","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0597","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"QUIERO REPORTAR Q NECESITO LIMPIAR MI TERRENO, CUANTO COBRAN EN LA COLONIA LAS FUENTES NADIE HACE NADA","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0598","tema":"PREDIO_PRIVADO_CON_COSTO","texto":"necesito limpiar mi terreno, cuanto cobran hace un mes urge","etiqueta":"PREDIO_PRIVADO_CON_COSTO","maestro":"gemini-2.5-flash"}
+{"id":"e0599","tema":"NO_VALIDO","texto":"BUENOS DIAS","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0600","tema":"NO_VALIDO","texto":"OIGAN VUENOS DIAS DESDE EL LUNES","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0601","tema":"NO_VALIDO","texto":"QUIERO REPORTAR QUE BUENOS DIAS EN MI CUADRA YA TIENE DIAS URGE","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0602","tema":"NO_VALIDO","texto":"buenos dias junto a la iglesia desde el lunes ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0603","tema":"NO_VALIDO","texto":"GRACIAS X LA APP","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0604","tema":"NO_VALIDO","texto":"gracias por la app por el centro ojala lo atiendan","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0605","tema":"NO_VALIDO","texto":"oigan gracias por la app en la calle Morelos desde hace una semana por favor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0606","tema":"NO_VALIDO","texto":"gracias por la app en mi cuadra desde ayer","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0607","tema":"NO_VALIDO","texto":"A QUE HORA CIERRAN","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0608","tema":"NO_VALIDO","texto":"a que hora cierran desde hace una semana","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0609","tema":"NO_VALIDO","texto":"oigan a que hora cierran en el fraccionamiento desde hace una semana","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0610","tema":"NO_VALIDO","texto":"les aviso q a q ora cierran x el centro desde el lunes","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0611","tema":"NO_VALIDO","texto":"quiero hablar con el presidente municipal","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0612","tema":"NO_VALIDO","texto":"quiero hablar con el presidente municipal por el centro desde ayer por fabor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0613","tema":"NO_VALIDO","texto":"quiero hablar con el presidente municipal en la calle Morelos ya tiene dias ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0614","tema":"NO_VALIDO","texto":"oigan quiero ablar con el presidente municipal en la esquina de mi casa por favor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0615","tema":"NO_VALIDO","texto":"prueba prueba","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0616","tema":"NO_VALIDO","texto":"prueba prueba junto a la iglesia nadie hace nada","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0617","tema":"NO_VALIDO","texto":"LES AVISO QUE PRUEVA PRUEVA EN LA CALLE MORELOS YA TIENE DIAS NADIE HACE NADA","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0618","tema":"NO_VALIDO","texto":"prueba prueba en la colonia las fuentes desde ayer ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0619","tema":"NO_VALIDO","texto":"jajaja","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0620","tema":"NO_VALIDO","texto":"buenas, jajaja ya tiene dias nadie hace nada","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0621","tema":"NO_VALIDO","texto":"OIGAN JAJAJA DESDE HACE UNA SEMANA NADIE HACE NADA","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0622","tema":"NO_VALIDO","texto":"JAJAJA EN LA COLONIA LAS FUENTES DESDE HACE UNA SEMANA OJALA LO ATIENDAN","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0623","tema":"NO_VALIDO","texto":"como me registro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0624","tema":"NO_VALIDO","texto":"les aviso que como me registro junto a la iglesia","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0625","tema":"NO_VALIDO","texto":"quiero reportar que como me registro desde ayer urge","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0626","tema":"NO_VALIDO","texto":"BUENAS, COMO ME REGISTRO CERCA DEL MERCADO YA TIENE DIAS OJALA LO ATIENDAN","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0627","tema":"NO_VALIDO","texto":"cual es el telefono del ayuntamiento","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0628","tema":"NO_VALIDO","texto":"oigan cual es el telefono del ayuntamiento en el fraccionamiento desde el lunes urge","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0629","tema":"NO_VALIDO","texto":"LES ABISO QUE CUAL ES EL TELEFONO DEL AYUNTAMIENTO CERCA DEL MERCADO DESDE EL LUNES URGE","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0630","tema":"NO_VALIDO","texto":"VECINOS REPORTAMOS QUE CUAL ES EL TELEFONO DEL AYUNTAMIENTO DESDE HACE UNA SEMANA OJALA LO ATIENDAN","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0631","tema":"RESUELTO","texto":"ya repararon la lampara que reporte","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0632","tema":"RESUELTO","texto":"oigan ya repararon la lampara que reporte ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0633","tema":"RESUELTO","texto":"ya repararon la lampara que reporte cerca del mercado desde hace una semana por favor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0634","tema":"RESUELTO","texto":"ya repararon la lampara que reporte por el centro desde el lunes por favor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0635","tema":"RESUELTO","texto":"ya taparon el bache, muchas gracias","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0636","tema":"RESUELTO","texto":"ya taparon el bache, muchas gracias desde ayer urge","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0637","tema":"RESUELTO","texto":"ya taparon el bache, muchas gracias desde el lunes por favor","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0638","tema":"RESUELTO","texto":"oigan ya taparon el bache, muchas gracias en la esquina de mi casa ojala lo atiendan","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0639","tema":"RESUELTO","texto":"ya se llevaron el escombro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0640","tema":"RESUELTO","texto":"les aviso que ya se yevaron el escombro frente a la escuela ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0641","tema":"RESUELTO","texto":"quiero reportar q ya se llevaron el escombro en mi cuadra ya tiene dias ojala lo atiendan","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0642","tema":"RESUELTO","texto":"les aviso que ya se llevaron el escombro por el centro hace un mes","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0643","tema":"RESUELTO","texto":"ya quitaron el perro muerto","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0644","tema":"RESUELTO","texto":"buenas, ya quitaron el perro muerto por el centro desde el lunes nadie ace nada","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0645","tema":"RESUELTO","texto":"YA QUITARON EL PERRO MUERTO DESDE HACE UNA SEMANA YA ES UN PELIGRO","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0646","tema":"RESUELTO","texto":"buenas, ya quitaron el perro muerto ace un mes ya es un peligro","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0647","tema":"RESUELTO","texto":"no es basura, son materiales de una obra q se usan hoy","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0648","tema":"RESUELTO","texto":"vecinos reportamos que no es vasura, son materiales de una ovra que se usan oy sovre la avenida desde ayer nadie ace nada","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0649","tema":"RESUELTO","texto":"QUIERO REPORTAR Q NO ES BASURA, SON MATERIALES DE UNA OBRA Q SE USAN HOY EN LA COLONIA LAS FUENTES YA ES UN PELIGRO","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}
+{"id":"e0650","tema":"RESUELTO","texto":"quiero reportar que no es basura, son materiales de una obra que se usan hoy en la esquina de mi casa desde ayer","etiqueta":"NO_VALIDO","maestro":"gemini-2.5-flash"}

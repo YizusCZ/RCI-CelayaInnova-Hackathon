@@ -1,12 +1,12 @@
 {
- "ejemplos": 120,
- "etiquetasUsadas": 8,
- "rasgos": 994,
- "pesos": 25152,
- "fidelidadCV": 13.3,
- "coberturaEnUmbral": 28.3,
- "fidelidadEnUmbral": 11.8,
- "coincidenciaMaestroTema": 100,
+ "ejemplos": 650,
+ "etiquetasUsadas": 46,
+ "rasgos": 2844,
+ "pesos": 68971,
+ "fidelidadCV": 15.7,
+ "coberturaEnUmbral": 10.5,
+ "fidelidadEnUmbral": 29.4,
+ "coincidenciaMaestroTema": 96,
  "umbral": 0.95,
- "kb": 298
+ "kb": 821
 }
