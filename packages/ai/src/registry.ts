@@ -5,6 +5,7 @@ import { GeminiProvider } from "./providers/gemini.ts";
 import { GeminiSpeechToText } from "./providers/gemini-stt.ts";
 import { GroqWhisper } from "./providers/groq-whisper.ts";
 import { OpenAICompatProvider } from "./providers/openai-compat.ts";
+import { defaultDistilledVisionProvider } from "./providers/distilled-vision.ts";
 import { modeloAlumno } from "./destilado/alumno.ts";
 
 export interface AIEnv {
@@ -47,6 +48,16 @@ export interface AIEnv {
   AI_FREE_ONLY?: string;
   /** "false" apaga el clasificador destilado. */
   AI_DISTILLED?: string;
+  /**
+   * Clasificador destilado de fotos (`packages/ai/models/distilled-vision-v1.json`):
+   * - omitido / "fallback" (por defecto): respaldo local $0 sin red cuando ningún VLM externo responde.
+   * - "primary": se coloca primero en Etapa 1 para clasificar fotos localmente en ~35 ms.
+   * - "arbiter": participa como árbitro ciego independiente (familia `distilled-vision`) y en `providers`.
+   * - "provider": se expone en `providers` (útil para `scripts/eval.ts --modelos=distilled:vision-v1`).
+   * - "false": deshabilitado.
+   */
+  AI_DISTILLED_VISION?: string;
+  AI_DISTILLED_VISION_PATH?: string;
   /** "true" only when the Gemini key has NO billing linked (AI Studio free tier): then Gemini Flash costs $0 too. */
   GEMINI_FREE_TIER?: string;
   /** Comma-separated Gemma models (free of charge on the Gemini API). "none" disables. */
@@ -158,13 +169,19 @@ export function buildCascadeDepsFromEnv(env: AIEnv, fetchImpl?: typeof fetch): O
   const ocJudge = oc(env.OPENCODE_JUDGE_MODEL, DEFAULT_OC_JUDGE);
   const [gemmaA = null, gemmaB = null] = gemmas;
 
+  const dvMode = (env.AI_DISTILLED_VISION ?? "fallback").trim().toLowerCase();
+  const distilledVision =
+    dvMode === "false" || dvMode === "off"
+      ? null
+      : defaultDistilledVisionProvider(has(env.AI_DISTILLED_VISION_PATH) ? env.AI_DISTILLED_VISION_PATH : undefined);
+
   const nn = <T>(xs: (T | null)[]): T[] => xs.filter((x): x is T => x !== null);
   let primary: AIProvider[];
   let arbiters: AIProvider[];
   let judges: AIProvider[];
   if (strategy === "self_hosted" && selfHosted) {
     primary = [selfHosted];
-    arbiters = nn([pixtral]);
+    arbiters = nn([pixtral, dvMode === "arbiter" ? distilledVision : null]);
     judges = [];
   } else if (strategy === "enterprise_optional" && enterprise) {
     primary = nn([enterprise, gemini, geminiFallback]);
@@ -173,10 +190,11 @@ export function buildCascadeDepsFromEnv(env: AIEnv, fetchImpl?: typeof fetch): O
   } else {
     // free_ensemble: fast $0 models first, Gemma (always $0, slower) as the safety net; the breaker
     // skips any provider whose free quota is exhausted (429 + Retry-After) in < 300 ms.
-    primary = nn([gemini, geminiFallback, ocPrimary, groq, gemmaA, gemmaB, openrouter]);
-    arbiters = nn([groq, ocArbiter, gemmaA, openrouter, gemini, ocPrimary, gemmaB]);
+    primary = nn([dvMode === "primary" ? distilledVision : null, gemini, geminiFallback, ocPrimary, groq, gemmaA, gemmaB, openrouter]);
+    arbiters = nn([groq, ocArbiter, gemmaA, openrouter, gemini, ocPrimary, gemmaB, dvMode === "arbiter" ? distilledVision : null]);
     judges = nn([pixtral, ocJudge, gemmaB, openrouter, gemmaA]);
   }
+  const exposeDvInProviders = dvMode === "primary" || dvMode === "arbiter" || dvMode === "provider";
   // Voice notes: Groq Whisper when available, otherwise Gemini (only where it costs $0).
   const stt: SpeechToText | null = has(env.GROQ_API_KEY)
     ? new GroqWhisper({ apiKey: env.GROQ_API_KEY, model: env.GROQ_WHISPER_MODEL, ...f })
@@ -193,11 +211,12 @@ export function buildCascadeDepsFromEnv(env: AIEnv, fetchImpl?: typeof fetch): O
     arbiters,
     judges,
     stt,
-    providers: nn([gemini, geminiFallback, ...gemmas, groq, pixtral, openrouter, ocPrimary, ocArbiter, ocJudge, selfHosted, enterprise]),
+    providers: nn([gemini, geminiFallback, ...gemmas, groq, pixtral, openrouter, ocPrimary, ocArbiter, ocJudge, selfHosted, enterprise, exposeDvInProviders ? distilledVision : null]),
     ...(Number.isFinite(tau) && tau > 0 && tau < 1 ? { tau } : {}),
     ...(Number.isFinite(timeoutMs) && timeoutMs > 0 ? { timeoutMs } : {}),
     ...(Number.isFinite(budgetMs) && budgetMs > 0 ? { budgetMs } : {}),
     ...(shortCircuit !== null && Number.isFinite(shortCircuit) ? { rulesShortCircuitP: shortCircuit } : {}),
     distilled: env.AI_DISTILLED === "false" ? null : modeloAlumno(),
+    distilledVision,
   };
 }

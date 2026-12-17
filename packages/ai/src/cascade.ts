@@ -92,6 +92,13 @@ export interface CascadeDeps {
    * is only consulted when no external model answered and the lexicon was not enough. null disables it.
    */
   distilled?: ModeloAlumno | null;
+  /**
+   * Photo classifier distilled via Python KD (providers/distilled-vision.ts). Runs locally ($0, no network,
+   * no quota) when an image is present and no external VLM answered. null disables it.
+   */
+  distilledVision?: AIProvider | null;
+  /** Minimum calibrated probability for distilledVision to decide without asking the citizen. Default 0.65. */
+  distilledVisionThreshold?: number;
 }
 
 const EXTERNOS: ReadonlySet<string> = new Set<FueraDeAlcanceCode>(["JUMAPA_AGUA", "EMERGENCIA_911", "CFE_DOMICILIARIO", "PREDIO_PRIVADO_CON_COSTO", "OTRA_DEPENDENCIA"]);
@@ -257,7 +264,12 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
     return calibrateConfidence({ c1: c.confianza, c2, rulesMatch, rulesClash, visualClarity: hasImage ? visualClarityScore(c.observacion_objetiva.calidad_imagen) : visualClarityScore("SIN_IMAGEN") }, weights);
   };
 
-  const fallbackWithoutAI = (): CascadeResult => {
+  const store = async (r: CascadeResult): Promise<CascadeResult> => {
+    if (key && deps.cache && r.ai.decision !== "MANUAL_LAST_RESORT") await deps.cache.set(key, r);
+    return r;
+  };
+
+  const fallbackWithoutAI = async (): Promise<CascadeResult> => {
     if (rules && getRoute(rules.subtipo)) {
       return finish(rulesClassification(rules, hasImage, transcript), "AUTO_SEND", "RULES", rules.p, rules.p, false);
     }
@@ -274,21 +286,38 @@ export async function runCascade(input: CascadeInput, deps: CascadeDeps): Promis
       }
       // NO_VALIDO ("ya lo arreglaron", saludos): nunca se descarta solo; se le pregunta al vecino.
     }
+    if (hasImage && deps.distilledVision) {
+      const tDv = performance.now();
+      try {
+        const dv = await deps.distilledVision.classify(blind, { signal: AbortSignal.timeout(Math.min(timeoutMs, 4000)) });
+        const kc = dv.classification;
+        stages.push({ stage: 0, provider: deps.distilledVision.id, subtipo: kc.subtipo, p: kc.confianza, ms: Math.round(performance.now() - tDv) });
+        const minP = deps.distilledVisionThreshold ?? 0.65;
+        if (kc.confianza >= minP) {
+          if (kc.fuera_de_alcance) {
+            return store(finish(kc, "REDIRECT_EXTERNAL", "DISTILLED", kc.confianza, kc.confianza, false));
+          }
+          if (!kc.es_valido) {
+            return store(finish(kc, "REJECT_INVALID", "DISTILLED", kc.confianza, kc.confianza, false));
+          }
+          if (kc.subtipo !== "OTRO" && getRoute(kc.subtipo)) {
+            return store(finish(kc, "AUTO_SEND", "DISTILLED", kc.confianza, kc.confianza, false));
+          }
+        }
+      } catch (err) {
+        stages.push({ stage: 0, provider: deps.distilledVision.id, subtipo: null, p: null, ms: Math.round(performance.now() - tDv), errorCode: err instanceof ProviderError ? err.code : "CONFIG" });
+      }
+    }
     const manual = classificationFromRoute("OTRO", { confianza: 0, hasImage, transcript: transcript ?? undefined });
     return finish(manual, "MANUAL_LAST_RESORT", "RULES", 0, 0, false);
   };
 
-  const store = async (r: CascadeResult): Promise<CascadeResult> => {
-    if (key && deps.cache && r.ai.decision !== "MANUAL_LAST_RESORT") await deps.cache.set(key, r);
-    return r;
-  };
-
   // Nothing to look at (e.g. a voice note nobody could transcribe): ask the citizen, spend no quota.
-  if (!hasImage && !transcript) return fallbackWithoutAI();
+  if (!hasImage && !transcript) return await fallbackWithoutAI();
 
   // ---- Stage 1: primary ---------------------------------------------------------------------
   const v1 = await tryProviders(deps.primary, 1, new Set());
-  if (!v1) return fallbackWithoutAI();
+  if (!v1) return await fallbackWithoutAI();
   const c1 = v1.classification;
   const p1 = score(v1);
   const rulesSupportsProblem = !!rules && !!getRoute(rules.subtipo);

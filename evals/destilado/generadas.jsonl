@@ -78,3 +78,581 @@
 {"tema":"LAMPARA_APAGADA","texto":"Oigan urge que cambien la lampara de mi cuadra en la valle de los naranjos, lleva una semana sin prender."}
 {"tema":"LAMPARA_APAGADA","texto":"BUENAS TARDES, ESCRIBO PARA REPORTAR UNA LAMPARA QUE NO ENCIENDE EN LA CALLE MAGNOLIA DE LA COLONIA DEL BOSQUE."}
 {"tema":"LAMPARA_APAGADA","texto":"La lampara de la esquina de mi casa ya no prende, esta en la colonia las fuentes, ojala puedan venir hoy mismo."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan, la lámpara de la esquina de mi calle en la colonia Álamos parece arbolito de navidad, parpadea y asusta en las noches."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas tardes, solicito el cambio urgente de un foco público que no deja dormir por tanto parpadeo intermitente aquí en el Barrio de la Magdalena."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"ayuda xfa la luz de la calle prende y se apaga sola, da miedo pasar x ahi en la noche, vivo serca de la alameda"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reportando luminaria defectuosa que parpadea constantemente generando molestia visual a los vecinos de la colonia Del Parque."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Señores, por favor arreglen el arbotante de la avenida Tecnológico, parpadea rete feo y distrae a los carros."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan, el poste de luz de mi cuadra lleva tres dias con su fallita de prender y apagar, parece broma pesada."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas noches autoridad municipal, pido su valiosa intervención para reparar una lámpara intermitente en las inmediaciones del libramiento."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"esta cañon la luz de la calle, parpadea cada dos segundos y da un buen de ansiedad, ojala puedan venir pronto"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Disculpen la molestia, pero la luminaria frente a mi casa parpadea y ya nos duele la cabeza de ver tanto parpadeo por las noches."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"urge que vengan a revisar un foco de la calle principal en la colonia Emiliano Zapata, no mas parpadea y no ilumina nada"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Por medio del presente solicito la reparación del alumbrado público ubicado en la colonia Las Flores, el cual presenta intermitencia severa."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan los de servicios municipales, la luz de la esquina parpadea bien feo, parece que nos estan haciendo señales o algo asi jajaja."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Por favor atiendan este reporte, la lámpara de la calle principal se prende, se apaga y vuelve a prender sin parar."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"vecinos de los pinos estamos bien cansados de la pinche lampara que parpadea toda la noche, reparenla xfa"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Estimado equipo del municipio, reporto luminaria con fallas de intermitencia en la zona centro de nuestra hermosa Celaya."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas tardes, solo para avisar que la lampara de la esquina parpadea mucho y pues da desconfianza salir asi."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Miren, ya chole con la pinche lampara que parpadea toda la noche en mi cuadra, ni descasar se puede con tanta luz intermitente."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reporte ciudadano: Luminaria parpadeante en la colonia Vallehermoso, favor de mandar a alguien de mantenimiento lo antes posible."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan buenas tardes, la luz de la calle parpadea a cada rato y pues asi mero no se puede andar con seguridad por la colonia."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"ayudenme con una luminaria fallida aqui cerquita de la deportiva norte, parpadea y luego se apaga por completo un buen rato"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Solicito mantenimiento correctivo para luminaria pública que parpadea de forma intermitente en la colonia Renacimiento."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Disculpe, la lamparita de afuera de mi casa no se decide si prender o apagarse, puro parpadear se la pasa la condenada."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Pásele el reporte a los de alumbrado, la farola de la esquina parpadea rete harto y ya parece discoteca esto."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reporto luz intermitente que prende y se apaga sola en la colonia Arboledas, afecta la visibilidad nocturna."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan la neta si urge que chequen la lampara de mi calle, parpadea bien recio y ya da pendiente que se caiga."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas noches, vengo a reportar una farola loca que nomás parpadea y no da buena luz en la colonia Monte Blanco."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Por favor manden a alguien a ver la luminaria de la calle principal, parpadea tanto que parece que va a explotar."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Señor presidente municipal, ayúdenos con esta lámpara intermitente que tenemos en la colonia FOVISSSTE, no deja dormir."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Ey banda, la luz de la cuadra anda fallando bien feo, prende, parpadea y se apaga, pónganse las pilas."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reportando foco callejero defectuoso con intermitencia constante en la zona norte de la ciudad."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan, la lampara de la esquina de mi cuadra parpadea peor que luz de patrulla y ya nos tiene con pendiente."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas tardes, solicito la revisión de una luminaria que falla en la colonia Tres Guerras, parpadea sin parar."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Por favor atiendan este reporte de alumbrado, la farola parpadea intermitentemente y deja zonas muy oscuras en la calle."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"ayuda por favor con la lampara de la privada, parpadea toda la noche y no se ve nada bien cuando camina uno"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reporte de falla en el alumbrado: luminaria que parpadea y se apaga intermitentemente en la colonia Zona de Oro."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Oigan una pregunta, ¿quién revisa las lámparas que parpadean? Porque aquí en mi calle hay una y nadie hace nada."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Buenas noches, la luz de la calle parpadea y se apaga sola, es un peligro para los que regresamos tarde de trabajar."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Pido por favor que arreglen la luminaria de la colonia Girasoles, parpadea tanto que ya fundió a los vecinos."}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"oye Celaya ponte las pilas con el alumbrado, la lampara de mi calle parpadea horriblemente y ya da miedo"}
+{"tema":"LAMPARA_PRENDE_APAGA","texto":"Reporto formalmente luminaria con intermitencia continua en la colonia Jardines de Celaya, esperando pronta respuesta."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigan, la luz de la esquina sigue prendida en pleno sol, no muelen."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Buenas tardes, solicito la revision de la luminaria ubicada sobre la calle Benito Juarez en la Zona Centro, ya que lleva varios dias encendida todo el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"q pedo con la luz de la calle hidalgo, lleva todo el dia prendida wey"}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Ay dios mio bendito, como tiran la luz en la colonia Las Insurgentes, el foco de la esquina nomas no se apaga ni con este solazo."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Señores del municipio, favor de apagar la lampara del sembrador en Fovissste, gasta un buen."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"La luminaria de la calle heroe de nacozari esta prendida desde ayer en la mañana, porfa atiendan."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Pinches gastalones, la luz de la cuadra se queda prendida hasta en la tarde."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Por la central de autobuses hay un buen de postes que no se apagan en la mañana, chequen eso."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Disculpe, vivo por la Alameda y el foco de la calle Morelos no se apaga en el dia, se desperdicia mucha energia electrica."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigan en Alamos 3 la lampara esta locochona, prende de noche y no se apaga en todo el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"URGENTE: lampara prendida todo el dia en la Col. Del Parque, es un desperdicio tremendo."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"k transa banda, el poste de la esquina de mi casa en valle hermosa se queda prendido todo el pinche dia"}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigaan, la luz de la calle Constituyentes sigue prendida bien alegre a medio dia, hagan algo."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Buenas tardes tengan todos, paso a reportar que por la colonia Ejidal la luminaria del andador principal no se apaga."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Ayudenme con el reporte de una farola que no descansa, esta sobre la av irrigacion y brilla mas de dia que de noche."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"La luz de la calle Pípila en el barrio de san miguel lleva dos dias sin apagarse."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"jajaja los de CFE o municipio se pasaron, la luz de la calle santiago esta a todo lo dar pero de dia"}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Por el rumbo de la deportiva norte hay una lampara necia que no se apaga."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Atencion municipio: luminaria desperdiciando luz en las arboledas, favor de mandar tecnico."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Buenas tardes. Reporto lampara descompuesta que permanece encendida las 24 horas en la colonia リンcon de los arcos."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigan la luz de la calle acueducto esta prendida desde las 8 am."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Que onda con sus lamparas inteligentes, la de mi cuadra en la colonia latinoamericana nomas no se apaga nunca."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oiga jovenes, por la purisima hay un poste con la luz prendida desde antier."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Vecinos de los pinos nos estamos quejando de la maldita luz que no se apaga en todo el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Reporte ciudadano: lampara de vapor de sodio encendida diurno en Blvd. Adolfo Lopez Mateos."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"no mmn, el foco de la esquina de mi chante no se apaga ni con la luz del sol"}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Ayuda por favor, en la colonia bugambilias el alumbrado publico esta fallando y se queda prendido de dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Señor gobernador o quien sea, arreglen la luz de la calle manuel doblado que gasta mucha energia de dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Disculpen las molestias, pero el foco de la calle tampico en la residencial desperdicia corriente todo el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Ey banda de celaya, la luz de la gavia sigue prendida y nadie hace nada."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Buenas tardes, la luminaria de la calle sonora en la colonia santa maria se queda prendida en la mañana."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Que desperdicio de luz tan ogt, la lampara de la 20 de noviembre lleva dias asi."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"HOLA BUEN DIA SOLO PARA AVISAR QUE EN LA COLONIA GALAXIAS DEL PARQUE HAY UNA LUZ PRENDIDA TODO EL DIA."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Por la alameda central la farola se pasa de lanza, prendida todo el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigan, la luz que esta por el templo de san agustin no se apaga en el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Reportando lampara de alumbrado publico encendida en horario matutino sobre la calle mexico."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"se keda prendida la luz del poste en la calle puebla y nadie le hace caso al sensor"}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Buenas tardes, en la colonia san juanico la lampara del fondo no se apaga en el dia."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Oigan, la luz de la calle zaragoza esta consumiendo energia a lo pendejo porque no se apaga."}
+{"tema":"LAMPARA_ENCENDIDA_DIA","texto":"Por favor apaguen la luminaria de la calle tepeyac en la colonia infonavit, gasta mucha luz de dia."}
+{"tema":"LAMPARA_POR_CAER","texto":"Buenas tardes, la luminaria del poste en la esquina de Irrigación esta floja y da miedo que caiga."}
+{"tema":"LAMPARA_POR_CAER","texto":"Oigan se pasa de la raya su alumbrado, la lámpara de la Col. Del Parque cuelga de un solo cable."}
+{"tema":"LAMPARA_POR_CAER","texto":"q onda municipio la luz de la calle constituyentes esta a punto de venirse abajo arreglenlo"}
+{"tema":"LAMPARA_POR_CAER","texto":"Por favor atiendan esto urgente en la Zona Centro, hay un foco colgando de un poste que parece que volara con el aire."}
+{"tema":"LAMPARA_POR_CAER","texto":"Ay Dios mio bendito, manden a alguien a la colonia alameda, el aparato de la luz esta oscilando bien feo y se va a desmayar alguien."}
+{"tema":"LAMPARA_POR_CAER","texto":"Vecinos del Fovissste reportamos que la luminaria esta floja y hace un ruido horrible con el viento."}
+{"tema":"LAMPARA_POR_CAER","texto":"Atencion municipio, la lampara del poste frente al mercado de abastos se esta desprendiendo del brazo metalico."}
+{"tema":"LAMPARA_POR_CAER","texto":"Señores arreglen la luminaria de la colonia valle hermoso, esta colgando y ya chispeo tantito."}
+{"tema":"LAMPARA_POR_CAER","texto":"ayuda x fabor la lampara d la calle pino suares en celaya se va a caer"}
+{"tema":"LAMPARA_POR_CAER","texto":"Reporte ciudadano desde Las Fuentes: una luminaria esta floja y pende de un hilo sobre la banqueta."}
+{"tema":"LAMPARA_POR_CAER","texto":"Buenas noches, la luz publica de la colonia geo villas esta zafada del soporte y colgada peligrosamente."}
+{"tema":"LAMPARA_POR_CAER","texto":"Quiero reportar un peligro inminente en boulevar adolfo lopez mateos, la lampara esta desprendida a la mitad."}
+{"tema":"LAMPARA_POR_CAER","texto":"neta que mal servicio, la luminaria de san juan de bosco esta colgando y nadie hace nada"}
+{"tema":"LAMPARA_POR_CAER","texto":"Por medio de este medio aviso que en la colonia santa maria hay un foco gigante oscilando flojo en su poste."}
+{"tema":"LAMPARA_POR_CAER","texto":"Oiga jefe, la lampara que esta por la panaderia de la colonia monte blanco se quedo colgada del brazo."}
+{"tema":"LAMPARA_POR_CAER","texto":"Ayuda urgente en la colonia los sauces, la luminaria se safó de un lado y cuelga re feo."}
+{"tema":"LAMPARA_POR_CAER","texto":"URGENTE: Luminaria a punto de caer sobre carros estacionados en la calle libramiento norte."}
+{"tema":"LAMPARA_POR_CAER","texto":"buen dia oigan la lampara d la colonia el elefante esta floja y da pendiente pasar x ahi"}
+{"tema":"LAMPARA_POR_CAER","texto":"Reporte de la colonia los naranjos: la luminaria esta suelta del brazo del poste y amenaza con venirse abajo."}
+{"tema":"LAMPARA_POR_CAER","texto":"Milenio poniente reporta lampara floja y colgada, puede causar un accidente grave."}
+{"tema":"LAMPARA_POR_CAER","texto":"Por favor chequen la luminaria de la calle heras, esta medio suelta y con el aire se mueve machin."}
+{"tema":"LAMPARA_POR_CAER","texto":"ayudenos en la colonia emiliano zapata, la luz publica esta desprendida parcialmente y cuelga de milagro."}
+{"tema":"LAMPARA_POR_CAER","texto":"Buenas tardes, el aparato de alumbrado en la colonia mis tampico esta flojo y colgando."}
+{"tema":"LAMPARA_POR_CAER","texto":"A quien corresponda: la luminaria de la colonia tres guerras esta desprendida del brazo."}
+{"tema":"LAMPARA_POR_CAER","texto":"q onda con el municipio la lampara de la colonia zona de oro esta a punto de caerse"}
+{"tema":"LAMPARA_POR_CAER","texto":"Señores del ayuntamiento, en la colonia jardines de celaya la luminaria cuelga floja y torcida."}
+{"tema":"LAMPARA_POR_CAER","texto":"Miren nada mas como tienen el alumbrado en la colonia valle de los naranjos, la lampara esta colgando bien feo."}
+{"tema":"LAMPARA_POR_CAER","texto":"Reporte desde la colonia mis xtampico: luminaria floja a punto de desprenderse totalmente."}
+{"tema":"LAMPARA_POR_CAER","texto":"auxilio la lampara de la colonia olivos esta colgada y con los aires se mueve bien recio"}
+{"tema":"LAMPARA_POR_CAER","texto":"Atencion Celaya, la luminaria ubicada en la salida a salamanca esta floja y desprendida del poste."}
+{"tema":"LAMPARA_POR_CAER","texto":"Buenas tardes vengo a reportar que la luminaria de la calle acapulco esta colgando peligrosamente."}
+{"tema":"LAMPARA_POR_CAER","texto":"oye municipio la lampara de la colonia valle del sol esta suelta y da miedo caminar ahi"}
+{"tema":"LAMPARA_POR_CAER","texto":"Reporto que en la colonia residencial Tecnologico la luminaria esta floja del brazo metalico."}
+{"tema":"LAMPARA_POR_CAER","texto":"Por favor una patrulla o a los de alumbrado, la lampara de la colonia independencia esta colgando."}
+{"tema":"LAMPARA_POR_CAER","texto":"ayuda urgente la luminaria de la colonia arboledas esta zafada y colgando de un solo lado"}
+{"tema":"LAMPARA_POR_CAER","texto":"Buenas noches, la lampara del poste en la colonia bugambilias esta floja y hace aire fuerte."}
+{"tema":"LAMPARA_POR_CAER","texto":"Atencion municipio de celaya, la luminaria de la colonia las flores esta desprendida a medias."}
+{"tema":"LAMPARA_POR_CAER","texto":"q tranza con su alumbrado la lampara de la colonia san antonio esta a punto de desbarrancarse"}
+{"tema":"LAMPARA_POR_CAER","texto":"Reporte ciudadano: la luminaria de la colonia los pirules esta floja y colgando sobre la calle."}
+{"tema":"LAMPARA_POR_CAER","texto":"Por el amor de Dios arreglen la lampara de la colonia insurgentes, esta colgada y se va a caer."}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"Foco roto sin mica"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"la luminaria esta sin cristal ahi en la colonia"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"se le cayo el vidrio a la lampara"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"lampara sin proteccion"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"cristal roto del poste"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"la lampara no tiene mica y se ve bien feo x las irtias"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"foco destapado"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"se rompio la mica de la luz"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"falta la tapa de la lampara"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"lampara sin cristal protector"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"esta abierta la luminaria sin mica"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"vidrio quebrado en la farola"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"sin mica la lampara de la esquina"}
+{"tema":"LAMPARA_SIN_CRISTAL","texto":"foco descubierto porq se rompio el cristal"}
+{"tema":"POSTE_DANADO","texto":"poste chocado"}
+{"tema":"POSTE_DANADO","texto":"el poste esta bien roto de la base por un choque"}
+{"tema":"POSTE_DANADO","texto":"se estrelló un carro contra el poste y quedó dañado"}
+{"tema":"POSTE_DANADO","texto":"poste fracturado"}
+{"tema":"POSTE_DANADO","texto":"postes rotos"}
+{"tema":"POSTE_DANADO","texto":"esta bien madreado el poste del golpe q le dieron"}
+{"tema":"POSTE_DANADO","texto":"poste caido a medias"}
+{"tema":"POSTE_DANADO","texto":"la estructura del poste esta toda doblada y rota"}
+{"tema":"POSTE_DANADO","texto":"choque contra poste"}
+{"tema":"POSTE_DANADO","texto":"poste destruido por accidente"}
+{"tema":"POSTE_DANADO","texto":"viva la revolucion con este poste roto"}
+{"tema":"POSTE_DANADO","texto":"se llevo un carro el poste y esta dañado"}
+{"tema":"POSTE_DANADO","texto":"poste tallado y quebrado"}
+{"tema":"POSTE_DANADO","texto":"esta partido el poste"}
+{"tema":"POSTE_LADEADO","texto":"poste chueco"}
+{"tema":"POSTE_LADEADO","texto":"el poste se ve que se va a caer de lado"}
+{"tema":"POSTE_LADEADO","texto":"poste ladeado peligroso"}
+{"tema":"POSTE_LADEADO","texto":"esta inclinada la torre de luz"}
+{"tema":"POSTE_LADEADO","texto":"poste torcido"}
+{"tema":"POSTE_LADEADO","texto":"se esta recargando el poste pa un lado"}
+{"tema":"POSTE_LADEADO","texto":"poste chueco por las baches"}
+{"tema":"POSTE_LADEADO","texto":"parece que se va a caer el poste de lo torcido"}
+{"tema":"POSTE_LADEADO","texto":"inclinacion de poste"}
+{"tema":"POSTE_LADEADO","texto":"poste ladeado sin romper"}
+{"tema":"POSTE_LADEADO","texto":"esta re feo como esta ladeado el poste"}
+{"tema":"POSTE_LADEADO","texto":"poste pandearse"}
+{"tema":"POSTE_LADEADO","texto":"se ve bien chueco el poste de la esquina"}
+{"tema":"POSTE_LADEADO","texto":"poste inclinado"}
+{"tema":"LINEA_COLGADA","texto":"cable suelto"}
+{"tema":"LINEA_COLGADA","texto":"hay un cable colgando de la luz"}
+{"tema":"LINEA_COLGADA","texto":"linea tirada"}
+{"tema":"LINEA_COLGADA","texto":"cables guangos"}
+{"tema":"LINEA_COLGADA","texto":"esta colgando el cable del poste"}
+{"tema":"LINEA_COLGADA","texto":"cable de luz a media calle colgado"}
+{"tema":"LINEA_COLGADA","texto":"cables bailando colgando"}
+{"tema":"LINEA_COLGADA","texto":"cables flojos"}
+{"tema":"LINEA_COLGADA","texto":"se cayo la linea y esta colgando"}
+{"tema":"LINEA_COLGADA","texto":"cableado suelto sin chispa"}
+{"tema":"LINEA_COLGADA","texto":"colgadero de cables en el poste"}
+{"tema":"LINEA_COLGADA","texto":"cables colgando peligroso"}
+{"tema":"LINEA_COLGADA","texto":"ahi esta un cable largo colgado"}
+{"tema":"LINEA_COLGADA","texto":"cable guango de la luz"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"calle obscura"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"no sirve ninguna lampara de esta avenida"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"vialidad sin luz"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"todo apagado"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"las luminarias no prenden en la noche"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"está bien obscuro xq no hay luz en la calle"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"sin alumbrado"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"ninguna farola prende por aqui"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"avenida a oscuras"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"falla general de luz en la calle"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"no jala el alumbrado de toda la avenida"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"puro lobo aca sin luz"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"calles sin luminarias"}
+{"tema":"VIALIDAD_SIN_LUZ","texto":"esta de miedo por la obscuridad de la vialidad"}
+{"tema":"BACHE","texto":"bacheote"}
+{"tema":"BACHE","texto":"esta bien hondo este bache en la calle"}
+{"tema":"BACHE","texto":"hoyo en el pavimento"}
+{"tema":"BACHE","texto":"bache rompe carros"}
+{"tema":"BACHE","texto":"cuidado con el bache"}
+{"tema":"BACHE","texto":"esta bien feo el bache q se hizo aki"}
+{"tema":"BACHE","texto":"crater en el arroyo"}
+{"tema":"BACHE","texto":"bache grandote"}
+{"tema":"BACHE","texto":"se abrio el asfalto y hay bache"}
+{"tema":"BACHE","texto":"baches por todos lados"}
+{"tema":"BACHE","texto":"esta peor q la luna de tanto bache"}
+{"tema":"BACHE","texto":"hoyo en la via"}
+{"tema":"BACHE","texto":"bache matallantas"}
+{"tema":"BACHE","texto":"cayendo en el bache"}
+{"tema":"SOCAVON","texto":"socavon enorme"}
+{"tema":"SOCAVON","texto":"se trago la calle un socavon bien hondo"}
+{"tema":"SOCAVON","texto":"hoyo gigante subterraneo"}
+{"tema":"SOCAVON","texto":"se hundio todo y hay socavon"}
+{"tema":"SOCAVON","texto":"socavon peligroso"}
+{"tema":"SOCAVON","texto":"esta bien abierto el piso por un socavon"}
+{"tema":"SOCAVON","texto":"hueco con riesgo de caer"}
+{"tema":"SOCAVON","texto":"socavon abierto en la via"}
+{"tema":"SOCAVON","texto":"se abrio la tierra"}
+{"tema":"SOCAVON","texto":"peligro socavon grande"}
+{"tema":"SOCAVON","texto":"esta bien hondo este socavon sin fondo"}
+{"tema":"SOCAVON","texto":"hundimiento tremendo con socavon"}
+{"tema":"SOCAVON","texto":"se ve el tubo roto por el socavon"}
+{"tema":"SOCAVON","texto":"socavon en la esquina"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"asfalto hundido"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"la calle esta desnivelada y hundida"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"piso sumido"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"hundimiento sin hoyo"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"esta rebajado el asfalto"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"se bajo el pavimento pero no esta abierto"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"bulto hundido"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"asfalto chueco y sumido"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"hundimiento de la carpeta"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"se colgo el pavimento"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"esta bien sumido el asfalto al pasar"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"piso pandeado"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"hundimiento en la via publica"}
+{"tema":"HUNDIMIENTO_ASFALTO","texto":"asfalto bajado"}
+{"tema":"ARBOL_CAIDO","texto":"arbol caido"}
+{"tema":"ARBOL_CAIDO","texto":"se cayo un arbolote atravesado en la calle"}
+{"tema":"ARBOL_CAIDO","texto":"arbol derribado"}
+{"tema":"ARBOL_CAIDO","texto":"gajo caido en la banqueta"}
+{"tema":"ARBOL_CAIDO","texto":"arbol en el suelo"}
+{"tema":"ARBOL_CAIDO","texto":"se vino abajo el arbol por el aire"}
+{"tema":"ARBOL_CAIDO","texto":"tronco tirado"}
+{"tema":"ARBOL_CAIDO","texto":"arbol acostado en la via"}
+{"tema":"ARBOL_CAIDO","texto":"tallo caido"}
+{"tema":"ARBOL_CAIDO","texto":"arbol obstruyendo el paso"}
+{"tema":"ARBOL_CAIDO","texto":"se cayo el arbol completo"}
+{"tema":"ARBOL_CAIDO","texto":"arbol en el pavimento"}
+{"tema":"ARBOL_CAIDO","texto":"estorba el arbol caido"}
+{"tema":"ARBOL_CAIDO","texto":"arbol derrumbado"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol seco"}
+{"tema":"ARBOL_EN_RIESGO","texto":"ese arbol grande se ve que se va a caer"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol inclinado con riesgo"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol apunto de caerse"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol con raices fuera"}
+{"tema":"ARBOL_EN_RIESGO","texto":"esta bien seco y flojo ese arbol publico"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol ladeado peligroso"}
+{"tema":"ARBOL_EN_RIESGO","texto":"riesgo de arbol caido"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol con peligro"}
+{"tema":"ARBOL_EN_RIESGO","texto":"se va a venir abajo este arbol"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol flojo y viejo"}
+{"tema":"ARBOL_EN_RIESGO","texto":"peligroso arbol chueco"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol apunto de desgajarse"}
+{"tema":"ARBOL_EN_RIESGO","texto":"arbol con tronco podrido"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas estorbosas"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"las ramas tapan la luz de la lampara"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas en semaforos"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"no se ve la señal por las ramas"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas tapando"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"tienen mucho follaje y tapan la señalizacion"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas largas"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"tapa el arbol la visibilidad"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas obstruyen la luz"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"arbol con ramas tapando"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"cortar ramas que tapan"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas cubren la nomenclatura"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"no se ve el semaforo x las ramas"}
+{"tema":"RAMAS_VISIBILIDAD","texto":"ramas invaden lamparas"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas caidas en la banqueta"}
+{"tema":"RAMAS_EN_VIA","texto":"dejaron un buen de ramas sobre la calle principal"}
+{"tema":"RAMAS_EN_VIA","texto":"hay ramas cortadas atravesadas en la via publica aki x mi casa"}
+{"tema":"RAMAS_EN_VIA","texto":"por favor recojan unas ramas de arbol que estorban el paso"}
+{"tema":"RAMAS_EN_VIA","texto":"restos de poda estorbando el trafico"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas secas tiradas en la esquina"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas de arbol grandes caidas de la tormenta"}
+{"tema":"RAMAS_EN_VIA","texto":"cortaron un arbol y ahi dejaron todo el monton de ramas tirado"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas obstruyendo la mitad de la calle"}
+{"tema":"RAMAS_EN_VIA","texto":"pasen por las ramas q dejaron en la banqueta xfa"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas acumuladas en el arroyo vehicular"}
+{"tema":"RAMAS_EN_VIA","texto":"un tronco con ramas bloquea el paso peatonal"}
+{"tema":"RAMAS_EN_VIA","texto":"ramas caidas impiden ver el semaforo"}
+{"tema":"RAMAS_EN_VIA","texto":"limpien estas ramas que dan mal aspecto"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"escombro en la calle"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"dejaron cascajo y bolsas con mezcla afuera"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"tiraron un monton de escombro en mi cuadra"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"alguien vino a tirar escombro en la esquina"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"colchon viejo abandonado en la banqueta"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"muebles rotos estorbando el paso de los carros"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"sillones viejos tirados en la via publica"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"escombros de una obra tapan el drenaje"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"tienen dias con costales de escombro tirados"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"dejaron basura y escombro pesado"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"colchon y ropero viejo en la calle"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"cascajo de construccion obstruyendo el paso"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"articulos voluminosos abandonados en terreno comun"}
+{"tema":"ESCOMBRO_ARTICULOS","texto":"tiradero de escombro clandestino en plena calle"}
+{"tema":"BASURA_EN_VIA","texto":"mucha basura tirada en la calle"}
+{"tema":"BASURA_EN_VIA","texto":"bolsas rotas con basura en la banqueta"}
+{"tema":"BASURA_EN_VIA","texto":"perros rompieron las bolsas de basura"}
+{"tema":"BASURA_EN_VIA","texto":"basura acumulada en la esquina"}
+{"tema":"BASURA_EN_VIA","texto":"falta barrido de calles urgente"}
+{"tema":"BASURA_EN_VIA","texto":"la calle esta llena de papeles y plastico"}
+{"tema":"BASURA_EN_VIA","texto":"montones de basura regada por todos lados"}
+{"tema":"BASURA_EN_VIA","texto":"vecinos cochinos tiran basura en la via publica"}
+{"tema":"BASURA_EN_VIA","texto":"basura volando por toda la cuadra"}
+{"tema":"BASURA_EN_VIA","texto":"esquina convertida en basurero clandestino"}
+{"tema":"BASURA_EN_VIA","texto":"por favor manden barrido a esta calle"}
+{"tema":"BASURA_EN_VIA","texto":"desechos regados despues del fin de semana"}
+{"tema":"BASURA_EN_VIA","texto":"bolsas de basura abiertas en la acera"}
+{"tema":"BASURA_EN_VIA","texto":"basura acumulada tapando la coladera"}
+{"tema":"TIRADERO_BALDIO","texto":"terreno baldio lleno de basura"}
+{"tema":"TIRADERO_BALDIO","texto":"lote baldio usado como basurero"}
+{"tema":"TIRADERO_BALDIO","texto":"tiradero clandestino en terreno solo"}
+{"tema":"TIRADERO_BALDIO","texto":"el baldio esta infestado de basura y animales"}
+{"tema":"TIRADERO_BALDIO","texto":"lote abandonado lleno de escombro y tiliches"}
+{"tema":"TIRADERO_BALDIO","texto":"vecinos usan el baldio para tirar de todo"}
+{"tema":"TIRADERO_BALDIO","texto":"necesitan multar a los que tiran basura en el baldio"}
+{"tema":"TIRADERO_BALDIO","texto":"mucha porqueria acumulada en terreno baldio"}
+{"tema":"TIRADERO_BALDIO","texto":"terreno solitario con tiradero de basura"}
+{"tema":"TIRADERO_BALDIO","texto":"olor feo saliendo de lote baldio con basura"}
+{"tema":"TIRADERO_BALDIO","texto":"infeccion en baldio lleno de desperdicios"}
+{"tema":"TIRADERO_BALDIO","texto":"exigen inspeccion en terreno baldio"}
+{"tema":"TIRADERO_BALDIO","texto":"basura y llantas viejas en lote solo"}
+{"tema":"TIRADERO_BALDIO","texto":"foco de infeccion en terreno abandonado"}
+{"tema":"ANIMAL_EN_VIA","texto":"perrito atropellado en la calle"}
+{"tema":"ANIMAL_EN_VIA","texto":"gatito muerto en la banqueta"}
+{"tema":"ANIMAL_EN_VIA","texto":"hay un animal descomponiendose en la via"}
+{"tema":"ANIMAL_EN_VIA","texto":"perro muerto estorbando el paso"}
+{"tema":"ANIMAL_EN_VIA","texto":"lomito atropellado tirado en la esquina"}
+{"tema":"ANIMAL_EN_VIA","texto":"animalito fallecido en la avenida principal"}
+{"tema":"ANIMAL_EN_VIA","texto":"cadaver de perro generando malos olores"}
+{"tema":"ANIMAL_EN_VIA","texto":"animal muerto que urge levantar"}
+{"tema":"ANIMAL_EN_VIA","texto":"gato atropellado frente a mi casa"}
+{"tema":"ANIMAL_EN_VIA","texto":"restos de un animal en la acera"}
+{"tema":"ANIMAL_EN_VIA","texto":"por favor recojan un perrito que esta en la calle"}
+{"tema":"ANIMAL_EN_VIA","texto":"animal sin vida en medio del arroyo"}
+{"tema":"ANIMAL_EN_VIA","texto":"fauna muerta en la via publica"}
+{"tema":"ANIMAL_EN_VIA","texto":"cadaver de animal desprendiendo fetidez"}
+{"tema":"NO_PASO_RUTA","texto":"el camion no paso"}
+{"tema":"NO_PASO_RUTA","texto":"no paso el recolector hoy"}
+{"tema":"NO_PASO_RUTA","texto":"se salto la ruta del camion"}
+{"tema":"NO_PASO_RUTA","texto":"el basurero brilla por su ausencia"}
+{"tema":"NO_PASO_RUTA","texto":"llevamos dias sin ver el camion recolector"}
+{"tema":"NO_PASO_RUTA","texto":"paso de largo el camion y no recogio nada"}
+{"tema":"NO_PASO_RUTA","texto":"no respetan el horario de la ruta"}
+{"tema":"NO_PASO_RUTA","texto":"el camion no quiso pasar por la esquina"}
+{"tema":"NO_PASO_RUTA","texto":"dejo la basura acumulada porque no paso la ruta"}
+{"tema":"NO_PASO_RUTA","texto":"necesitamos que pase el camion urgente"}
+{"tema":"NO_PASO_RUTA","texto":"se pasaron de largo los de la basura"}
+{"tema":"NO_PASO_RUTA","texto":"falla constante en la ruta de recoleccion"}
+{"tema":"NO_PASO_RUTA","texto":"el camion recolector nunca llego"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"necesito que pasen por mi basura"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"recoleccion domiciliaria pendiente"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"favor de pasar a recoger desechos a domicilio"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"basura acumulada fuera de casa"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"servicio de recoleccion en puerta porfa"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"solicitud de recoleccion de residuos solidos"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"acumulacion de basura esperando recoleccion"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"necesitamos el servicio de recoleccion aqui"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"pasen a mi casa a llevarse la basura"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"tengo mucha basura y no han pasado"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"requiero servicio de recoleccion casera"}
+{"tema":"RECOLECCION_DOMICILIARIA","texto":"recoleccion domiciliaria demorada"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"personal de aseo exigiendo propina"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"los recolectores piden dinero a fuerzas"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"maltrato por parte de los barrenderos"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"empleados de limpia con actitud grosera"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"exigen pago extra por llevarse la basura"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"personal de recoleccion exigiendo cuota"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"groserias de los trabajadores del camion"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"empleados tirando la basura a proposito"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"mal servicio y groserias del personal"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"piden propina obligatoria los del camion"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"personal de aseo urbano muy grosero"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"trabajadores se negaron a llevarse la basura"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"cobro ilegal por parte de recolectores"}
+{"tema":"QUEJA_PERSONAL_ASEO","texto":"queja contra el personal de limpia municipal"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"enjambre de abejas peligroso"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"panal de abejas en un arbol"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"abejas acumuladas en poste de luz"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"enjambre gigante en la via publica"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"panal enorme cerca de las casas"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"muchas abejas volando en la esquina"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"enjambre en estructura publica"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"peligro por panal de abejas"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"abejas agresivas en arbol de la banqueta"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"enjambre instalado en la fachada"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"requiero retiro de abejas urgente"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"panal de abejas pone en riesgo a niños"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"enjambre en cableado publico"}
+{"tema":"ENJAMBRE_ABEJAS","texto":"abejas africanizadas en la calle"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"juegos del parque rotos"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"resbaladilla rota y peligrosa"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"columpios deshechos en area verde"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"juegos infantiles dañados"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"sube y baja roto en el jardin"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"juegos de parque con fierros salidos"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"peligro en resbaladilla del parque"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"columpios sin cadena en la plaza"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"juegos infantiles en pesimas condiciones"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"resbaladilla destruida por vandalismo"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"parque infantil con juegos rotos"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"juegos de madera astillados y dañados"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"accidentes seguros por juegos rotos"}
+{"tema":"JUEGOS_INFANTILES_DANADOS","texto":"reparacion de juegos infantiles urgente"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"maleza muy alta en el parque"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"pasto crecido en area verde"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"necesita deshierbe el camellon"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"maleza acumulada en jardin publico"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"pasto crecido tapa la visibilidad"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"area verde llena de monte"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"urgente deshierbe en la plaza"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"hierba crecida en la banqueta comun"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"parque descuidado con mucha maleza"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"pasto larguisimo en area comunitaria"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"maleza alta genera mosquitos"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"falta mantenimiento y deshierbe"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"jardin publico abandonado y lleno de monte"}
+{"tema":"DESHIERBE_AREA_VERDE","texto":"pasto crecido en la unidad deportiva"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"camellon sucio"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"el pasto esta bien alto"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"pura basura hay en el camellon de la av principal"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"por favor atiendan el camellon de la entrada a celaya"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"camellon olvidado x el municipio"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"no cortan el zacate del camellon"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"esta bien feo el camellon central"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"limpien el camellon porfa"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"hierba crecida y basura en el camellon"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"parece selva el camellon de esta colonia"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"el camellon necesita mantenimiento urgente"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"toda la basura se junta en el camellon"}
+{"tema":"CAMELLON_DESCUIDADO","texto":"mucha tierra y maleza en el camellon"}
+{"tema":"GRAFFITI_PUENTE","texto":"puente rayado"}
+{"tema":"GRAFFITI_PUENTE","texto":"todo grafiteado el puente peatonal"}
+{"tema":"GRAFFITI_PUENTE","texto":"pintaron todo el puente de la salida"}
+{"tema":"GRAFFITI_PUENTE","texto":"mucha barda y puente con pintas"}
+{"tema":"GRAFFITI_PUENTE","texto":"el puente esta lleno de graffitis"}
+{"tema":"GRAFFITI_PUENTE","texto":"borren las pintas del puente"}
+{"tema":"GRAFFITI_PUENTE","texto":"vandalizaron el puente vehicular"}
+{"tema":"GRAFFITI_PUENTE","texto":"puente con mucho graffiti sin sentido"}
+{"tema":"GRAFFITI_PUENTE","texto":"se ve mal el puente con tanto spray"}
+{"tema":"GRAFFITI_PUENTE","texto":"dan mal aspecto los graffitis en el puente"}
+{"tema":"GRAFFITI_PUENTE","texto":"pintas feas en el puente"}
+{"tema":"GRAFFITI_PUENTE","texto":"limpien los puentes de tanto graffiti"}
+{"tema":"GRAFFITI_PUENTE","texto":"rayones por todos lados en el puente"}
+{"tema":"GRAFFITI_PUENTE","texto":"ya rayaron otra vez el puente peatonal"}
+{"tema":"PARADA_NO_RESPETADA","texto":"no se paro"}
+{"tema":"PARADA_NO_RESPETADA","texto":"el micro no se quizo parar en la parada"}
+{"tema":"PARADA_NO_RESPETADA","texto":"me dejo esperando el camion"}
+{"tema":"PARADA_NO_RESPETADA","texto":"iba vacio y aun asi no se detuvo"}
+{"tema":"PARADA_NO_RESPETADA","texto":"el operador se paso la parada oficial"}
+{"tema":"PARADA_NO_RESPETADA","texto":"le hice la parada y se hizo wey"}
+{"tema":"PARADA_NO_RESPETADA","texto":"chofer grosero no quiso parar"}
+{"tema":"PARADA_NO_RESPETADA","texto":"se pasan la parada bien agusto"}
+{"tema":"PARADA_NO_RESPETADA","texto":"no respetan las paradas autorizadas"}
+{"tema":"PARADA_NO_RESPETADA","texto":"tuve que correrle pq no paro"}
+{"tema":"PARADA_NO_RESPETADA","texto":"puro ignorar la parada hacen"}
+{"tema":"PARADA_NO_RESPETADA","texto":"el rutero ni se fijo y paso de largo"}
+{"tema":"PARADA_NO_RESPETADA","texto":"me dejo tirado en la parada"}
+{"tema":"PARADA_NO_RESPETADA","texto":"parada ignorada por el camión"}
+{"tema":"MALTRATO_USUARIO","texto":"chofer grosero"}
+{"tema":"MALTRATO_USUARIO","texto":"nos trato muy mal el operador"}
+{"tema":"MALTRATO_USUARIO","texto":"el conductor empezo a gritarle a la gente"}
+{"tema":"MALTRATO_USUARIO","texto":"muy mal educado el chofer"}
+{"tema":"MALTRATO_USUARIO","texto":"se porto bien prepotente el operador"}
+{"tema":"MALTRATO_USUARIO","texto":"nos insulto nomas pq le pedi mi bajada"}
+{"tema":"MALTRATO_USUARIO","texto":"el del camion insultando pasajeros"}
+{"tema":"MALTRATO_USUARIO","texto":"pesado y grosero el chofer"}
+{"tema":"MALTRATO_USUARIO","texto":"maltrato a una sra mayor"}
+{"tema":"MALTRATO_USUARIO","texto":"no sabe tratar al usuario"}
+{"tema":"MALTRATO_USUARIO","texto":"nos grito el chofer sin razon"}
+{"tema":"MALTRATO_USUARIO","texto":"pésimo trato del conductor"}
+{"tema":"MALTRATO_USUARIO","texto":"se enojo y nos trato mal"}
+{"tema":"MALTRATO_USUARIO","texto":"chofer majadero con la raza"}
+{"tema":"EXCESO_VELOCIDAD","texto":"viene bien recio"}
+{"tema":"EXCESO_VELOCIDAD","texto":"iban echando carreritas los camiones"}
+{"tema":"EXCESO_VELOCIDAD","texto":"se la pasan correteandose en la 45"}
+{"tema":"EXCESO_VELOCIDAD","texto":"traen una velocidad inmoderada"}
+{"tema":"EXCESO_VELOCIDAD","texto":"chofer imprudente manejando muy rapido"}
+{"tema":"EXCESO_VELOCIDAD","texto":"casi nos matamos x andar jugando carreras"}
+{"tema":"EXCESO_VELOCIDAD","texto":"va bien hondo el rutero"}
+{"tema":"EXCESO_VELOCIDAD","texto":"correteandose por ganar pasaje"}
+{"tema":"EXCESO_VELOCIDAD","texto":"exceso de velocidad en zona escolar"}
+{"tema":"EXCESO_VELOCIDAD","texto":"maneja a todo lo da el camion"}
+{"tema":"EXCESO_VELOCIDAD","texto":"parece que trae avioneta en vez de micro"}
+{"tema":"EXCESO_VELOCIDAD","texto":"corre mucho este chofer"}
+{"tema":"EXCESO_VELOCIDAD","texto":"va volando el camion"}
+{"tema":"EXCESO_VELOCIDAD","texto":"manejando como locos en plena avenida"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"venia con el cel"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"se paso el alto bien descarado"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"manejando y texteando el chofer"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"casi atropella a alguien x ir en el movil"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"se metio en sentido contrario"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"va jugando con el telefono"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"con una mano en el volante y otra en el celular"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"se paso la luz roja"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"maneja re mal y sin precaucion"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"pasa los topes bien recio"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"da unos volantazos bien peligrosos"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"va distraido con el celular"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"chofer imprudente al volante"}
+{"tema":"EXCESO_VELOCIDAD_MANEJO","texto":"casi choca x ir viendo el aparato"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"no sirve el sibe"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"la makina no lee la tarjeta"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"falla el aparato de pago"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"dice que no hay conexion el lector"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"el validador esta apagado"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"no pasa la tarjeta xq esta descompuesto"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"el sibe esta tirando error"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"tuve que pagar en efectivo pq no sirve el sibe"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"siempre falla el sistema de pago"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"la terminal no reacciona"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"pantalla negra en el lector"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"no jala el lector de tarjeta"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"validador sin servicio"}
+{"tema":"FALLA_SIBE_TARIFA","texto":"aparato sibe descompuesto"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"cobro de mas"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"me cobro tarifa general siendo estudiante"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"tarifa incorrecta en este camion"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"estan cobrando mas de lo autorizado"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"me pico de mas el pasaje"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"cobran lo que quieren"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"el chofer cobra tarifa alterada"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"me descontaron de mas en el sibe"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"no es el precio oficial"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"abusan con el cobro"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"cobro ilegal en la ruta"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"pidio mas dinero del pasaje"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"tarifa mas cara de lo normal"}
+{"tema":"COBRO_TARIFA_INCORRECTA","texto":"me cobro tarifa alta"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"no hay sistema pa recargar"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"ningun punto tiene recargas sibe"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"tiendas sin servicio de recarga sibe"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"no pude recargar mi tarjeta"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"falla para abonar saldo"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"dicen que no hay recargas disponibles"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"sin sistema para la tarjeta sibe"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"batallando para recargar el plastico"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"ningun Oxxo tiene recargas sibe"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"cargador de sibe fuera de servicio"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"no hay donde ponerle saldo"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"sistema de recargas caido"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"imposible recargar la tarjeta"}
+{"tema":"SIN_RECARGAS_SIBE","texto":"frecuente falta de recargas"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no quiso hacer valido el descuento"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"rechazo mi credencial de estudiante"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"el chofer no respeta la tarifa inapam"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"me quiso cobrar completo"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no acepto mi pago preferencial"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"dice que ya no aplica el descuento"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"pego de gritos xq presente credencial"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"se porto mal con el descuento de estudiante"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no quiso aplicar la tarifa especial"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"desprecio la credencial oficial"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"cobra tarifa entera a estudiantes"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"no respeta la rebaja"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"se negaron a hacerme el descuento"}
+{"tema":"RECHAZO_PAGO_PREFERENCIAL","texto":"chofer necio con la tarifa preferencial"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"no tiene cambio"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"se enojo porque le di billete"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"dice que no trae feria"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"no me devolvio mi cambio"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"salio con que no tiene monedas"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"se quedo con mi cambio el operador"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"puro pretexto para no dar cambio"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"no trae nada de cambio el chofer"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"le di de a veinte y se hizo tonto con la feria"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"obligan a traer exacto"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"no da cambio el maldito"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"se enoja si pagas con billete grande"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"faltan monedas para dar cambio"}
+{"tema":"FALTA_CAMBIO_EFECTIVO","texto":"no quiso darme la diferencia"}

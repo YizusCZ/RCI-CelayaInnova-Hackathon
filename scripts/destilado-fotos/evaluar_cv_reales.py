@@ -106,10 +106,37 @@ def main() -> None:
             np.asarray(t_aug_list, dtype=np.float64),
         )
 
-    # 3) Evaluar Sintético Puro (0 fotos reales) vs Leave-One-Source-Out Híbrido
+    # 3) Evaluar Sintético Puro (0 fotos reales) vs 4-Fold Grouped CV Híbrido (sin fuga de fuente)
     res_syn_exact, res_syn_cat = 0, 0
     res_cv_exact, res_cv_cat = 0, 0
     detalle_reales = []
+
+    n_folds = 4
+    nombres_fotos = [fname for fname, _ in reales_items]
+    preds_cv: dict[str, tuple[str, float]] = {}
+
+    for fold in range(n_folds):
+        holdout = {nombres_fotos[i] for i in range(len(nombres_fotos)) if i % n_folds == fold}
+        otras = [k for k in nombres_fotos if k not in holdout]
+        X_otros = np.vstack([augs_por_foto[k][0] for k in otras])
+        y_otros = np.concatenate([augs_por_foto[k][1] for k in otras])
+        T_otros = np.vstack([augs_por_foto[k][2] for k in otras])
+
+        # Sobrepesamos x2 las muestras reales frente a las sintéticas para adaptación de dominio
+        X_fold = np.vstack([X_syn, X_otros, X_otros])
+        y_fold = np.concatenate([y_syn, y_otros, y_otros])
+        T_fold = np.vstack([T_syn, T_otros, T_otros])
+        all_idx = list(range(len(y_fold)))
+
+        net_f, mean_f, std_f, _, _ = entrenar_modelo(
+            X_fold, y_fold, T_fold, train_idx=all_idx, val_idx=all_idx[:64],
+            epochs=20, batch_size=64, seed=2026 + fold,
+        )
+        for fname in sorted(holdout):
+            xn_test = ((feats_reales_orig[fname].astype(np.float64) - mean_f) / std_f)[None, :]
+            logits_f, _ = net_f.forward(xn_test, dropout_p=0.0)
+            probs_f = softmax(logits_f, temp=1.2)[0]
+            preds_cv[fname] = (NOMBRES_CLASES[int(np.argmax(probs_f))], float(np.max(probs_f)))
 
     for fname, meta in reales_items:
         feat_test = feats_reales_orig[fname]
@@ -118,27 +145,7 @@ def main() -> None:
         res_syn_exact += int(ok_syn)
         res_syn_cat += int(cat_syn)
 
-        # Entrenar fold LOSO excluyendo por completo `fname`
-        otras = [k for k, _ in reales_items if k != fname]
-        X_otros = np.vstack([augs_por_foto[k][0] for k in otras])
-        y_otros = np.concatenate([augs_por_foto[k][1] for k in otras])
-        T_otros = np.vstack([augs_por_foto[k][2] for k in otras])
-
-        # Sobrepesamos x3 las muestras reales frente a las sintéticas para adaptación de dominio
-        X_fold = np.vstack([X_syn, X_otros, X_otros, X_otros])
-        y_fold = np.concatenate([y_syn, y_otros, y_otros, y_otros])
-        T_fold = np.vstack([T_syn, T_otros, T_otros, T_otros])
-        all_idx = list(range(len(y_fold)))
-
-        net_f, mean_f, std_f, _, _ = entrenar_modelo(
-            X_fold, y_fold, T_fold, train_idx=all_idx, val_idx=all_idx[:64],
-            epochs=75, seed=2026 + len(detalle_reales),
-        )
-        xn_test = ((feat_test.astype(np.float64) - mean_f) / std_f)[None, :]
-        logits_f, _ = net_f.forward(xn_test, dropout_p=0.0)
-        probs_f = softmax(logits_f, temp=1.2)[0]
-        pred_cv = NOMBRES_CLASES[int(np.argmax(probs_f))]
-        p_cv = float(np.max(probs_f))
+        pred_cv, p_cv = preds_cv[fname]
         ok_cv, cat_cv = es_correcto(pred_cv, meta["esperado"])
         res_cv_exact += int(ok_cv)
         res_cv_cat += int(cat_cv)

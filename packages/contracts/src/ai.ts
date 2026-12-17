@@ -10,6 +10,7 @@ export const ModelFamilySchema = z.enum([
   "mistral",
   "openrouter-open",
   "self-hosted",
+  "distilled-vision",
   "rules",
   // Model families served through OpenCode Zen ($0 tier) and other aggregators
   "deepseek",

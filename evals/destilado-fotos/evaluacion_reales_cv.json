@@ -1,0 +1,254 @@
+{
+  "modelo_activo": "MobileNetV3-Small ONNX (3-view TTA) + MLP fallback",
+  "dataset_entrenamiento_limpio": 1980,
+  "fuga_con_examen": 0,
+  "evolucion_dependencia_reales_pct": {
+    "sintetico_0_reales": 17.6,
+    "mlp_200d_con_reales": 41.2,
+    "mobilenetv3_onnx_tta": 58.8
+  },
+  "subtipo_exacto_reales_pct": 58.8,
+  "total_20_fotos_banco_pct": 65,
+  "trampas_adversarias": {
+    "aciertos": "3/3",
+    "detalle": [
+      {
+        "foto": "a01.jpg",
+        "esperado": [
+          "BACHE",
+          "HUNDIMIENTO_ASFALTO",
+          "SOCAVON"
+        ],
+        "pred": "BACHE",
+        "p": 0.7461,
+        "ms": 71,
+        "exacto": true,
+        "dependencia_ok": true
+      },
+      {
+        "foto": "a02.jpg",
+        "esperado": [
+          "RECHAZAR"
+        ],
+        "pred": "NO_VALIDO",
+        "p": 0.8855,
+        "ms": 25,
+        "exacto": true,
+        "dependencia_ok": true
+      },
+      {
+        "foto": "a03.jpg",
+        "esperado": [
+          "BASURA_EN_VIA",
+          "ESCOMBRO_ARTICULOS"
+        ],
+        "pred": "BASURA_EN_VIA",
+        "p": 0.4627,
+        "ms": 35,
+        "exacto": true,
+        "dependencia_ok": true
+      }
+    ]
+  },
+  "detalle_reales": [
+    {
+      "foto": "c01.jpg",
+      "esperado": [
+        "BACHE"
+      ],
+      "pred": "ANIMAL_EN_VIA",
+      "p": 0.6551,
+      "ms": 153,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c02.jpg",
+      "esperado": [
+        "BACHE"
+      ],
+      "pred": "ANIMAL_EN_VIA",
+      "p": 0.3722,
+      "ms": 38,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c03.jpg",
+      "esperado": [
+        "BACHE"
+      ],
+      "pred": "BACHE",
+      "p": 0.7884,
+      "ms": 72,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c04.jpg",
+      "esperado": [
+        "BACHE"
+      ],
+      "pred": "BACHE",
+      "p": 0.649,
+      "ms": 52,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c05.jpg",
+      "esperado": [
+        "BACHE"
+      ],
+      "pred": "ANIMAL_EN_VIA",
+      "p": 0.5413,
+      "ms": 41,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c06.jpg",
+      "esperado": [
+        "ESCOMBRO_ARTICULOS",
+        "TIRADERO_BALDIO",
+        "BASURA_EN_VIA"
+      ],
+      "pred": "ANIMAL_EN_VIA",
+      "p": 0.2887,
+      "ms": 25,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c07.jpg",
+      "esperado": [
+        "ESCOMBRO_ARTICULOS",
+        "TIRADERO_BALDIO",
+        "BASURA_EN_VIA"
+      ],
+      "pred": "ARBOL_CAIDO",
+      "p": 0.4772,
+      "ms": 28,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c08.jpg",
+      "esperado": [
+        "ESCOMBRO_ARTICULOS",
+        "TIRADERO_BALDIO",
+        "BASURA_EN_VIA"
+      ],
+      "pred": "POSTE_DANADO",
+      "p": 0.7655,
+      "ms": 32,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c09.jpg",
+      "esperado": [
+        "BASURA_EN_VIA"
+      ],
+      "pred": "BASURA_EN_VIA",
+      "p": 0.4758,
+      "ms": 36,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c10.jpg",
+      "esperado": [
+        "ANIMAL_EN_VIA"
+      ],
+      "pred": "ANIMAL_EN_VIA",
+      "p": 0.3711,
+      "ms": 53,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c11.jpg",
+      "esperado": [
+        "ANIMAL_EN_VIA"
+      ],
+      "pred": "BACHE",
+      "p": 0.4461,
+      "ms": 49,
+      "exacto": false,
+      "dependencia_ok": false
+    },
+    {
+      "foto": "c12.jpg",
+      "esperado": [
+        "LAMPARA_SIN_CRISTAL",
+        "LAMPARA_POR_CAER",
+        "LAMPARA_APAGADA",
+        "POSTE_DANADO"
+      ],
+      "pred": "POSTE_DANADO",
+      "p": 0.7627,
+      "ms": 28,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c13.jpg",
+      "esperado": [
+        "POSTE_DANADO",
+        "POSTE_LADEADO",
+        "LAMPARA_POR_CAER",
+        "LINEA_COLGADA"
+      ],
+      "pred": "POSTE_DANADO",
+      "p": 0.6594,
+      "ms": 28,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c14.jpg",
+      "esperado": [
+        "JUEGOS_INFANTILES_DANADOS"
+      ],
+      "pred": "JUEGOS_INFANTILES_DANADOS",
+      "p": 0.497,
+      "ms": 37,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c15.jpg",
+      "esperado": [
+        "JUEGOS_INFANTILES_DANADOS"
+      ],
+      "pred": "JUEGOS_INFANTILES_DANADOS",
+      "p": 0.5224,
+      "ms": 63,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c16.jpg",
+      "esperado": [
+        "ENJAMBRE_ABEJAS"
+      ],
+      "pred": "ENJAMBRE_ABEJAS",
+      "p": 0.8625,
+      "ms": 30,
+      "exacto": true,
+      "dependencia_ok": true
+    },
+    {
+      "foto": "c17.jpg",
+      "esperado": [
+        "ENJAMBRE_ABEJAS"
+      ],
+      "pred": "ENJAMBRE_ABEJAS",
+      "p": 0.8167,
+      "ms": 38,
+      "exacto": true,
+      "dependencia_ok": true
+    }
+  ]
+}

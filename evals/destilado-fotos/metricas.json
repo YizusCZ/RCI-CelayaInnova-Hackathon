@@ -1,11 +1,11 @@
 {
-  "n_train": 528,
-  "n_val": 132,
-  "val_accuracy": 1.0,
-  "val_macro_f1": 1.0,
-  "ece_sin_calibrar": 0.0998,
-  "ece_calibrado": 0.0078,
-  "temperatura_calibrada": 0.45,
+  "n_train": 1605,
+  "n_val": 375,
+  "val_accuracy": 0.576,
+  "val_macro_f1": 0.5565,
+  "ece_sin_calibrar": 0.094,
+  "ece_calibrado": 0.052,
+  "temperatura_calibrada": 1.35,
   "alpha_kd": 0.65,
   "tau_kd": 2.0,
   "arquitectura": [
@@ -17,106 +17,106 @@
   "historial": [
     {
       "epoca": 1,
-      "loss": 1.5804,
-      "val_acc": 0.9015
+      "loss": 2.093,
+      "val_acc": 0.424
     },
     {
       "epoca": 20,
-      "loss": 0.0529,
-      "val_acc": 1.0
+      "loss": 0.1401,
+      "val_acc": 0.5547
     },
     {
       "epoca": 40,
-      "loss": 0.0458,
-      "val_acc": 1.0
+      "loss": 0.0936,
+      "val_acc": 0.5387
     },
     {
       "epoca": 60,
-      "loss": 0.0426,
-      "val_acc": 1.0
+      "loss": 0.0742,
+      "val_acc": 0.5547
     },
     {
       "epoca": 80,
-      "loss": 0.0414,
-      "val_acc": 1.0
+      "loss": 0.064,
+      "val_acc": 0.552
     },
     {
       "epoca": 100,
-      "loss": 0.0411,
-      "val_acc": 1.0
+      "loss": 0.0611,
+      "val_acc": 0.5467
     },
     {
-      "epoca": 120,
-      "loss": 0.041,
-      "val_acc": 1.0
+      "epoca": 110,
+      "loss": 0.0604,
+      "val_acc": 0.5493
     }
   ],
   "por_clase_val": {
     "BACHE": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.5588,
+      "recall": 0.6333,
+      "f1": 0.5938,
+      "soporte": 30
     },
     "CIRCUITO_APAGADO": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.625,
+      "recall": 0.5,
+      "f1": 0.5556,
+      "soporte": 30
     },
     "POSTE_DANADO": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.4615,
+      "recall": 0.1935,
+      "f1": 0.2727,
+      "soporte": 31
     },
     "ARBOL_CAIDO": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.7442,
+      "recall": 0.8,
+      "f1": 0.7711,
+      "soporte": 40
     },
     "BASURA_EN_VIA": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.4872,
+      "recall": 0.4318,
+      "f1": 0.4578,
+      "soporte": 44
     },
     "ESCOMBRO_ARTICULOS": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.4286,
+      "recall": 0.3,
+      "f1": 0.3529,
+      "soporte": 40
     },
     "ANIMAL_EN_VIA": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.75,
+      "recall": 0.6857,
+      "f1": 0.7164,
+      "soporte": 35
     },
     "ENJAMBRE_ABEJAS": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.5714,
+      "recall": 0.75,
+      "f1": 0.6486,
+      "soporte": 32
     },
     "JUEGOS_INFANTILES_DANADOS": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.6364,
+      "recall": 0.4118,
+      "f1": 0.5,
+      "soporte": 17
     },
     "JUMAPA_AGUA": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.6053,
+      "recall": 0.6389,
+      "f1": 0.6216,
+      "soporte": 36
     },
     "NO_VALIDO": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "soporte": 12
+      "precision": 0.493,
+      "recall": 0.875,
+      "f1": 0.6306,
+      "soporte": 40
     }
   }
 }
