@@ -1,0 +1,378 @@
+{
+  "version": "distilled-efficientnet_b0-colab",
+  "backbone": "efficientnet_b0_imagenet1k",
+  "input_size": 224,
+  "temperature": 0.5,
+  "maestro": {
+    "modelo": "google/siglip-so400m-patch14-384",
+    "acuerdo_sonda_oof": 0.8899380348185305,
+    "acuerdo_zero_shot": 0.6978459722632044,
+    "n": 3714,
+    "dudosas": 25
+  },
+  "n_train": 3224,
+  "n_val": 256,
+  "val_accuracy": 0.8672,
+  "max_parity_diff": 3.933906555175781e-06,
+  "epocas": 35,
+  "historial": [
+    {
+      "epoca": 1,
+      "perdida": 2.0328574061393736,
+      "val_acc_ema": 0.16796875
+    },
+    {
+      "epoca": 2,
+      "perdida": 1.321320515871048,
+      "val_acc_ema": 0.375
+    },
+    {
+      "epoca": 3,
+      "perdida": 1.109648802280426,
+      "val_acc_ema": 0.609375
+    },
+    {
+      "epoca": 4,
+      "perdida": 1.0502632009983062,
+      "val_acc_ema": 0.7265625
+    },
+    {
+      "epoca": 5,
+      "perdida": 1.1229024028778076,
+      "val_acc_ema": 0.78515625
+    },
+    {
+      "epoca": 6,
+      "perdida": 1.0910568583011626,
+      "val_acc_ema": 0.82421875
+    },
+    {
+      "epoca": 7,
+      "perdida": 1.117294706106186,
+      "val_acc_ema": 0.83984375
+    },
+    {
+      "epoca": 8,
+      "perdida": 1.1024357926845552,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 9,
+      "perdida": 1.012414699792862,
+      "val_acc_ema": 0.859375
+    },
+    {
+      "epoca": 10,
+      "perdida": 0.9934302198886872,
+      "val_acc_ema": 0.859375
+    },
+    {
+      "epoca": 11,
+      "perdida": 0.9433700478076935,
+      "val_acc_ema": 0.859375
+    },
+    {
+      "epoca": 12,
+      "perdida": 0.9321967256069184,
+      "val_acc_ema": 0.859375
+    },
+    {
+      "epoca": 13,
+      "perdida": 1.0407310497760773,
+      "val_acc_ema": 0.8671875
+    },
+    {
+      "epoca": 14,
+      "perdida": 0.9715954661369324,
+      "val_acc_ema": 0.8671875
+    },
+    {
+      "epoca": 15,
+      "perdida": 0.982605881690979,
+      "val_acc_ema": 0.8671875
+    },
+    {
+      "epoca": 16,
+      "perdida": 0.9735212695598602,
+      "val_acc_ema": 0.8671875
+    },
+    {
+      "epoca": 17,
+      "perdida": 1.0255593156814575,
+      "val_acc_ema": 0.86328125
+    },
+    {
+      "epoca": 18,
+      "perdida": 1.0590671288967133,
+      "val_acc_ema": 0.86328125
+    },
+    {
+      "epoca": 19,
+      "perdida": 0.9435084187984466,
+      "val_acc_ema": 0.8515625
+    },
+    {
+      "epoca": 20,
+      "perdida": 0.9423172473907471,
+      "val_acc_ema": 0.8515625
+    },
+    {
+      "epoca": 21,
+      "perdida": 1.031119819879532,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 22,
+      "perdida": 0.9663202404975891,
+      "val_acc_ema": 0.84765625
+    },
+    {
+      "epoca": 23,
+      "perdida": 0.9673080992698669,
+      "val_acc_ema": 0.84375
+    },
+    {
+      "epoca": 24,
+      "perdida": 0.9963610291481018,
+      "val_acc_ema": 0.84765625
+    },
+    {
+      "epoca": 25,
+      "perdida": 1.0221883988380431,
+      "val_acc_ema": 0.84765625
+    },
+    {
+      "epoca": 26,
+      "perdida": 1.0063239133358002,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 27,
+      "perdida": 1.0360100996494293,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 28,
+      "perdida": 1.0638702178001405,
+      "val_acc_ema": 0.8515625
+    },
+    {
+      "epoca": 29,
+      "perdida": 1.049455032348633,
+      "val_acc_ema": 0.8515625
+    },
+    {
+      "epoca": 30,
+      "perdida": 0.9700559294223785,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 31,
+      "perdida": 1.0851335978507997,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 32,
+      "perdida": 0.9414772403240204,
+      "val_acc_ema": 0.8515625
+    },
+    {
+      "epoca": 33,
+      "perdida": 0.9500217092037201,
+      "val_acc_ema": 0.85546875
+    },
+    {
+      "epoca": 34,
+      "perdida": 0.9045567500591278,
+      "val_acc_ema": 0.84765625
+    },
+    {
+      "epoca": 35,
+      "perdida": 0.9031347763538361,
+      "val_acc_ema": 0.85546875
+    }
+  ],
+  "onnx_kb": 15708.2,
+  "onnx_int8_kb": 4826.0,
+  "classes": [
+    {
+      "index": 0,
+      "key": "BACHE",
+      "categoria": "BACHE",
+      "subtipo": "BACHE",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Bache en pavimento"
+    },
+    {
+      "index": 1,
+      "key": "CIRCUITO_APAGADO",
+      "categoria": "LUMINARIA",
+      "subtipo": "CIRCUITO_APAGADO",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Calle o circuito sin alumbrado"
+    },
+    {
+      "index": 2,
+      "key": "POSTE_DANADO",
+      "categoria": "LUMINARIA",
+      "subtipo": "POSTE_DANADO",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Luminaria o poste de alumbrado danado"
+    },
+    {
+      "index": 3,
+      "key": "ARBOL_CAIDO",
+      "categoria": "ARBOL",
+      "subtipo": "ARBOL_CAIDO",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Arbol o ramas caidas en via publica"
+    },
+    {
+      "index": 4,
+      "key": "BASURA_EN_VIA",
+      "categoria": "BASURA_ESCOMBRO",
+      "subtipo": "BASURA_EN_VIA",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Acumulacion de basura en via publica"
+    },
+    {
+      "index": 5,
+      "key": "ESCOMBRO_ARTICULOS",
+      "categoria": "BASURA_ESCOMBRO",
+      "subtipo": "ESCOMBRO_ARTICULOS",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Escombro o tiradero en via publica"
+    },
+    {
+      "index": 6,
+      "key": "ANIMAL_EN_VIA",
+      "categoria": "ANIMAL_MUERTO",
+      "subtipo": "ANIMAL_EN_VIA",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Animal sin vida en via publica"
+    },
+    {
+      "index": 7,
+      "key": "ENJAMBRE_ABEJAS",
+      "categoria": "FAUNA_RIESGO",
+      "subtipo": "ENJAMBRE_ABEJAS",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Enjambre o panal de abejas"
+    },
+    {
+      "index": 8,
+      "key": "JUEGOS_INFANTILES_DANADOS",
+      "categoria": "ESPACIO_PUBLICO",
+      "subtipo": "JUEGOS_INFANTILES_DANADOS",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Juegos infantiles danados en parque"
+    },
+    {
+      "index": 9,
+      "key": "JUMAPA_AGUA",
+      "categoria": "OTRO",
+      "subtipo": "OTRO",
+      "es_valido": true,
+      "motivo_invalido": null,
+      "fuera_de_alcance": "JUMAPA_AGUA",
+      "titulo_ciudadano": "Fuga de agua o drenaje (JUMAPA)"
+    },
+    {
+      "index": 10,
+      "key": "NO_VALIDO",
+      "categoria": "OTRO",
+      "subtipo": "OTRO",
+      "es_valido": false,
+      "motivo_invalido": "SIN_INCIDENCIA",
+      "fuera_de_alcance": null,
+      "titulo_ciudadano": "Imagen sin incidencia municipal"
+    }
+  ],
+  "archivo_origen": "distilled-efficientnet_b0.onnx",
+  "examen_colab": {
+    "limpio_pct": 56.9,
+    "limpio_ic95": [
+      50.6,
+      62.9
+    ],
+    "subtipo_pct": 57.3,
+    "dependencia_pct": 58.9,
+    "latencia_ms_p50": 62.8,
+    "por_subconjunto": {
+      "apartado_inaturalist": {
+        "n": 35,
+        "acierto_pct": 88.6,
+        "ic95": [
+          74.0,
+          95.5
+        ]
+      },
+      "apartado_rdd2022": {
+        "n": 37,
+        "acierto_pct": 73.0,
+        "ic95": [
+          57.0,
+          84.6
+        ]
+      },
+      "apartado_taco": {
+        "n": 17,
+        "acierto_pct": 100.0,
+        "ic95": [
+          81.6,
+          100.0
+        ]
+      },
+      "apartado_wikimedia": {
+        "n": 54,
+        "acierto_pct": 59.3,
+        "ic95": [
+          46.0,
+          71.3
+        ]
+      },
+      "banco_commons": {
+        "n": 17,
+        "acierto_pct": 64.7,
+        "ic95": [
+          41.3,
+          82.7
+        ]
+      },
+      "banco_trampas": {
+        "n": 3,
+        "acierto_pct": 100.0,
+        "ic95": [
+          43.8,
+          100.0
+        ]
+      },
+      "celaya": {
+        "n": 139,
+        "acierto_pct": 37.4,
+        "ic95": [
+          29.8,
+          45.7
+        ]
+      }
+    }
+  }
+}

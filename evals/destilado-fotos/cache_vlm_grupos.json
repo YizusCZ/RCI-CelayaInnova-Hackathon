@@ -1,0 +1,9362 @@
+{
+  "cm_7423b3a4cfcd12de": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.913151,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.059553
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f8a8bc96860804da": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.873449,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.099256
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_513e4a6aca682a2a": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.942928,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.029777
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e8ddd7766afe17eb": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.903226,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.069479
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e8ac615c86544a0d": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.923077,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.049628
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_7dd3b161fa11f63e": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.933002,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.039702
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d53064ae2e4509d1": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.952854,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.019851
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e9db741271d05d8b": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.813896,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.158809
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_804bfc0a53fe84b1": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.13,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.85
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_624ec241f2c8709c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3d081f92a465bd53": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_c9bdf45d5d043685": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_886c938da37a6239": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_628759781558012e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_4dbf4b951fe1072c": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.089463,
+      0.008173,
+      0.884692,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0eb9639e6eaf8ad4": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002209,
+      0.008173,
+      0.904573,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.069583
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_9d8acdd888da4cde": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e5c00f47be368b45": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.11,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.87
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8dca4a25d9896176": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.942928,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.029777
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dbac2ec5c438d752": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.903226,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.069479
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_854244ba1c1302a1": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.1,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.88
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a064ba614536934d": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.933002,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.039702,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.002206
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_67deb86464b9726f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_147a05b4e3c3b10a": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.913151,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.059553
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dc6f1428d908e82a": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.883375,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.08933,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.002206
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_78cf40a41178aeb1": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.078355,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.022745,
+      0.881489,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_da730fe0f4b5bacc": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.863524,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.109181,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.002206
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_adf0eab2c041bcdf": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.029383,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.022745,
+      0.93046,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_af7c113fb183e5ed": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d9b3c4d79080f2b9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.07,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.91
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_4631e07c154d85c6": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.832517,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.127326
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3470d57ee9b94cc8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5451574bd10be116": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.815109,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.159046
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ee5f933ffdcb2b09": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.874751,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b9f7807ad6b13042": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002222,
+      0.86,
+      0.12,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_98244545e16c05ce": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.884692,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.089463
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e5d82707ddb4d988": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d815a755ff83ce39": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.874751,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.099404
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6cf92c0e05e69b9a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2949e864ccb3a536": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_77b5fbe3718e3139": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3d13b5fbd8960f4d": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.003313,
+      0.84493,
+      0.009278,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.119284
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d75a1b12f9f90b55": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_52284105f85c411b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9ae1bee96cd3a29a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c14b0ad2a38e6cc8": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.003313,
+      0.914513,
+      0.009278,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.049702
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9906180350723c1f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4589e03698f10c50": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_666c173d0c585e73": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_147dd73e48722e21": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_79df426d3ff802a0": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5d284898183f8839": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.004418,
+      0.805169,
+      0.010382,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.149105
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_160a9120c8cefc02": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.003313,
+      0.884692,
+      0.009278,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.079523
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a6e91fc068fdc363": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5dfb5e7e24b73d8e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d9f0ae8a55865237": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8b6bf28582c20b92": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_80a813931ba905d8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a3f45b1dde07e489": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_10b70bc1fade2809": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f184ff3b0d038761": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a3f466469fa61429": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_bed82151f00f002f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3184951b21c89d7b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_312e56af871fb984": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_380aab2090849f32": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0d30e650425e461e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d8be11e291f1a789": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_40fdf1fb0f512cee": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d86197ecb2047d17": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_252cf5dae2169d05": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_90678eeededf3f94": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b5390b29d09dc509": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.03,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dfb394be0657c24d": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_35e4c0c4f710b8bb": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.004392,
+      0.004392,
+      0.004392,
+      0.869565,
+      0.004392,
+      0.004392,
+      0.004392,
+      0.010321,
+      0.010321,
+      0.004392,
+      0.079051
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0d4ba93716e6c433": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.05,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_242edb97b06cb477": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.003294,
+      0.003294,
+      0.003294,
+      0.839921,
+      0.003294,
+      0.003294,
+      0.003294,
+      0.009223,
+      0.009223,
+      0.003294,
+      0.118577
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_772f7b9bcb1a33a0": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.928854,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.039526
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d39373510180d0f3": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.899209,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.06917
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_211ae927e8b01501": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.948617,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.019763
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6341830cabc82cae": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.029644
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b86e1f88d98a4cfa": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.09,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.89
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_93645c06f9f72774": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.918972,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.049407
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f948d4fc3eaf8bc8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.11,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.87
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e5036992de7a4825": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.879447,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.088933
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_84033fb828ceccc9": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.029644
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3f3ba4b54753f512": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.849802,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.118577
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1e125f17a050fa65": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.928854,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.039526
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f66f1a9d7855b197": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.948617,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.019763
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f322c08c4b863898": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.909091,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.059289
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_9e24928b79a23ab5": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.003294,
+      0.003294,
+      0.003294,
+      0.909091,
+      0.003294,
+      0.003294,
+      0.003294,
+      0.009223,
+      0.009223,
+      0.003294,
+      0.049407
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_db296858c210e3a5": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.004392,
+      0.004392,
+      0.004392,
+      0.869565,
+      0.079051,
+      0.004392,
+      0.004392,
+      0.010321,
+      0.010321,
+      0.004392,
+      0.004392
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e5e292646ec16317": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.029644
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ddbdc354afdd886d": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.004392,
+      0.004392,
+      0.004392,
+      0.83004,
+      0.004392,
+      0.004392,
+      0.004392,
+      0.010321,
+      0.010321,
+      0.004392,
+      0.118577
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_acd202720c2cd12b": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.004392,
+      0.004392,
+      0.004392,
+      0.879447,
+      0.06917,
+      0.004392,
+      0.004392,
+      0.010321,
+      0.010321,
+      0.004392,
+      0.004392
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_399ed36e114ee870": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.003294,
+      0.003294,
+      0.003294,
+      0.918972,
+      0.039526,
+      0.003294,
+      0.003294,
+      0.009223,
+      0.009223,
+      0.003294,
+      0.003294
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5a36174885e686a1": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.003294,
+      0.003294,
+      0.003294,
+      0.899209,
+      0.003294,
+      0.003294,
+      0.003294,
+      0.009223,
+      0.009223,
+      0.003294,
+      0.059289
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ef35176b78d3c157": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.956917,
+      0.023148,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_fe7a43f27d750e66": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.89,
+      0.07,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f4a3701543c11c14": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.92,
+      0.05,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6ef8bc03f6796b8d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8d22b4529891da31": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_2a27eff01206e8e4": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f7caf251712e1683": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9,
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_94dcd2c09e3e19e2": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.1,
+      0.87,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_030dbfa0f58f1b11": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.08,
+      0.89,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_2f79b7f8b2968f57": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.06,
+      0.91,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1dbba84683f24ea8": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.11,
+      0.86,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1734c25fb9daec03": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_284fd419daceb0ab": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b869a38930512598": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_4e20f9e0cccb627d": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.93,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ef9b57e871aed904": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.1,
+      0.88,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6104874e9041660f": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.85,
+      0.13,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f566178246131ac3": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.023148,
+      0.956917,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_2a380624f089b960": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.94,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_765890ec3fa75864": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dce50044e54adfe8": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d405047ae1f08a23": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a2f08fd851e9d145": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.93,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_15d5241c00be440d": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.09,
+      0.89,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ecb45e151b4355d3": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.94,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3e7343dff3b2d333": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_06be5c0ae3061d73": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_238b906694ccdad5": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.88,
+      0.1,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_24c126fd2cf947f9": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d2ad965ce251dcb2": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a51bdb371f360033": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.84493,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.129225
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4a5681a8fe7a7116": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.894632,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.079523
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3c2f1e8e5823bcbb": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.894632,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.079523
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5d3dea28acd22b2d": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.874751,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.099404
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3c363a708958c47f": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.854871,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.119284
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_852c964ebc80054d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7ee4de42353209ee": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.84493,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.129225
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3a53bae5ac9de0c7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_43be0546b27d43f7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4271c418dd802c8f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d8c77760690cd905": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_17a615b8e85dedce": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_66210a0fe008970d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8b1bf81887ce1104": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.815109,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.159046
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bbaafe9688472c44": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a54a9937a7e8ebcb": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_15e11c10ea46f12b": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002209,
+      0.904573,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.069583
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_dfcd7af047bd8578": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5928e57c4f2fee43": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2aed0aebe49b8d3d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_247ea97e28cac31f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_66fce4bf834855bf": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c259a2326b2a4100": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_63fc364c3409034e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2ec85909557bf712": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1f734d6185fca990": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ee5c2b56f1423227": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8ed2afa0dc085f89": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.003333,
+      0.15,
+      0.82,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e0df7afbf20a1cb4": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bd821759816377d2": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.004444,
+      0.18,
+      0.78,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_590d5cc7f58857f2": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.1,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.88
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c0f79bd87ef989f5": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.004444,
+      0.81,
+      0.15,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_49cf29059299aef9": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.07,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b6708c8f8d532fab": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c829aaaf1c69b710": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a08cb3316c237aeb": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.869565,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.098814
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3e30c273340167c5": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.909091,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.059289
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d098877c4c2c817b": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.839921,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.128458
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3c27f083f8616880": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.948617,
+      0.019763,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_bd826d24eaf21824": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.889328,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.079051
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b789384778564937": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.28,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.7
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_13816c293b2038e6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.16,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.82
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_35e601f58d02bd5a": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.039526,
+      0.928854,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_97ea549316a272e1": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.029644
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_cb9e2713f0f28313": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.879447,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.088933
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1c0971d88ba43443": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.948617,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.019763
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1234b7aa1c0fb4c4": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_66f28243db5ef0b3": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.859684,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.108696
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_230e0022ef988bf1": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.06917,
+      0.899209,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0e659267fdc5bd23": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.098814,
+      0.869565,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d5c6bea7eff45892": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.849802,
+      0.002196,
+      0.002196,
+      0.118577,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5c49642a32424deb": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.049407,
+      0.918972,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_fc7af995e64689f6": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.029644,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.002196
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e686e7f8865222fc": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003265,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.803134,
+      0.023833,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.146915
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e7ca89e81d913333": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.004353,
+      0.004353,
+      0.004353,
+      0.004353,
+      0.783546,
+      0.024921,
+      0.004353,
+      0.004353,
+      0.004353,
+      0.004353,
+      0.156709
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4cdaacfd4e4be8a9": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.910872,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.048972
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d3b29fbd2f53fa0d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cb3abf072d2db0f9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6308135369278071": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.09,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.88
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5ffc74154437da31": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.891283,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.06856
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6ad61d969690eab1": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_38f01c84360e7865": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.901077,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.058766
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b1723234b8b9ced7": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.871694,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.088149
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8a93388959d50566": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.920666,
+      0.022745,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.002177,
+      0.039177
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_04c5435371a7cded": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.05,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.92
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_512a8c19a1b5cdc9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_dce411e276a122e7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_67147b7ce5099856": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_42e455b0759c53d4": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.06,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.91
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a5750b83b9d0924a": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003265,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.871694,
+      0.023833,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.078355
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b4b32ecec454bf5e": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.005441,
+      0.005441,
+      0.005441,
+      0.005441,
+      0.754163,
+      0.026009,
+      0.176298,
+      0.005441,
+      0.005441,
+      0.005441,
+      0.005441
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2ce670ee8cb23e74": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.91,
+      0.07,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b7d87f7b546882ab": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_921532f9d24e92c1": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.88,
+      0.1,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_64b8e2db245fbb69": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.15,
+      0.82,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e4c88606914edb0e": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.89,
+      0.09,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f4056db97640dd42": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1afd17cc94e24450": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.1,
+      0.87,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_4c20cb01c526153c": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.956917,
+      0.023148,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_58c33f4f1814c022": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.956917,
+      0.023148,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_938a440442632feb": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_89d8f598feab72e7": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.85,
+      0.12,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e64e7725246d131e": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.15,
+      0.81,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8d7d55db7bbe6c57": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.1,
+      0.88,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_887af14946c3e49a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d4e2f5a13ea880fd": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.18,
+      0.78,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_fbea066a67e8f3f3": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.75,
+      0.2,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dd9138ca57648eb2": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.83,
+      0.12,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_7bd929376d35551b": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_594b23a084bf4407": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.88,
+      0.1,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b9575b04b44ead79": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.12,
+      0.85,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b874e2b483e79890": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.82,
+      0.15,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_72e867bb84c05bfb": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.11,
+      0.86,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_707f15d2fc0fbcd0": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_20dc5950f00f5fc2": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.09,
+      0.88,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_652ed76ea36970b2": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.1,
+      0.87,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_dbad886014680f3a": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.08,
+      0.89,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3289f4ccedb6230d": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.83,
+      0.14,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_eb296fbf76fa582a": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f0852b0c8130fe09": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.003294,
+      0.003294,
+      0.003294,
+      0.839921,
+      0.003294,
+      0.118577,
+      0.003294,
+      0.009223,
+      0.009223,
+      0.003294,
+      0.003294
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_71e8bf36ca0fc069": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.82,
+      0.15,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_23be9fb43359506c": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.13,
+      0.84,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c3ffbb1781871bea": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_367f1451ab943865": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.1,
+      0.88,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0e9db2c733c8779f": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_51267343cbeda5ca": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f42e8a8888a4926f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_99666e8620a92575": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5915373ad5087970": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_16c630b755a2750b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_7807a3557dda0bd0": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_68f12be5ca70fba4": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6e1d17df1ecf56d3": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a092cf28d2ce8fce": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_dc7f4e2575491111": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_9c3faf70912de6fc": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_9aa69e8eb55a4b33": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_471e562357fe7bcf": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_adb0c512f1cae66f": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.6,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.38
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_863ea120e1ebc27e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_742fb244120757d8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_00aaa90a84954f20": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_fce30647107a4213": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_80aefe2ffa1c5508": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_13db65da0bfb1f41": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ad47a2cdf3bf92b8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d56926b0bbd06e71": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1d4d4d9404584b57": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_74e5dabe394e5f5b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_60e0d3ac2cea58d8": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_56c3f66a5dbc01eb": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_38dd922f6f5d2808": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_90b32fc8c325f7d6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_787791793c9bf08c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1aae4d9e7720dd3f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_02e9e3fdc5278d22": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bdb13b848bb7b792": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2e82f4ffe34f312f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1f81e8547ad5f921": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1d531395b98bc785": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_06f4301165fadf60": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.85,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.13
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e91396671b6bdacc": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cbe3aaef1213ac3d": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_268cb8decad60997": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ef52da984060a6c6": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.011045,
+      0.011045,
+      0.011045,
+      0.017009,
+      0.248509,
+      0.011045,
+      0.011045,
+      0.646123,
+      0.011045,
+      0.011045,
+      0.011045
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_27cb6ff2985b2506": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.011045,
+      0.011045,
+      0.011045,
+      0.017009,
+      0.011045,
+      0.011045,
+      0.011045,
+      0.695825,
+      0.011045,
+      0.011045,
+      0.198807
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9f0195bbb8832103": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.011045,
+      0.011045,
+      0.011045,
+      0.017009,
+      0.011045,
+      0.011045,
+      0.011045,
+      0.695825,
+      0.011045,
+      0.011045,
+      0.198807
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ad767da05adb288b": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.944334,
+      0.002209,
+      0.002209,
+      0.029821
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6376037b0981ee69": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a2e56b67ebb0c6fe": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_21e14bc6c8e6b9bd": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.745527,
+      0.005522,
+      0.005522,
+      0.198807
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4c3b6cfd64ab3acd": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.745527,
+      0.005522,
+      0.005522,
+      0.198807
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_849aa74031878b15": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.84493,
+      0.005522,
+      0.005522,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b9aed02bacaa4a45": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.874751,
+      0.002209,
+      0.002209,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f9abb072aee236c5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7c143a3a627e7f04": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.695825,
+      0.005522,
+      0.005522,
+      0.248509
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0e61b7e8ecfafab0": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b14cbf4077da14c0": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_07741e3026688897": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b0b6c92453643811": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_62ca978cafb1048e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.002222,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_77e488fb6c15b310": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.84493,
+      0.005522,
+      0.005522,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3e4f8068de2188a8": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.795229,
+      0.005522,
+      0.005522,
+      0.149105
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9c910cc47fcc4517": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.007731,
+      0.007731,
+      0.007731,
+      0.013696,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.775348,
+      0.007731,
+      0.007731,
+      0.149105
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_fae103b5127fb067": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.003313,
+      0.003313,
+      0.003313,
+      0.009278,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.914513,
+      0.003313,
+      0.003313,
+      0.049702
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_53c933cefb27df39": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.004418,
+      0.004418,
+      0.004418,
+      0.010382,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.874751,
+      0.004418,
+      0.004418,
+      0.079523
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_66533ecfc2e6e119": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0a4cfa3dd15fadae": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.05,
+      0.003333,
+      0.003333,
+      0.92
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3b4dcbaf53c10fd0": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.006627,
+      0.006627,
+      0.006627,
+      0.012591,
+      0.006627,
+      0.006627,
+      0.006627,
+      0.815109,
+      0.006627,
+      0.006627,
+      0.119284
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1730de8bebbc2a0c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4f8d65180fa4295a": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.745527,
+      0.005522,
+      0.005522,
+      0.198807
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0efa29ad13a7c444": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.94
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_181bc92cefb53d73": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.05,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.91
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0b8e18eb7bbd099a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.02,
+      0.003333,
+      0.003333,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_56fefb654359f02e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_42b8ec644568db70": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.006627,
+      0.006627,
+      0.006627,
+      0.012591,
+      0.006627,
+      0.006627,
+      0.006627,
+      0.755467,
+      0.006627,
+      0.006627,
+      0.178926
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_fb3dc844bce5b4ba": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.805169,
+      0.005522,
+      0.005522,
+      0.139165
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_93e6ffb6ec24a62e": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.006627,
+      0.006627,
+      0.006627,
+      0.012591,
+      0.006627,
+      0.006627,
+      0.006627,
+      0.83499,
+      0.006627,
+      0.006627,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0b8859c93ab8aea4": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.005522,
+      0.005522,
+      0.005522,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.864811,
+      0.005522,
+      0.005522,
+      0.079523
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_03587341a28636a8": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.944334,
+      0.002209,
+      0.002209,
+      0.029821
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_9e431eca3199c742": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.924453,
+      0.002209,
+      0.002209,
+      0.049702
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_72053ab3c66b82a0": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.934394,
+      0.002209,
+      0.002209,
+      0.039761
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0573418429211e73": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.934394,
+      0.002209,
+      0.002209,
+      0.039761
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_74fb776c9ba2256c": {
+    "etiqueta": "ENJAMBRE_ABEJAS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.944334,
+      0.002209,
+      0.002209,
+      0.029821
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5afb1d4152ae2393": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.1,
+      0.002222,
+      0.88
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_73bce0b962c87182": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.795229,
+      0.002209,
+      0.178926
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_725a4efb064f3903": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.795229,
+      0.002209,
+      0.178926
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ca1bcfad4600b2a3": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.91
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_553402bf92e6218c": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.715706,
+      0.002209,
+      0.258449
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_c715638a03d1383d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.13,
+      0.002222,
+      0.85
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_bec96dc3ba28ed20": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.9
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_45369f3f647ef5ed": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.755467,
+      0.002209,
+      0.218688
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_49ad01eef6f5240d": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.815109,
+      0.002209,
+      0.159046
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6086bbc2629c9d59": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.83499,
+      0.002209,
+      0.139165
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_1b789614e92ae0ee": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.188867,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.785288,
+      0.002209,
+      0.002209
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_3c5b30222258cada": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_373532e0ac9ce188": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.12,
+      0.002222,
+      0.86
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8205d708bb91813c": {
+    "etiqueta": "ESCOMBRO_ARTICULOS",
+    "soft_probs": [
+      0.003265,
+      0.003265,
+      0.003265,
+      0.003265,
+      0.023833,
+      0.832517,
+      0.003265,
+      0.003265,
+      0.117532,
+      0.003265,
+      0.003265
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1974ab6df3ac0cef": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_55820dbc9b77e32f": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.003313,
+      0.003313,
+      0.003313,
+      0.009278,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.003313,
+      0.874751,
+      0.003313,
+      0.089463
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b2edb20e0e8c55ac": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.003313,
+      0.003313,
+      0.003313,
+      0.009278,
+      0.003313,
+      0.049702,
+      0.003313,
+      0.003313,
+      0.914513,
+      0.003313,
+      0.003313
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6bc4961b139dc5d2": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.004418,
+      0.004418,
+      0.004418,
+      0.010382,
+      0.004418,
+      0.178926,
+      0.004418,
+      0.004418,
+      0.775348,
+      0.004418,
+      0.004418
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9303dd82e0f83a6b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.05,
+      0.004444,
+      0.91
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8fd5191e9edfd150": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.002209,
+      0.008173,
+      0.002209,
+      0.039761,
+      0.002209,
+      0.002209,
+      0.934394,
+      0.002209,
+      0.002209
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d71f25accf972c42": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.9
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_34a448cc8db81354": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06,
+      0.002222,
+      0.92
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_89b41f0f31a0d17e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c860b10ba2e0d5fa": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4261536459961b9c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a9ee003c78d7ab4f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d5378e3f5f5aed31": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c9a54bbaf9107e26": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b8de69e8a2393bb6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_53cf18bec5b53808": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0d2defe0ea9965e6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_929c67f3ff39becc": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.08,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.88,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_998619597510cb85": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.05,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.92,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3ba8ce5de75853d1": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.005556,
+      0.005556,
+      0.005556,
+      0.1,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.85,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f860a6294bdc1cd3": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.005556,
+      0.005556,
+      0.005556,
+      0.09,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.86,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0ed0b3a0de547c6e": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.004444,
+      0.004444,
+      0.004444,
+      0.06,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.9,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8d5665ce214aa841": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.004418,
+      0.004418,
+      0.069583,
+      0.010382,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.004418,
+      0.884692,
+      0.004418,
+      0.004418
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3cd0293876c7ff76": {
+    "etiqueta": "JUEGOS_INFANTILES_DANADOS",
+    "soft_probs": [
+      0.002209,
+      0.002209,
+      0.029821,
+      0.008173,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.944334,
+      0.002209,
+      0.002209
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7410278abe002738": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3147025a4750cf77": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.09,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.88,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a837efc7785d28da": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.12,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.82,
+      0.006667
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_62ec841ed643c7a5": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.06,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.91,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_32b06797f7bb149e": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e40cd5f3d8d1b549": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.08,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.89,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b057b83f535398f3": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.08,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.89,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_dda3a7f9334080ec": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.1,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.85,
+      0.005556
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e33d8bd52d03a773": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.12,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.8,
+      0.008889
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_fbcf480281a7b5e9": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.014061,
+      0.099256,
+      0.006617,
+      0.006617,
+      0.006617,
+      0.006617,
+      0.006617,
+      0.006617,
+      0.006617,
+      0.833747,
+      0.006617
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5ab4d61c0e5ce2e1": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_87b9b219a0580a8a": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.011856,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.873449,
+      0.079404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_34068526a8853b2a": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.012958,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.853598,
+      0.08933
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_13080803a2b60b34": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.05,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.93,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_fe3d5beb1d3f8888": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.06,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.91,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3a734fc61a209f46": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.07,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.9,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b0970eac3d903dca": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.012958,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.843672,
+      0.099256
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ba11c67283815cd0": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.012958,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.833747,
+      0.109181
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3e4a6a1a95057093": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.883375,
+      0.079404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_02f4b03e51d9ad2e": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.903226,
+      0.059553
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1a5f0f28fb4ae2a7": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.913151,
+      0.049628
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9a74a66936a2e610": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.8933,
+      0.069479
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3654c5984d46db87": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.903226,
+      0.059553
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ed0cc6c5622b6818": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.011856,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.883375,
+      0.069479
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a940d0bc31dceb4f": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.8933,
+      0.069479
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3dd5277b2ef6b005": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.011856,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.863524,
+      0.08933
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_da18840978e6110f": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.913151,
+      0.049628
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a4fa3bf0d0912cf7": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.08,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.89,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_dcf4919aab3361d7": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.010753,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.903226,
+      0.059553
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8274c86758e3a477": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.843672,
+      0.129032
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_87f7fe8cf54f6070": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.813896,
+      0.158809
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_5c18a808caa706b3": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.794045,
+      0.17866
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_0af7f20230c41028": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.774194,
+      0.198511
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_66a356e57dfb03e8": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.80397,
+      0.168734
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_e76698e53a4383b2": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.784119,
+      0.188586
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_8e65f2051fc6f255": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.079404,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.8933,
+      0.002206
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_06ee46324da26d8c": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.059553,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.913151,
+      0.002206
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b7de169f365f6c57": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.764268,
+      0.208437
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_bbac3b9391aeb93b": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.774194,
+      0.198511
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_cebe7ff1893ef701": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.80397,
+      0.168734
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6c3c01667e1bd9e8": {
+    "etiqueta": "JUMAPA_AGUA",
+    "soft_probs": [
+      0.00965,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.794045,
+      0.17866
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a447067048231984": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_afdaf7980dbc6e88": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_db7ab73167785d2c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_b8fb945a6737cdba": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a6c70b108b179857": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_57d642e6fcd68b03": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_c126d9dbf24f865e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5d6c10a75b833c86": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cefa7450da0949a5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_3bfc711dc4387122": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c964f81ba68d5883": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9839c7e9f48b1d44": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c2483860e2c74acd": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_39f1109bb3d29084": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_79509f460f199125": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_965fd07163421db7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4455687ba717c5c5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8a6ebae4b6940bf9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f7af1469de9e01cd": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_fd34488aab69ac25": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_34b907673cdea34b": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_94ab4414890c1c81": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2971250e5e33115d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2c87ea38cdd67a70": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c17ddb6da804f5e6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_eadb9a27baad8556": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1293c66c1e4561a7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_171c9f77801b133d": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f1f108a940d198b9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ea53a22ccbde779a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e5f8a74e9a35ce3f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0ef0a5ef27be7da9": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_25301161a4710b56": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b238983038952188": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ddae3b10dd4eb40f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d2c3b2393c4519b5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b8382477a9421e91": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7c1449166c065141": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_188879267aed85a5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6aedf1bf8552d504": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_221b69b8230a028c": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.873449,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.00772,
+      0.015164,
+      0.049628
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_86023de642c18541": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.942928,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.010753,
+      0.019851
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9b58ea00a6311d50": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.903226,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.012958,
+      0.039702
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cbc2437adcd134b5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_eace04337ffccd6e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cdd6c0972817dc0b": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.923077,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.011856,
+      0.029777
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_436a41d20d846930": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.913151,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.011856,
+      0.039702
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_5434a5984486303d": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.933002,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.003309,
+      0.010753,
+      0.029777
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_cbf5fd443fce6e4e": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.913151,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.004411,
+      0.011856,
+      0.039702
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_68568683b4bc797f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.05,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.9
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_db1cc0d9705fb1c5": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.02,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_70b95b71f04a5e40": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.03,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.94
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_30c39e60271ecfa0": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.903226,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.012958,
+      0.039702
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_10238a0b9f1bf307": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.03,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.93
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e6c5d460b3fd2f83": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.952854,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.002206,
+      0.00965,
+      0.019851
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bbfa2fd8d7c0ee70": {
+    "etiqueta": "BACHE",
+    "soft_probs": [
+      0.883375,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.005514,
+      0.012958,
+      0.059553
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_95a12d9fd325fde0": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.005522,
+      0.84493,
+      0.011487,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_622cf81d2df632a6": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e61d7064d3fa45c2": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_993f59537ea2d3ae": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.003333,
+      0.82,
+      0.15,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_f0b84205751f3e41": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.003333,
+      0.85,
+      0.12,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_424cb5e662966484": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_8d3e3e8025827559": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.007731,
+      0.775348,
+      0.013696,
+      0.007731,
+      0.149105,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7bf2e5be4c9d30d7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6ef05409b0babfe3": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.002222,
+      0.89,
+      0.09,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0eedc9b752e13c2a": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_483e23437db2fd78": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.005556,
+      0.85,
+      0.1,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_730a7263f001ece5": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.004444,
+      0.2,
+      0.76,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_15e0306b9b4cacdd": {
+    "etiqueta": "CIRCUITO_APAGADO",
+    "soft_probs": [
+      0.005556,
+      0.75,
+      0.2,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_74a03867e092d62d": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.1,
+      0.88,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b7766c70acb6d590": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.008836,
+      0.0148,
+      0.715706,
+      0.008836,
+      0.198807,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_058fd1957443fd55": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.004444,
+      0.15,
+      0.81,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_6a8fd68a6ec08ed8": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.08,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ff69302f7aa2958e": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.08,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.89
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a86ab46feb2f9303": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.008836,
+      0.0148,
+      0.765408,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.149105,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_02ff1352f0dc8947": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.004444,
+      0.12,
+      0.84,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444,
+      0.004444
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7154eedef61c632e": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.006667,
+      0.12,
+      0.82,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667,
+      0.006667
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_d54f87033194a23f": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.007731,
+      0.013696,
+      0.775348,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.007731,
+      0.149105
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7c15e322c81a519f": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.005556,
+      0.1,
+      0.85,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b69b73575af0d8f4": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002222,
+      0.08,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7f9db2b510763c2f": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.003333,
+      0.09,
+      0.88,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ba7eab1d6595515f": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.003333,
+      0.08,
+      0.89,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b81aea1d9015bfe4": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.007778,
+      0.18,
+      0.75,
+      0.007778,
+      0.007778,
+      0.007778,
+      0.007778,
+      0.007778,
+      0.007778,
+      0.007778,
+      0.007778
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bfefb02b51f5586c": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.002209,
+      0.008173,
+      0.944334,
+      0.002209,
+      0.002209,
+      0.029821,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209,
+      0.002209
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c77843be5842aac1": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.008889,
+      0.12,
+      0.8,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889,
+      0.008889
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_78805c19094ae6f8": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.005556,
+      0.09,
+      0.86,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556,
+      0.005556
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ef63be6bd56441ce": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.003333,
+      0.05,
+      0.92,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a682f85951ce63e3": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.005522,
+      0.011487,
+      0.84493,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.099404
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0c6c92f244124f71": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.005522,
+      0.011487,
+      0.82505,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.005522,
+      0.119284
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_781468c999b4fee9": {
+    "etiqueta": "POSTE_DANADO",
+    "soft_probs": [
+      0.008836,
+      0.0148,
+      0.765408,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.008836,
+      0.149105
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_7815f1abe5465e73": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_adab1d2319b3d3fc": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_c87e88b557ec0ac3": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2163544a08be4b3f": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9e76615f1c77524c": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_490182261cdcea8f": {
+    "etiqueta": "ARBOL_CAIDO",
+    "soft_probs": [
+      0.002196,
+      0.002196,
+      0.002196,
+      0.938735,
+      0.002196,
+      0.002196,
+      0.002196,
+      0.008125,
+      0.008125,
+      0.002196,
+      0.029644
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_b7a61f60668f1056": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.956917,
+      0.023148,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_0c3ab967fdf46ec2": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_04182f96fa889a07": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.06,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_76801e224ad2b21b": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.956917,
+      0.023148,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215,
+      0.002215
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_4e4ade28565fe2d2": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.9,
+      0.08,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_bb43463029acc6a0": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.13,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.85
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_9188ba795745575a": {
+    "etiqueta": "BASURA_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_e91b60d6770f9620": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_a7505edb4043ae51": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ff5ec5d275f123d9": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_709d575f4e112778": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_2d1dd66dc9f99a13": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_240ac352706b68ff": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_01a5500e176e6d69": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_883eb7d7be9800a2": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_1cd38d6402462599": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-2.5-flash"
+  },
+  "cm_ddccc9e1ffaa0057": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6abed393496cdc78": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_08bcd72168795f35": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.94,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ac7fb7458e1e4cd0": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.1,
+      0.002222,
+      0.88,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_a1328f31a4708584": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.05,
+      0.002222,
+      0.93,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ced451f49dc3d8be": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.002222,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6973cc97669c7a95": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_c5cc10b817a326c9": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.85,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.13
+    ],
+    "calidad": "BORROSA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_6ac5d0c9283bb5d8": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.92,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.06
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_d1432e638d7acc1a": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.95,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_50b9856caa5609f7": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.01,
+      0.003333,
+      0.003333,
+      0.003333,
+      0.96
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_30bb5dabb835d04a": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.04,
+      0.002222,
+      0.94,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_f9c7d6738a378a14": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.09,
+      0.002222,
+      0.89,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_aee7e7b2160183a1": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.08,
+      0.002222,
+      0.9,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_906f49cda8a35bcf": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.11,
+      0.002222,
+      0.87,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_ec9ab5acdcc408b1": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.02,
+      0.002222,
+      0.96,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "CLARA",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_83057d1ac565f6ce": {
+    "etiqueta": "ANIMAL_EN_VIA",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.07,
+      0.002222,
+      0.91,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  },
+  "cm_620689c38668a133": {
+    "etiqueta": "NO_VALIDO",
+    "soft_probs": [
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.03,
+      0.002222,
+      0.002222,
+      0.002222,
+      0.95
+    ],
+    "calidad": "ACEPTABLE",
+    "maestro": "gemini:gemini-3.5-flash-lite"
+  }
+}

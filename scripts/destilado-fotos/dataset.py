@@ -337,79 +337,169 @@ def aumentar_foto_real(im: Image.Image, k: int, seed: int) -> Image.Image:
     return out
 
 
+def _cargar_excluidos_examen() -> tuple[set[str], set[str]]:
+    """Excluye estrictamente las 17 fotos del examen (`evals/fotos/commons/`) para garantizar cero fuga de datos."""
+    titulos_excluidos: set[str] = set()
+    shas_excluidos: set[str] = set()
+    eval_dir = ROOT / "evals" / "fotos" / "commons"
+    fuentes_path = eval_dir / "fuentes.json"
+    if fuentes_path.exists():
+        meta = json.loads(fuentes_path.read_text(encoding="utf-8"))
+        for fname, info in meta.items():
+            t = str(info.get("titulo", "")).strip().lower().replace("_", " ")
+            if t:
+                titulos_excluidos.add(t)
+                titulos_excluidos.add(f"file:{t}")
+            fpath = eval_dir / fname
+            if fpath.exists():
+                shas_excluidos.add(hashlib.sha256(fpath.read_bytes()).hexdigest()[:16])
+    return titulos_excluidos, shas_excluidos
+
+
+PALABRAS_NO_FOTO = ("map", "diagram", "logo", "icon", "chart", "coat of arms", "drawing", "illustration", "cartoon", "stamp", "flag", "poster")
+
+
 def descargar_wikimedia_commons(por_clase: int) -> list[dict[str, Any]]:
     """Descarga cientos de fotos reales con licencia abierta desde la API pública de Wikimedia Commons."""
+    import io
+    from concurrent.futures import ThreadPoolExecutor
+
     COMMONS_RAW_DIR.mkdir(parents=True, exist_ok=True)
+    index_path = COMMONS_RAW_DIR / "index.json"
+    vlm_cache_path = OUT_BASE / "cache_vlm_grupos.json"
+    vlm_cache: dict[str, dict[str, Any]] = {}
+    if vlm_cache_path.exists():
+        try:
+            vlm_cache = json.loads(vlm_cache_path.read_text(encoding="utf-8"))
+        except Exception:
+            vlm_cache = {}
+
+    cache_por_clase: dict[str, list[dict[str, Any]]] = {}
+    rechazados_sha: set[str] = set()
+    if index_path.exists():
+        try:
+            for item in json.loads(index_path.read_text(encoding="utf-8")):
+                gid = item.get("grupo_origen", item["id"])
+                sem = item.get("etiqueta_semilla", "")
+                # Si el Maestro VLM ya descartó esta foto de búsqueda como NO_VALIDO (falso positivo de búsqueda), no reciclarla
+                if sem != "NO_VALIDO" and gid in vlm_cache and vlm_cache[gid].get("etiqueta") == "NO_VALIDO":
+                    rechazados_sha.add(item["id"].replace("cm_", ""))
+                    continue
+                if (ROOT / item["ruta"]).exists():
+                    cache_por_clase.setdefault(sem, []).append(item)
+        except Exception:
+            cache_por_clase = {}
+
+    titulos_excluidos, shas_excluidos = _cargar_excluidos_examen()
     registros: list[dict[str, Any]] = []
-    vistos_sha: set[str] = set()
+    vistos_sha: set[str] = set(shas_excluidos) | rechazados_sha
+    vistos_titulos: set[str] = set(titulos_excluidos)
     ua = "CelayaReportaDistiller/1.0 (https://github.com/InnovaCelaya; investigacion academica)"
 
-    for clase in CLASES_VISUALES:
-        obtenidas = 0
-        por_query = max(10, math.ceil(por_clase / max(1, len(clase.consultas_commons))) + 5)
-        for query in clase.consultas_commons:
-            if obtenidas >= por_clase:
-                break
-            params = urllib.parse.urlencode({
-                "action": "query",
-                "format": "json",
-                "generator": "search",
-                "gsrnamespace": "6",
-                "gsrsearch": f"filetype:bitmap {query}",
-                "gsrlimit": str(min(50, por_query)),
-                "prop": "imageinfo",
-                "iiprop": "url|extmetadata|mime",
-                "iiurlwidth": "512",
-            })
-            url = f"https://commons.wikimedia.org/w/api.php?{params}"
-            try:
-                req = urllib.request.Request(url, headers={"User-Agent": ua})
-                with urllib.request.urlopen(req, timeout=20) as resp:
-                    payload = json.loads(resp.read().decode("utf-8"))
-            except Exception as exc:
-                print(f"[commons] Aviso en consulta '{query}': {exc}")
-                continue
+    for items in cache_por_clase.values():
+        for it in items:
+            vistos_sha.add(it["id"].replace("cm_", ""))
+            t_norm = str(it.get("titulo_origen", "")).strip().lower().replace("_", " ")
+            if t_norm:
+                vistos_titulos.add(t_norm)
 
-            pages = (payload.get("query") or {}).get("pages") or {}
-            for page in pages.values():
-                if obtenidas >= por_clase:
+    def _bajar_miniatura(cand: tuple[str, str, str, str]) -> dict[str, Any] | None:
+        clave_c, thumb_url, licencia_c, titulo_c = cand
+        try:
+            img_req = urllib.request.Request(thumb_url, headers={"User-Agent": ua})
+            with urllib.request.urlopen(img_req, timeout=15) as img_resp:
+                raw = img_resp.read()
+            sha = hashlib.sha256(raw).hexdigest()[:16]
+            if sha in shas_excluidos:
+                return None
+            im = Image.open(io.BytesIO(raw)).convert("RGB")
+            if im.width < 120 or im.height < 90:
+                return None
+            im.thumbnail((384, 384), Image.Resampling.BILINEAR)
+            fname = f"commons_{clave_c.lower()}_{sha}.jpg"
+            fpath = COMMONS_RAW_DIR / fname
+            im.save(fpath, format="JPEG", quality=85)
+            return {
+                "id": f"cm_{sha}",
+                "ruta": str(fpath.relative_to(ROOT)),
+                "etiqueta_semilla": clave_c,
+                "fuente": "wikimedia_commons",
+                "grupo_origen": f"cm_{sha}",
+                "licencia": licencia_c or "Commons",
+                "titulo_origen": titulo_c,
+                "_sha": sha,
+            }
+        except Exception:
+            return None
+
+    todos_cacheados: list[dict[str, Any]] = []
+    for clase in CLASES_VISUALES:
+        existentes = [r for r in cache_por_clase.get(clase.clave, []) if str(r.get("titulo_origen", "")).strip().lower().replace("_", " ") not in titulos_excluidos]
+        seleccion = list(existentes[:por_clase])
+        faltan = por_clase - len(seleccion)
+        candidatos: list[tuple[str, str, str, str]] = []
+
+        if faltan > 0:
+            por_query = max(18, math.ceil(faltan * 2.2 / max(1, len(clase.consultas_commons))) + 6)
+            for query in clase.consultas_commons:
+                if len(candidatos) >= faltan * 2 + 6:
                     break
-                info = (page.get("imageinfo") or [{}])[0]
-                mime = info.get("mime", "")
-                thumb = info.get("thumburl") or info.get("url")
-                if not thumb or mime not in ("image/jpeg", "image/png", "image/webp"):
-                    continue
-                ext_meta = info.get("extmetadata") or {}
-                licencia = ((ext_meta.get("LicenseShortName") or {}).get("value") or "").strip()
-                if licencia and not any(tag in licencia.upper() for tag in ("CC", "PUBLIC DOMAIN", "PD", "ZERO")):
-                    continue
+                params = urllib.parse.urlencode({
+                    "action": "query",
+                    "format": "json",
+                    "generator": "search",
+                    "gsrnamespace": "6",
+                    "gsrsearch": f"filetype:bitmap {query}",
+                    "gsrlimit": str(min(50, por_query)),
+                    "prop": "imageinfo",
+                    "iiprop": "url|extmetadata|mime",
+                    "iiurlwidth": "320",
+                })
+                url = f"https://commons.wikimedia.org/w/api.php?{params}"
                 try:
-                    img_req = urllib.request.Request(thumb, headers={"User-Agent": ua})
-                    with urllib.request.urlopen(img_req, timeout=20) as img_resp:
-                        raw = img_resp.read()
-                    sha = hashlib.sha256(raw).hexdigest()[:16]
-                    if sha in vistos_sha:
-                        continue
-                    vistos_sha.add(sha)
-                    fname = f"commons_{clase.clave.lower()}_{sha}.jpg"
-                    fpath = COMMONS_RAW_DIR / fname
-                    import io
-                    im = Image.open(io.BytesIO(raw)).convert("RGB")
-                    im.thumbnail((512, 512), Image.Resampling.BILINEAR)
-                    im.save(fpath, format="JPEG", quality=86)
-                    registros.append({
-                        "id": f"cm_{sha}",
-                        "ruta": str(fpath.relative_to(ROOT)),
-                        "etiqueta_semilla": clase.clave,
-                        "fuente": "wikimedia_commons",
-                        "grupo_origen": f"cm_{sha}",
-                        "licencia": licencia or "Commons",
-                        "titulo_origen": page.get("title", ""),
-                    })
-                    obtenidas += 1
-                except Exception:
+                    req = urllib.request.Request(url, headers={"User-Agent": ua})
+                    with urllib.request.urlopen(req, timeout=20) as resp:
+                        payload = json.loads(resp.read().decode("utf-8"))
+                except Exception as exc:
+                    print(f"[commons] Aviso en consulta '{query}': {exc}")
                     continue
-        print(f"[commons] {clase.clave:<26} -> {obtenidas} fotos reales descargadas")
+
+                pages = (payload.get("query") or {}).get("pages") or {}
+                for page in pages.values():
+                    titulo_raw = str(page.get("title", "")).strip()
+                    titulo_norm = titulo_raw.lower().replace("_", " ")
+                    if not titulo_norm or titulo_norm in vistos_titulos:
+                        continue
+                    if clase.clave != "NO_VALIDO" and any(bad in titulo_norm for bad in PALABRAS_NO_FOTO):
+                        continue
+                    info = (page.get("imageinfo") or [{}])[0]
+                    mime = info.get("mime", "")
+                    thumb = info.get("thumburl") or info.get("url")
+                    if not thumb or mime not in ("image/jpeg", "image/png", "image/webp"):
+                        continue
+                    ext_meta = info.get("extmetadata") or {}
+                    licencia = ((ext_meta.get("LicenseShortName") or {}).get("value") or "").strip()
+                    if licencia and not any(tag in licencia.upper() for tag in ("CC", "PUBLIC DOMAIN", "PD", "ZERO")):
+                        continue
+                    vistos_titulos.add(titulo_norm)
+                    candidatos.append((clase.clave, thumb, licencia, titulo_raw))
+
+            if candidatos:
+                with ThreadPoolExecutor(max_workers=2) as pool:
+                    for res in pool.map(_bajar_miniatura, candidatos):
+                        if res is None or len(seleccion) >= por_clase:
+                            continue
+                        sha = res.pop("_sha")
+                        if sha in vistos_sha:
+                            continue
+                        vistos_sha.add(sha)
+                        seleccion.append(res)
+
+        registros.extend(seleccion)
+        todos_cacheados.extend(seleccion)
+        print(f"[commons] {clase.clave:<26} -> {len(seleccion)} fotos reales listas (0 fuga examen)")
+
+    index_path.write_text(json.dumps(todos_cacheados, ensure_ascii=False, indent=2), encoding="utf-8")
     return registros
 
 
@@ -512,9 +602,13 @@ def main() -> None:
         registros.extend(cm)
 
     if args.carpeta_local:
-        loc = ingerir_carpeta_local(Path(args.carpeta_local), args.aumentos, args.seed)
-        registros.extend(loc)
-        print(f"[dataset] Ingeridas {len(loc)} fotos desde {args.carpeta_local}.")
+        loc_path = Path(args.carpeta_local)
+        if loc_path.exists() and loc_path.is_dir():
+            loc = ingerir_carpeta_local(loc_path, args.aumentos, args.seed)
+            registros.extend(loc)
+            print(f"[dataset] Ingeridas {len(loc)} fotos desde {args.carpeta_local}.")
+        else:
+            print(f"[dataset] Carpeta local opcional '{args.carpeta_local}' no existe aún; continuando con Commons + sintéticas.")
 
     with MANIFEST_PATH.open("w", encoding="utf-8") as f:
         for r in registros:

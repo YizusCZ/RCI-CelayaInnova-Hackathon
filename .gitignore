@@ -29,3 +29,7 @@ Thumbs.db
 # Generated photo distillation datasets (keep scripts, metrics, and exported weights)
 evals/destilado-fotos/dataset/
 evals/destilado-fotos/commons_raw/
+evals/fotos-celaya/candidatas/
+evals/fotos-celaya/hojas/
+packages/ai/models/anteriores/
+__pycache__/

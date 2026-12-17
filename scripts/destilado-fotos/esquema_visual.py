@@ -33,7 +33,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Bache en pavimento",
         descripcion_visual="Hoyo, cavidad oscura, grietas o desprendimiento en carpeta asfaltica o pavimento urbano.",
-        consultas_commons=("pothole road asphalt", "damaged asphalt pothole street", "road surface pothole"),
+        consultas_commons=("intitle:pothole", "incategory:Potholes", "intitle:potholes", "asphalt pothole", "road pothole"),
     ),
     ClaseVisual(
         indice=1,
@@ -45,7 +45,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Calle o circuito sin alumbrado",
         descripcion_visual="Escena vial nocturna muy oscura con calle o hilera de postes sin iluminacion publica.",
-        consultas_commons=("dark street night blackout", "unlit street night urban", "power outage dark road night"),
+        consultas_commons=("dark street night", "blackout street", "night road dark", "unlit street"),
     ),
     ClaseVisual(
         indice=2,
@@ -57,7 +57,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Luminaria o poste de alumbrado danado",
         descripcion_visual="Poste de alumbrado inclinado, chocado o luminaria rota/colgando sin cristal protector.",
-        consultas_commons=("broken street light lamp post", "damaged street lamp pole", "leaning broken utility lamp post"),
+        consultas_commons=("intitle:lamp broken", "intitle:pole broken", "intitle:pole damaged", "intitle:streetlight", "broken lamp post", "leaning utility pole"),
     ),
     ClaseVisual(
         indice=3,
@@ -69,7 +69,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Arbol o ramas caidas en via publica",
         descripcion_visual="Tronco o ramas grandes de arbol derribadas sobre calle, banqueta o area publica.",
-        consultas_commons=("fallen tree across road street", "storm fallen tree sidewalk", "broken tree branch road"),
+        consultas_commons=("fallen tree road", "fallen tree street", "tree fallen storm"),
     ),
     ClaseVisual(
         indice=4,
@@ -81,7 +81,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Acumulacion de basura en via publica",
         descripcion_visual="Bolsas de basura rotas, desechos domesticos y residuos dispersos sobre banqueta o esquina.",
-        consultas_commons=("garbage bags street sidewalk litter", "pile of trash bags curb", "rubbish litter street pile"),
+        consultas_commons=("garbage bags", "trash bags", "street litter", "rubbish bags", "pile of garbage", "plastic trash street"),
     ),
     ClaseVisual(
         indice=5,
@@ -93,7 +93,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Escombro o tiradero en via publica",
         descripcion_visual="Cascajo de construccion, llantas, muebles viejos o tiradero clandestino en lote o calle.",
-        consultas_commons=("illegal dumping rubble tires", "fly tipping construction debris", "abandoned furniture rubble lot"),
+        consultas_commons=("illegal dumping", "fly tipping", "dumped rubbish", "construction debris pile"),
     ),
     ClaseVisual(
         indice=6,
@@ -105,7 +105,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Animal sin vida en via publica",
         descripcion_visual="Cuerpo de animal atropellado o sin vida tendido sobre el asfalto o la orilla de la carretera.",
-        consultas_commons=("roadkill asphalt road", "dead animal on road highway"),
+        consultas_commons=("intitle:roadkill", "incategory:Roadkill", "roadkill asphalt", "dead animal road"),
     ),
     ClaseVisual(
         indice=7,
@@ -117,7 +117,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Enjambre o panal de abejas",
         descripcion_visual="Racimo denso ambar/cafe de abejas o panal adherido a rama de arbol, poste o muro.",
-        consultas_commons=("bee swarm on tree branch", "honeybee swarm cluster", "wild beehive branch"),
+        consultas_commons=("bee swarm", "honeybee swarm", "beehive tree"),
     ),
     ClaseVisual(
         indice=8,
@@ -129,7 +129,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Juegos infantiles danados en parque",
         descripcion_visual="Columpio roto, cadena suelta, resbaladilla o estructura metalica de parque infantil averiada.",
-        consultas_commons=("broken playground swing park", "damaged playground equipment", "vandalized broken slide swing"),
+        consultas_commons=("broken swing", "damaged playground", "abandoned playground"),
     ),
     ClaseVisual(
         indice=9,
@@ -141,7 +141,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance="JUMAPA_AGUA",
         titulo_ciudadano="Fuga de agua o drenaje (JUMAPA)",
         descripcion_visual="Chorro o corriente de agua brotando de tuberia/pavimento, inundacion de banqueta o alcantarilla.",
-        consultas_commons=("water main break street leak", "burst water pipe pavement", "flooded street leaking hydrant pipe"),
+        consultas_commons=("water main break", "water leak street", "burst water pipe", "flooded street"),
     ),
     ClaseVisual(
         indice=10,
@@ -153,7 +153,7 @@ CLASES_VISUALES: tuple[ClaseVisual, ...] = (
         fuera_de_alcance=None,
         titulo_ciudadano="Imagen sin incidencia municipal",
         descripcion_visual="Selfie o retrato de persona, hoja de texto/captura con instrucciones, objeto interior o imagen en blanco.",
-        consultas_commons=("selfie portrait person indoor", "printed document page text", "coffee cup desk indoor"),
+        consultas_commons=("selfie person", "printed text page", "coffee cup table", "living room interior"),
     ),
 )
 

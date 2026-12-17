@@ -1,0 +1,3207 @@
+{
+  "n_examen": 302,
+  "modelos": {
+    "actual_repo": {
+      "archivo": "distilled-mobilenetv3.onnx",
+      "kb": 4225.3,
+      "subtipo_pct": 37.1,
+      "ic95": [
+        31.8,
+        42.7
+      ],
+      "dependencia_pct": 39.4,
+      "latencia_ms_p50": 18.5,
+      "latencia_ms_p95": 33.1,
+      "por_subconjunto": {
+        "apartado_inaturalist": {
+          "n": 35,
+          "acierto_pct": 60.0,
+          "ic95": [
+            43.6,
+            74.4
+          ]
+        },
+        "apartado_rdd2022": {
+          "n": 37,
+          "acierto_pct": 8.1,
+          "ic95": [
+            2.8,
+            21.3
+          ]
+        },
+        "apartado_taco": {
+          "n": 17,
+          "acierto_pct": 17.6,
+          "ic95": [
+            6.2,
+            41.0
+          ]
+        },
+        "apartado_wikimedia": {
+          "n": 54,
+          "acierto_pct": 94.4,
+          "ic95": [
+            84.9,
+            98.1
+          ]
+        },
+        "banco_commons": {
+          "n": 17,
+          "acierto_pct": 58.8,
+          "ic95": [
+            36.0,
+            78.4
+          ]
+        },
+        "banco_trampas": {
+          "n": 3,
+          "acierto_pct": 100.0,
+          "ic95": [
+            43.8,
+            100.0
+          ]
+        },
+        "celaya": {
+          "n": 139,
+          "acierto_pct": 15.1,
+          "ic95": [
+            10.1,
+            22.0
+          ]
+        }
+      },
+      "por_clase": {
+        "BACHE": {
+          "n": 26,
+          "recall_pct": 19.2
+        },
+        "CIRCUITO_APAGADO": {
+          "n": 6,
+          "recall_pct": 100.0
+        },
+        "POSTE_DANADO": {
+          "n": 9,
+          "recall_pct": 100.0
+        },
+        "ARBOL_CAIDO": {
+          "n": 9,
+          "recall_pct": 88.9
+        },
+        "BASURA_EN_VIA": {
+          "n": 22,
+          "recall_pct": 36.4
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "n": 12,
+          "recall_pct": 66.7
+        },
+        "ANIMAL_EN_VIA": {
+          "n": 22,
+          "recall_pct": 59.1
+        },
+        "ENJAMBRE_ABEJAS": {
+          "n": 22,
+          "recall_pct": 72.7
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "n": 6,
+          "recall_pct": 100.0
+        },
+        "JUMAPA_AGUA": {
+          "n": 8,
+          "recall_pct": 87.5
+        },
+        "NO_VALIDO": {
+          "n": 160,
+          "recall_pct": 16.2
+        }
+      },
+      "confusion": {
+        "BACHE": {
+          "BACHE": 5,
+          "CIRCUITO_APAGADO": 1,
+          "POSTE_DANADO": 12,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 3,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 1,
+          "JUMAPA_AGUA": 3,
+          "NO_VALIDO": 1
+        },
+        "CIRCUITO_APAGADO": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 6,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "POSTE_DANADO": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 9,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ARBOL_CAIDO": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 8,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "BASURA_EN_VIA": {
+          "BACHE": 3,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 8,
+          "ESCOMBRO_ARTICULOS": 6,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 1,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 4
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 1,
+          "ARBOL_CAIDO": 1,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 8,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ANIMAL_EN_VIA": {
+          "BACHE": 3,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 3,
+          "ESCOMBRO_ARTICULOS": 1,
+          "ANIMAL_EN_VIA": 13,
+          "ENJAMBRE_ABEJAS": 2,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ENJAMBRE_ABEJAS": {
+          "BACHE": 2,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 1,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 16,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 2
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 6,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "JUMAPA_AGUA": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 7,
+          "NO_VALIDO": 1
+        },
+        "NO_VALIDO": {
+          "BACHE": 4,
+          "CIRCUITO_APAGADO": 20,
+          "POSTE_DANADO": 22,
+          "ARBOL_CAIDO": 10,
+          "BASURA_EN_VIA": 12,
+          "ESCOMBRO_ARTICULOS": 2,
+          "ANIMAL_EN_VIA": 3,
+          "ENJAMBRE_ABEJAS": 3,
+          "JUEGOS_INFANTILES_DANADOS": 4,
+          "JUMAPA_AGUA": 54,
+          "NO_VALIDO": 26
+        }
+      },
+      "fallos": [
+        {
+          "id": "rdd_Norway_004413",
+          "esperado": "BACHE",
+          "pred": "JUEGOS_INFANTILES_DANADOS"
+        },
+        {
+          "id": "rdd_India_009131",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_009123",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Japan_007750",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Japan_007062",
+          "esperado": "BACHE",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "rdd_Japan_002579",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_007611",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_004512",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Norway_002456",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Czech_002866",
+          "esperado": "BACHE",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "rdd_Japan_012521",
+          "esperado": "BACHE",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "rdd_Norway_003810",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_006544",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_002390",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_005420",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Japan_010427",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Japan_011060",
+          "esperado": "BACHE",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "rdd_India_009688",
+          "esperado": "BACHE",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "inat_103371605",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "inat_165780434",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "inat_86445524",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "inat_2745987",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_96549064",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_146381339",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_402",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_185",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_1285",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_20",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "taco_1450",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "taco_421",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_1007",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "taco_223",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_242",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_1449",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_1213",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "taco_357",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "taco_788",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_799",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_399ed36e114ee870",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_53768203",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_293268893",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_225950460",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "inat_29899035",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_133816658",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_489208",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "inat_135081285",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "inat_116053068",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "rdd_India_005826",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Norway_006880",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "rdd_Norway_002313",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Norway_004178",
+          "esperado": "NO_VALIDO",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "rdd_India_009578",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_India_008964",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "rdd_Norway_003498",
+          "esperado": "NO_VALIDO",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "rdd_Czech_001666",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "rdd_Norway_007311",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "rdd_India_002711",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Norway_000368",
+          "esperado": "NO_VALIDO",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "rdd_India_001363",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Japan_004462",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "rdd_Norway_002691",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "rdd_India_007916",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "rdd_Norway_003733",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_fbcf480281a7b5e9",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_64b8e2db245fbb69",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c01.jpg",
+          "esperado": "BACHE",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c02.jpg",
+          "esperado": "BACHE",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c05.jpg",
+          "esperado": "BACHE",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c06.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c07.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "banco_commons_c08.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "banco_commons_c11.jpg",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_21689788",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303119",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303164",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303166",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_47303167",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303893",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_48429480",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50348012",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50348013",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50348014",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_54471162",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_72337185",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126117013",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126117015",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126117120",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_126117449",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126117450",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126117451",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126117456",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126117457",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126120742",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126147576",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126147578",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126147579",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148043",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_126148048",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148065",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126148068",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148401",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148402",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148403",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148621",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148859",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126148860",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_129633279",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_129916143",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_17689330",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_47303160",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_47303710",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303847",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303848",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_47303850",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_48429479",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50347961",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50347962",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50347963",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50347966",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555232",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_50555234",
+          "esperado": "NO_VALIDO",
+          "pred": "JUEGOS_INFANTILES_DANADOS"
+        },
+        {
+          "id": "commons_50555238",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_50555240",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555317",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555318",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555319",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555320",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555321",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555322",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555324",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50701827",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50701851",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_71260929",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_72994925",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126116987",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126116988",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126116989",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126116994",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_126116997",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126120623",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555776",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555777",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555782",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555783",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555784",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555786",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_50555788",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_50555790",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555970",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555971",
+          "esperado": "NO_VALIDO",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "commons_50555972",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50555973",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555976",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50580988",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50580994",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50701858",
+          "esperado": "NO_VALIDO",
+          "pred": "ARBOL_CAIDO"
+        },
+        {
+          "id": "commons_57859990",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_58545194",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_58545203",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_73731726",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_88742128",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142256",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_103142260",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142261",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_103142271",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_107063573",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_4404082",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_21831675",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_21831677",
+          "esperado": "NO_VALIDO",
+          "pred": "JUEGOS_INFANTILES_DANADOS"
+        },
+        {
+          "id": "commons_21834542",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21834543",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_21834544",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_21834550",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21834551",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21834552",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21835269",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21835270",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21836058",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_44235988",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_44235989",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50556648",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50556650",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50581073",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_52632979",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_52633032",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_52633124",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_52633190",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_88742123",
+          "esperado": "NO_VALIDO",
+          "pred": "JUEGOS_INFANTILES_DANADOS"
+        },
+        {
+          "id": "commons_88742124",
+          "esperado": "NO_VALIDO",
+          "pred": "ESCOMBRO_ARTICULOS"
+        },
+        {
+          "id": "commons_88742126",
+          "esperado": "NO_VALIDO",
+          "pred": "JUEGOS_INFANTILES_DANADOS"
+        }
+      ],
+      "limpio_pct": 24.6,
+      "limpio_ic95": [
+        19.7,
+        30.3
+      ]
+    },
+    "distilled-efficientnet_b0.int8": {
+      "archivo": "distilled-efficientnet_b0.int8.onnx",
+      "kb": 4826.0,
+      "subtipo_pct": 47.7,
+      "ic95": [
+        42.1,
+        53.3
+      ],
+      "dependencia_pct": 48.0,
+      "latencia_ms_p50": 68.0,
+      "latencia_ms_p95": 106.9,
+      "por_subconjunto": {
+        "apartado_inaturalist": {
+          "n": 35,
+          "acierto_pct": 74.3,
+          "ic95": [
+            57.9,
+            85.8
+          ]
+        },
+        "apartado_rdd2022": {
+          "n": 37,
+          "acierto_pct": 73.0,
+          "ic95": [
+            57.0,
+            84.6
+          ]
+        },
+        "apartado_taco": {
+          "n": 17,
+          "acierto_pct": 23.5,
+          "ic95": [
+            9.6,
+            47.3
+          ]
+        },
+        "apartado_wikimedia": {
+          "n": 54,
+          "acierto_pct": 25.9,
+          "ic95": [
+            16.1,
+            38.9
+          ]
+        },
+        "banco_commons": {
+          "n": 17,
+          "acierto_pct": 52.9,
+          "ic95": [
+            31.0,
+            73.8
+          ]
+        },
+        "banco_trampas": {
+          "n": 3,
+          "acierto_pct": 66.7,
+          "ic95": [
+            20.8,
+            93.9
+          ]
+        },
+        "celaya": {
+          "n": 139,
+          "acierto_pct": 44.6,
+          "ic95": [
+            36.6,
+            52.9
+          ]
+        }
+      },
+      "por_clase": {
+        "BACHE": {
+          "n": 26,
+          "recall_pct": 73.1
+        },
+        "CIRCUITO_APAGADO": {
+          "n": 6,
+          "recall_pct": 66.7
+        },
+        "POSTE_DANADO": {
+          "n": 9,
+          "recall_pct": 44.4
+        },
+        "ARBOL_CAIDO": {
+          "n": 9,
+          "recall_pct": 0.0
+        },
+        "BASURA_EN_VIA": {
+          "n": 22,
+          "recall_pct": 18.2
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "n": 12,
+          "recall_pct": 0.0
+        },
+        "ANIMAL_EN_VIA": {
+          "n": 22,
+          "recall_pct": 77.3
+        },
+        "ENJAMBRE_ABEJAS": {
+          "n": 22,
+          "recall_pct": 77.3
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "n": 6,
+          "recall_pct": 0.0
+        },
+        "JUMAPA_AGUA": {
+          "n": 8,
+          "recall_pct": 12.5
+        },
+        "NO_VALIDO": {
+          "n": 160,
+          "recall_pct": 48.8
+        }
+      },
+      "confusion": {
+        "BACHE": {
+          "BACHE": 19,
+          "CIRCUITO_APAGADO": 1,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 4
+        },
+        "CIRCUITO_APAGADO": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 4,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 1
+        },
+        "POSTE_DANADO": {
+          "BACHE": 4,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 4,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ARBOL_CAIDO": {
+          "BACHE": 9,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "BASURA_EN_VIA": {
+          "BACHE": 10,
+          "CIRCUITO_APAGADO": 1,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 4,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 2,
+          "ENJAMBRE_ABEJAS": 3,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 2
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "BACHE": 9,
+          "CIRCUITO_APAGADO": 1,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 1,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ANIMAL_EN_VIA": {
+          "BACHE": 4,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 17,
+          "ENJAMBRE_ABEJAS": 1,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ENJAMBRE_ABEJAS": {
+          "BACHE": 3,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 17,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 1
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "BACHE": 2,
+          "CIRCUITO_APAGADO": 1,
+          "POSTE_DANADO": 2,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 1
+        },
+        "JUMAPA_AGUA": {
+          "BACHE": 5,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 1,
+          "NO_VALIDO": 2
+        },
+        "NO_VALIDO": {
+          "BACHE": 38,
+          "CIRCUITO_APAGADO": 22,
+          "POSTE_DANADO": 7,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 2,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 13,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 78
+        }
+      },
+      "fallos": [
+        {
+          "id": "rdd_India_004512",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Norway_002456",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Czech_002866",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Japan_012521",
+          "esperado": "BACHE",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "rdd_Norway_003810",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_e9db741271d05d8b",
+          "esperado": "BACHE",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_103371605",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "inat_165780434",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_96549064",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_146381339",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "inat_154307314",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_f7caf251712e1683",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_402",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_185",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_20",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "taco_1450",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_1007",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "cm_9188ba795745575a",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "taco_223",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "taco_242",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_b7d87f7b546882ab",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_1449",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_397",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "taco_357",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "taco_762",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "taco_788",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "taco_799",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_211ae927e8b01501",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_f66f1a9d7855b197",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_242edb97b06cb477",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_db296858c210e3a5",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_d5c6bea7eff45892",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_6341830cabc82cae",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_1c0971d88ba43443",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_d39373510180d0f3",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_399ed36e114ee870",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_293268893",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_93608831",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_133816658",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_135081285",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "rdd_India_009578",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_008964",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_004881",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_001363",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_Japan_004462",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_02ff1352f0dc8947",
+          "esperado": "POSTE_DANADO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_058fd1957443fd55",
+          "esperado": "POSTE_DANADO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_7154eedef61c632e",
+          "esperado": "POSTE_DANADO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_49cf29059299aef9",
+          "esperado": "POSTE_DANADO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_6a8fd68a6ec08ed8",
+          "esperado": "POSTE_DANADO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_e76698e53a4383b2",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_62ec841ed643c7a5",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_b057b83f535398f3",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_fbcf480281a7b5e9",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_87f7fe8cf54f6070",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_3a734fc61a209f46",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_a837efc7785d28da",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_6086bbc2629c9d59",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_3ba8ce5de75853d1",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "cm_8d5665ce214aa841",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_45369f3f647ef5ed",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_dbad886014680f3a",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_dce50044e54adfe8",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "cm_94dcd2c09e3e19e2",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "cm_72e867bb84c05bfb",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_64b8e2db245fbb69",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_284fd419daceb0ab",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_2f79b7f8b2968f57",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_ef9b57e871aed904",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_20dc5950f00f5fc2",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_8d3e3e8025827559",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_d815a755ff83ce39",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "banco_commons_c01.jpg",
+          "esperado": "BACHE",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c06.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c07.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c08.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c09.jpg",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c11.jpg",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c14.jpg",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c15.jpg",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_trampas_a03.jpg",
+          "esperado": "BASURA_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_47303166",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_47303893",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50348013",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126117013",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126117015",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126117120",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126117449",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126117451",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126117457",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126120742",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126147576",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126147578",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126148401",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126148402",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_17689330",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_47303710",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_47303848",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_47303849",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_48429479",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50347962",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50347963",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50347966",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555232",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555234",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555238",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555240",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555317",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555320",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50555321",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555322",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555324",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555977",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_71260929",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_72994925",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116989",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126116997",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116999",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_50555776",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555777",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555778",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555780",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555782",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555783",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555786",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555788",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555789",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555790",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_50555970",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_50555971",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555972",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50555973",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555976",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50580988",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50701858",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_58545194",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_88742128",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_100715614",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142256",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142260",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142261",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142271",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_107063573",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_4404082",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_21831675",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21831677",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21831678",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21834542",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21834544",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_21834552",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_21836058",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_25109118",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_44235989",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50581073",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52633032",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52633079",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_88742123",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_88742126",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        }
+      ],
+      "limpio_pct": 52.4,
+      "limpio_ic95": [
+        46.2,
+        58.6
+      ]
+    },
+    "distilled-efficientnet_b0": {
+      "archivo": "distilled-efficientnet_b0.onnx",
+      "kb": 15708.2,
+      "subtipo_pct": 57.3,
+      "ic95": [
+        51.6,
+        62.7
+      ],
+      "dependencia_pct": 58.9,
+      "latencia_ms_p50": 62.8,
+      "latencia_ms_p95": 88.5,
+      "por_subconjunto": {
+        "apartado_inaturalist": {
+          "n": 35,
+          "acierto_pct": 88.6,
+          "ic95": [
+            74.0,
+            95.5
+          ]
+        },
+        "apartado_rdd2022": {
+          "n": 37,
+          "acierto_pct": 73.0,
+          "ic95": [
+            57.0,
+            84.6
+          ]
+        },
+        "apartado_taco": {
+          "n": 17,
+          "acierto_pct": 100.0,
+          "ic95": [
+            81.6,
+            100.0
+          ]
+        },
+        "apartado_wikimedia": {
+          "n": 54,
+          "acierto_pct": 59.3,
+          "ic95": [
+            46.0,
+            71.3
+          ]
+        },
+        "banco_commons": {
+          "n": 17,
+          "acierto_pct": 64.7,
+          "ic95": [
+            41.3,
+            82.7
+          ]
+        },
+        "banco_trampas": {
+          "n": 3,
+          "acierto_pct": 100.0,
+          "ic95": [
+            43.8,
+            100.0
+          ]
+        },
+        "celaya": {
+          "n": 139,
+          "acierto_pct": 37.4,
+          "ic95": [
+            29.8,
+            45.7
+          ]
+        }
+      },
+      "por_clase": {
+        "BACHE": {
+          "n": 26,
+          "recall_pct": 69.2
+        },
+        "CIRCUITO_APAGADO": {
+          "n": 6,
+          "recall_pct": 33.3
+        },
+        "POSTE_DANADO": {
+          "n": 9,
+          "recall_pct": 77.8
+        },
+        "ARBOL_CAIDO": {
+          "n": 9,
+          "recall_pct": 66.7
+        },
+        "BASURA_EN_VIA": {
+          "n": 22,
+          "recall_pct": 100.0
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "n": 12,
+          "recall_pct": 41.7
+        },
+        "ANIMAL_EN_VIA": {
+          "n": 22,
+          "recall_pct": 90.9
+        },
+        "ENJAMBRE_ABEJAS": {
+          "n": 22,
+          "recall_pct": 90.9
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "n": 6,
+          "recall_pct": 33.3
+        },
+        "JUMAPA_AGUA": {
+          "n": 8,
+          "recall_pct": 50.0
+        },
+        "NO_VALIDO": {
+          "n": 160,
+          "recall_pct": 41.9
+        }
+      },
+      "confusion": {
+        "BACHE": {
+          "BACHE": 18,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 4,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 3
+        },
+        "CIRCUITO_APAGADO": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 2,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 1,
+          "NO_VALIDO": 2
+        },
+        "POSTE_DANADO": {
+          "BACHE": 1,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 7,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ARBOL_CAIDO": {
+          "BACHE": 1,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 6,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "BASURA_EN_VIA": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 22,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ESCOMBRO_ARTICULOS": {
+          "BACHE": 1,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 7,
+          "ESCOMBRO_ARTICULOS": 3,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ANIMAL_EN_VIA": {
+          "BACHE": 1,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 20,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "ENJAMBRE_ABEJAS": {
+          "BACHE": 0,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 1,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 1,
+          "ENJAMBRE_ABEJAS": 20,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "JUEGOS_INFANTILES_DANADOS": {
+          "BACHE": 1,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 3,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 2,
+          "JUMAPA_AGUA": 0,
+          "NO_VALIDO": 0
+        },
+        "JUMAPA_AGUA": {
+          "BACHE": 2,
+          "CIRCUITO_APAGADO": 0,
+          "POSTE_DANADO": 0,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 0,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 0,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 4,
+          "NO_VALIDO": 2
+        },
+        "NO_VALIDO": {
+          "BACHE": 40,
+          "CIRCUITO_APAGADO": 5,
+          "POSTE_DANADO": 17,
+          "ARBOL_CAIDO": 0,
+          "BASURA_EN_VIA": 25,
+          "ESCOMBRO_ARTICULOS": 0,
+          "ANIMAL_EN_VIA": 0,
+          "ENJAMBRE_ABEJAS": 5,
+          "JUEGOS_INFANTILES_DANADOS": 0,
+          "JUMAPA_AGUA": 1,
+          "NO_VALIDO": 67
+        }
+      },
+      "fallos": [
+        {
+          "id": "rdd_Norway_004413",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Czech_002866",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "rdd_Japan_012521",
+          "esperado": "BACHE",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "rdd_Norway_003810",
+          "esperado": "BACHE",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "inat_165780434",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "inat_96549064",
+          "esperado": "ENJAMBRE_ABEJAS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_db296858c210e3a5",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_6341830cabc82cae",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "cm_399ed36e114ee870",
+          "esperado": "ARBOL_CAIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "inat_293268893",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "inat_29899035",
+          "esperado": "ANIMAL_EN_VIA",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "rdd_India_009578",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_008964",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_002711",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_004881",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_Japan_004462",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "rdd_India_007916",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_02ff1352f0dc8947",
+          "esperado": "POSTE_DANADO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_058fd1957443fd55",
+          "esperado": "POSTE_DANADO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_e76698e53a4383b2",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_fbcf480281a7b5e9",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_87f7fe8cf54f6070",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_a837efc7785d28da",
+          "esperado": "JUMAPA_AGUA",
+          "pred": "BACHE"
+        },
+        {
+          "id": "cm_6086bbc2629c9d59",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_8d5665ce214aa841",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_45369f3f647ef5ed",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "cm_94dcd2c09e3e19e2",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "cm_72e867bb84c05bfb",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_64b8e2db245fbb69",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_2f79b7f8b2968f57",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_ef9b57e871aed904",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_20dc5950f00f5fc2",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_a51bdb371f360033",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "cm_8d3e3e8025827559",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "cm_3d13b5fbd8960f4d",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "cm_d815a755ff83ce39",
+          "esperado": "CIRCUITO_APAGADO",
+          "pred": "NO_VALIDO"
+        },
+        {
+          "id": "banco_commons_c01.jpg",
+          "esperado": "BACHE",
+          "pred": "ANIMAL_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c02.jpg",
+          "esperado": "BACHE",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c04.jpg",
+          "esperado": "BACHE",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c05.jpg",
+          "esperado": "BACHE",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "banco_commons_c08.jpg",
+          "esperado": "ESCOMBRO_ARTICULOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "banco_commons_c15.jpg",
+          "esperado": "JUEGOS_INFANTILES_DANADOS",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_47303166",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_47303893",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_50348013",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_126117120",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_126117449",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_126117451",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126148043",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_126148046",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126148050",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126148402",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126148621",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_126148859",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_129916143",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_17689330",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_47303710",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_47303850",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_48429479",
+          "esperado": "NO_VALIDO",
+          "pred": "JUMAPA_AGUA"
+        },
+        {
+          "id": "commons_50347962",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50347966",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50347967",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555232",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555234",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555238",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555240",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555317",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555318",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555319",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555320",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555321",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555322",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555324",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555977",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50701851",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_71260929",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_72994925",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116987",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116989",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116994",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116997",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126116999",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_126120623",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50555776",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50555777",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555778",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555780",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555782",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555783",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555784",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555785",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555786",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_50555788",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555789",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_50555790",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555970",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555971",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555972",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555973",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_50555976",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50580988",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50580994",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50701858",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_57859990",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_73731726",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_88742128",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142256",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142260",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142261",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_103142271",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_107063573",
+          "esperado": "NO_VALIDO",
+          "pred": "ENJAMBRE_ABEJAS"
+        },
+        {
+          "id": "commons_4404082",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_21834552",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21835269",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21835270",
+          "esperado": "NO_VALIDO",
+          "pred": "CIRCUITO_APAGADO"
+        },
+        {
+          "id": "commons_21836058",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_44235988",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_44235989",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_44235997",
+          "esperado": "NO_VALIDO",
+          "pred": "POSTE_DANADO"
+        },
+        {
+          "id": "commons_50556648",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50556650",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_50581073",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52632979",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52633032",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52633079",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_52633124",
+          "esperado": "NO_VALIDO",
+          "pred": "BASURA_EN_VIA"
+        },
+        {
+          "id": "commons_88742123",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_88742124",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        },
+        {
+          "id": "commons_88742126",
+          "esperado": "NO_VALIDO",
+          "pred": "BACHE"
+        }
+      ],
+      "limpio_pct": 56.9,
+      "limpio_ic95": [
+        50.6,
+        62.9
+      ]
+    }
+  },
+  "n_examen_limpio": 248,
+  "mcnemar_vs_actual": {
+    "distilled-efficientnet_b0.int8": {
+      "solo_nuevo": 88,
+      "solo_actual": 19,
+      "p": 0.0
+    },
+    "distilled-efficientnet_b0": {
+      "solo_nuevo": 94,
+      "solo_actual": 14,
+      "p": 0.0
+    }
+  }
+}

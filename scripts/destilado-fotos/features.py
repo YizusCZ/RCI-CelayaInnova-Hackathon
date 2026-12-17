@@ -62,7 +62,7 @@ def extraer_caracteristicas_rgb64(rgb_u8: np.ndarray) -> np.ndarray:
                              y detectores de documentos en blanco / retratos selfie / pavimento / nocturnidad.
     """
     assert rgb_u8.shape == (64, 64, 3), f"Se esperaba (64, 64, 3), recibido {rgb_u8.shape}"
-    rgb = rgb_u8.astype(np.float32) / 255.0
+    rgb = rgb_u8.astype(np.float64) / 255.0
     r = rgb[:, :, 0]
     g = rgb[:, :, 1]
     b = rgb[:, :, 2]
@@ -73,9 +73,9 @@ def extraer_caracteristicas_rgb64(rgb_u8: np.ndarray) -> np.ndarray:
     sat = (cmax - cmin) / (cmax + 1e-6)
 
     # Gradientes de Sobel y Laplaciano en el interior 62x62 (bordes en 0)
-    gx = np.zeros((64, 64), dtype=np.float32)
-    gy = np.zeros((64, 64), dtype=np.float32)
-    lap = np.zeros((64, 64), dtype=np.float32)
+    gx = np.zeros((64, 64), dtype=np.float64)
+    gy = np.zeros((64, 64), dtype=np.float64)
+    lap = np.zeros((64, 64), dtype=np.float64)
 
     gx[1:-1, 1:-1] = (
         (y[:-2, 2:] + 2.0 * y[1:-1, 2:] + y[2:, 2:])

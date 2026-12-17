@@ -14,3 +14,4 @@ export * from "./providers/gemini.ts";
 export * from "./providers/openai-compat.ts";
 export * from "./providers/groq-whisper.ts";
 export * from "./providers/gemini-stt.ts";
+export * from "./providers/distilled-vision.ts";

@@ -1,12 +1,16 @@
 {
- "ejemplos": 650,
- "etiquetasUsadas": 46,
- "rasgos": 2844,
- "pesos": 68971,
- "fidelidadCV": 15.7,
- "coberturaEnUmbral": 10.5,
- "fidelidadEnUmbral": 29.4,
- "coincidenciaMaestroTema": 96,
- "umbral": 0.95,
- "kb": 821
+ "ejemplos": 1931,
+ "etiquetasUsadas": 47,
+ "rasgos": 8206,
+ "pesos": 39601,
+ "temperatura": 0.55,
+ "eceCV": 0.0238,
+ "fidelidadCV": 79.5,
+ "fidelidadDependenciaCV": 90.7,
+ "coberturaEnUmbral": 81.6,
+ "fidelidadEnUmbral": 88.8,
+ "dependenciaEnUmbral": 96.6,
+ "coincidenciaMaestroTema": 98.5,
+ "umbral": 0.55,
+ "kb": 708
 }

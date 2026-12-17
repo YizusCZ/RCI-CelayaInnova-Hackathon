@@ -276,6 +276,10 @@ def entrenar_modelo(
     mejor_snapshot = {k: v.copy() for k, v in net.params.items()}
     historial: list[dict[str, float]] = []
 
+    conteos = np.bincount(y_tr, minlength=NUM_CLASES).astype(np.float64)
+    media_c = float(np.mean(conteos[conteos > 0])) if np.any(conteos > 0) else 1.0
+    pesos_clase = np.where(conteos > 0, np.clip(np.sqrt(media_c / np.maximum(conteos, 1.0)), 0.55, 2.2), 1.0)
+
     n_tr = len(train_idx)
     for ep in range(1, epochs + 1):
         # Cosine annealing LR
@@ -306,7 +310,8 @@ def entrenar_modelo(
             dlogits_kd = tau_kd * (p_kd - pt_b) / bs
 
             loss = (1.0 - alpha_kd) * loss_ce + alpha_kd * (tau_kd ** 2) * loss_kl
-            dlogits = (1.0 - alpha_kd) * dlogits_ce + alpha_kd * dlogits_kd
+            w_sample = pesos_clase[yb][:, None]
+            dlogits = ((1.0 - alpha_kd) * dlogits_ce + alpha_kd * dlogits_kd) * w_sample
 
             grads = net.backward(dlogits, cache)
             net.step_adamw(grads, lr=lr, weight_decay=1.5e-2)
@@ -353,7 +358,7 @@ def entrenar_modelo(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Entrenamiento del modelo estudiante destilado para fotos.")
-    parser.add_argument("--epocas", type=int, default=110)
+    parser.add_argument("--epocas", "--epochs", dest="epocas", type=int, default=110)
     parser.add_argument("--h1", type=int, default=96)
     parser.add_argument("--h2", type=int, default=48)
     parser.add_argument("--alpha-kd", type=float, default=0.65)

@@ -1,0 +1,7 @@
+{
+  "modelo": "google/siglip-so400m-patch14-384",
+  "acuerdo_sonda_oof": 0.8899380348185305,
+  "acuerdo_zero_shot": 0.6978459722632044,
+  "n": 3714,
+  "dudosas": 25
+}

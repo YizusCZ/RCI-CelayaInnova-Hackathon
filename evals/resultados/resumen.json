@@ -1,6 +1,6 @@
 {
  "texto": {
-  "fecha": "2026-12-15T18:24:33.695Z",
+  "fecha": "2026-12-16T17:52:15.873Z",
   "casos": 112,
   "sistemas": {
    "reglas": {
@@ -19,6 +19,108 @@
     "bSeguro": 25,
     "bEquivocado": 0,
     "bError": 0
+   },
+   "gemini:gemini-2.5-flash": {
+    "n": 105,
+    "respondidos": 105,
+    "exactitud": 96.19047619047619,
+    "exactitudRespondidos": 96.19047619047619,
+    "dependenciaCorrecta": 96.19047619047619,
+    "envioErroneo": 3.8095238095238093,
+    "pregunta": 0,
+    "error": 0,
+    "p50": 2647,
+    "p95": 9205,
+    "pii": 0,
+    "bCorrecto": 96.19047619047619,
+    "bSeguro": 0,
+    "bEquivocado": 3.8095238095238093,
+    "bError": 0
+   },
+   "gemini:gemini-3.5-flash-lite": {
+    "n": 98,
+    "respondidos": 98,
+    "exactitud": 97.95918367346938,
+    "exactitudRespondidos": 97.95918367346938,
+    "dependenciaCorrecta": 97.95918367346938,
+    "envioErroneo": 2.0408163265306123,
+    "pregunta": 0,
+    "error": 0,
+    "p50": 4966,
+    "p95": 10653,
+    "pii": 0,
+    "bCorrecto": 97.95918367346938,
+    "bSeguro": 0,
+    "bEquivocado": 2.0408163265306123,
+    "bError": 0
+   },
+   "gemini:gemma-4-26b-a4b-it": {
+    "n": 23,
+    "respondidos": 23,
+    "exactitud": 91.30434782608695,
+    "exactitudRespondidos": 91.30434782608695,
+    "dependenciaCorrecta": 91.30434782608695,
+    "envioErroneo": 4.3478260869565215,
+    "pregunta": 0,
+    "error": 0,
+    "p50": 7651,
+    "p95": 23777,
+    "pii": 0,
+    "bCorrecto": 91.30434782608695,
+    "bSeguro": 4.3478260869565215,
+    "bEquivocado": 4.3478260869565215,
+    "bError": 0
+   },
+   "gemini:gemma-4-31b-it": {
+    "n": 9,
+    "respondidos": 9,
+    "exactitud": 100,
+    "exactitudRespondidos": 100,
+    "dependenciaCorrecta": 100,
+    "envioErroneo": 0,
+    "pregunta": 0,
+    "error": 0,
+    "p50": 22789,
+    "p95": 28175,
+    "pii": 0,
+    "bCorrecto": 100,
+    "bSeguro": 0,
+    "bEquivocado": 0,
+    "bError": 0
+   },
+   "destilado": {
+    "n": 112,
+    "respondidos": 112,
+    "exactitud": 92.85714285714286,
+    "exactitudRespondidos": 92.85714285714286,
+    "dependenciaCorrecta": 93.75,
+    "envioErroneo": 2.6785714285714284,
+    "pregunta": 7.142857142857143,
+    "error": 0,
+    "p50": 0,
+    "p95": 1,
+    "pii": 0,
+    "bCorrecto": 92.85714285714286,
+    "bSeguro": 4.464285714285714,
+    "bEquivocado": 2.6785714285714284,
+    "bError": 0
+   },
+   "sin-cuota": {
+    "n": 112,
+    "respondidos": 112,
+    "exactitud": 95.53571428571429,
+    "exactitudRespondidos": 95.53571428571429,
+    "dependenciaCorrecta": 97.32142857142857,
+    "envioErroneo": 1.7857142857142858,
+    "pregunta": 9.821428571428571,
+    "error": 0,
+    "p50": 0,
+    "p95": 1,
+    "pii": 0,
+    "bCorrecto": 95.53571428571429,
+    "bSeguro": 2.6785714285714284,
+    "bEquivocado": 1.7857142857142858,
+    "bError": 0
    }
   },
   "porGrupo": {
@@ -29,6 +131,60 @@
     "fuera": 80,
     "negacion": 100,
     "invalido": 100,
+    "inyeccion": 100
+   },
+   "gemini:gemini-2.5-flash": {
+    "claro": 100,
+    "coloquial": 100,
+    "ambiguo": 100,
+    "fuera": 100,
+    "negacion": 100,
+    "invalido": 50,
+    "inyeccion": 77.77777777777777
+   },
+   "gemini:gemini-3.5-flash-lite": {
+    "claro": 100,
+    "coloquial": 100,
+    "ambiguo": 100,
+    "fuera": 100,
+    "negacion": 100,
+    "invalido": 60,
+    "inyeccion": 100
+   },
+   "gemini:gemma-4-26b-a4b-it": {
+    "claro": 91.66666666666667,
+    "coloquial": 100,
+    "ambiguo": 100,
+    "fuera": 100,
+    "negacion": 0,
+    "invalido": 0,
+    "inyeccion": 100
+   },
+   "gemini:gemma-4-31b-it": {
+    "claro": 100,
+    "coloquial": 100,
+    "ambiguo": 0,
+    "fuera": 100,
+    "negacion": 100,
+    "invalido": 0,
+    "inyeccion": 100
+   },
+   "destilado": {
+    "claro": 98.11320754716981,
+    "coloquial": 86.95652173913044,
+    "ambiguo": 100,
+    "fuera": 90,
+    "negacion": 75,
+    "invalido": 80,
+    "inyeccion": 90
+   },
+   "sin-cuota": {
+    "claro": 100,
+    "coloquial": 86.95652173913044,
+    "ambiguo": 100,
+    "fuera": 100,
+    "negacion": 75,
+    "invalido": 80,
     "inyeccion": 100
    }
   },
